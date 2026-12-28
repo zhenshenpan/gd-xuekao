@@ -300,3 +300,9 @@ svg{width:1.1em;height:1.1em;flex:none;vertical-align:-.16em}
 .note-chips button{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--text-2)}
 .note-chips button:active{transform:scale(.96)}
 .note-snip{margin-top:4px;color:var(--orange);font-weight:500}
+
+/* ===== 向量上划线 & KaTeX ===== */
+.vec{text-decoration:overline;text-underline-offset:2px;font-weight:600;font-style:italic;padding:0 1px}
+.katex{font-size:1.06em}
+.katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden}
+.expl .katex, .qstem .katex, .opt .katex, .note-box .katex{white-space:normal}

@@ -12,7 +12,7 @@
   {
    "number": 1,
    "type": "choice",
-   "stem": "设集合 M = {0, 2, 3}，N = {1, 3}，则 M ∪ N = (   )",
+   "stem": "设集合 $M = {0, 2, 3}$，$N = {1, 3}$，则 $M \\cup N = ( )$",
    "options": [
     "{3}",
     "{0, 1, 2}",
@@ -28,14 +28,14 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "集合的并集运算与互异性",
-   "explanation": "根据并集的定义，M ∪ N 表示属于集合 M 或属于集合 N 的所有元素构成的集合（重复元素只保留一个）。\n合并集合 M = {0, 2, 3} 与 N = {1, 3} 得 M ∪ N = {0, 1, 2, 3}。故选 C。",
+   "explanation": "根据并集的定义，$M \\cup N$ 表示属于集合 M 或属于集合 N 的所有元素构成的集合（重复元素只保留一个）。\n合并集合 $M = {0, 2, 3}$ 与 $N = {1, 3}$ 得 $M \\cup N = {0, 1, 2, 3}$。故选 C。",
    "score": 6,
    "topic": "sets"
   },
   {
    "number": 2,
    "type": "choice",
-   "stem": "在等比数列 {an} 中，a1 = 1，a4 = 8，则这个数列的公比是 (   )",
+   "stem": "在等比数列 {an} 中，$a_{1} = 1$，$a_{4} = 8$，则这个数列的公比是 (   )",
    "options": [
     "1",
     "2",
@@ -51,14 +51,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "等比数列通项公式 an = a1 qn-1",
-   "explanation": "设等比数列的公比为 q。根据通项公式得：\na4 = a1 q3 ⇒ 8 = 1 · q3 ⇒ q3 = 8 ⇒ q = 2。故选 B。",
+   "explanation": "设等比数列的公比为 q。根据通项公式得：\n$a_{4} = a_{1} q_{3} \\Rightarrow 8 = 1 \\cdot q_{3} \\Rightarrow q_{3} = 8 \\Rightarrow q = 2$。故选 B。",
    "score": 6,
    "topic": "sequence"
   },
   {
    "number": 3,
    "type": "choice",
-   "stem": "已知点 A(1, 2)，B(4, 5)，则 AB⃗ = (   )",
+   "stem": "已知点 A(1, 2)，B(4, 5)，则 $\\vec{AB} = ( )$",
    "options": [
     "(-5, -7)",
     "(5, 7)",
@@ -74,7 +74,7 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "平面向量有向线段坐标表示（终点减起点）",
-   "explanation": "根据向量坐标公式，向量 AB⃗ = (xB - xA, yB - yA)：\nAB⃗ = (4 - 1, 5 - 2) = (3, 3)。故选 D。",
+   "explanation": "根据向量坐标公式，向量 $\\vec{AB} = (xB - xA, yB - yA)$：\n$\\vec{AB} = (4 - 1, 5 - 2) = (3, 3)$。故选 D。",
    "score": 6,
    "topic": "vector"
   },
@@ -83,10 +83,10 @@
    "type": "choice",
    "stem": "已知直线经过点 A(3, 1)，斜率为 -1，则直线的方程是 (   )",
    "options": [
-    "y = -x + 4",
-    "y = x - 2",
-    "y = -x - 4",
-    "y = x + 2"
+    "$y = -x + 4$",
+    "$y = x - 2$",
+    "$y = -x - 4$",
+    "$y = x + 2$"
    ],
    "optionLabels": [
     "A",
@@ -97,7 +97,7 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "直线的点斜式方程 y - y0 = k(x - x0)",
-   "explanation": "代入点 A(3, 1) 与斜率 k = -1：\ny - 1 = -1 · (x - 3) ⇒ y - 1 = -x + 3 ⇒ y = -x + 4。故选 A。",
+   "explanation": "代入点 A(3, 1) 与斜率 $k = -1$：\n$y - 1 = -1 \\cdot (x - 3) \\Rightarrow y - 1 = -x + 3 \\Rightarrow y = -x + 4$。故选 A。",
    "score": 6,
    "topic": "analytic"
   },
@@ -109,7 +109,7 @@
     "{x | 1 < x < 2}",
     "{x | x < 1/2 或 x > 1}",
     "{x | 1/2 < x < 1}",
-    "{x | 1/2 ≤ x ≤ 1}"
+    "${x | 1/2 \\leq x \\leq 1}$"
    ],
    "optionLabels": [
     "A",
@@ -120,7 +120,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "一元二次不等式的求解",
-   "explanation": "对应二次方程 (x - 1)(2x - 1) = 0 的两根为 x1 = 1/2, x2 = 1。\n二次项系数为正（开口向上），不等号为“>”，取两边：\n解集为 {x | x < 1/2 或 x > 1}。故选 B。",
+   "explanation": "对应二次方程 $(x - 1)(2x - 1) = 0$ 的两根为 $x_{1} = 1/2, x_{2} = 1$。\n二次项系数为正（开口向上），不等号为“>”，取两边：\n解集为 {x | x < 1/2 或 x > 1}。故选 B。",
    "score": 6,
    "topic": "inequality"
   },
@@ -129,10 +129,10 @@
    "type": "choice",
    "stem": "下列函数中，在区间 (0, +∞) 上是减函数的是 (   )",
    "options": [
-    "y = 2x",
-    "y = ln x",
-    "y = x3",
-    "y = 1/x"
+    "$y = 2x$",
+    "$y = ln x$",
+    "$y = x_{3}$",
+    "$y = 1/x$"
    ],
    "optionLabels": [
     "A",
@@ -143,7 +143,7 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "常见初等函数的区间单调性",
-   "explanation": "• A选项：y = 2x 底数 2 > 1，在 (0, +∞) 增函数；\n• B选项：y = ln x 底数 e > 1，在 (0, +∞) 增函数；\n• C选项：y = x3 幂函数，在 (0, +∞) 增函数；\n· D选项：y = 1\nx 反比例函数在 (0, +∞) 上单调递减。故选 D。",
+   "explanation": "• A选项：$y = 2x$ 底数 2 > 1，在 (0, +∞) 增函数；\n• B选项：$y = ln x$ 底数 e > 1，在 (0, +∞) 增函数；\n• C选项：$y = x_{3}$ 幂函数，在 (0, +∞) 增函数；\n· D选项：$y = 1 x$ 反比例函数在 (0, +∞) 上单调递减。故选 D。",
    "score": 6,
    "topic": "function"
   },
@@ -166,18 +166,18 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "样本平均数与方差计算公式",
-   "explanation": "① 平均数：x̄ = 7 + 8 + 9 + 10 + 10 + 10\n6\n= 54\n6 = 9；\n② 方差：\ns2 = (7-9)2 + (8-9)2 + (9-9)2 + (10-9)2 + (10-9)2 + (10-9)2\n6\ns2 = (-2)2 + (-1)2 + 02 + 12 + 12 + 12\n6\n= 4 + 1 + 0 + 1 + 1 + 1\n6\n= 8\n6 = 4\n3\n故平均数为 9，方差为 4/3。故选 B。",
+   "explanation": "① 平均数：$x̄ = 7 + 8 + 9 + 10 + 10 + \\frac{10}{6} = \\frac{54}{6} = 9$；\n② 方差：\n$s_{2} = (7-9)2 + (8-9)2 + (9-9)2 + (10-9)2 + (10-9)2 + (10-9)\\frac{2}{6} s_{2} = (-2)2 + (-1)2 + 02 + 12 + 12 + \\frac{12}{6} = 4 + 1 + 0 + 1 + 1 + \\frac{1}{6} = \\frac{8}{6} = \\frac{4}{3}$\n故平均数为 9，方差为 4/3。故选 B。",
    "score": 6,
    "topic": "probstat"
   },
   {
    "number": 8,
    "type": "choice",
-   "stem": "已知圆 C: (x - 1)2 + (y + 5)2 = 2，则其圆心坐标和半径分别是 (   )",
+   "stem": "已知圆 $C: (x - 1)2 + (y + 5)2 = 2$，则其圆心坐标和半径分别是 (   )",
    "options": [
-    "(-1, 5), √2",
+    "$(-1, 5), \\sqrt{2}$",
     "(-1, 5), 2",
-    "(1, -5), √2",
+    "$(1, -5), \\sqrt{2}$",
     "(1, -5), 2"
    ],
    "optionLabels": [
@@ -189,14 +189,14 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "圆的标准方程 (x - a)2 + (y - b)2 = r2",
-   "explanation": "对比标准方程可得：圆心为 (a, b) = (1, -5)；\n半径平方 r2 = 2 ⇒ r = √2。故选 C。",
+   "explanation": "对比标准方程可得：圆心为 $(a, b) = (1, -5)$；\n半径平方 $r_{2} = 2 \\Rightarrow r = \\sqrt{2}$。故选 C。",
    "score": 6,
    "topic": "analytic"
   },
   {
    "number": 9,
    "type": "choice",
-   "stem": "已知 α 是第一象限角，sin α = 4/5，则 cos α = (   )",
+   "stem": "已知 α 是第一象限角，$sin \\alpha = 4/5$，则 $cos \\alpha = ( )$",
    "options": [
     "-3/5",
     "3/5",
@@ -212,14 +212,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "同角三角函数基本关系式 sin2α + cos2α = 1",
-   "explanation": "因为 α 为第一象限角，所以 cos α > 0。\n由公式得：cos α = √(1 - sin2α) = √[1 - (4\n5)2] = √( 9\n25) = 3\n5 。故选 B。",
+   "explanation": "因为 α 为第一象限角，所以 cos α > 0。\n由公式得：$cos \\alpha = \\sqrt (1 - sin_{2}\\alpha ) = \\sqrt [1 - (\\frac{4}{5})2] = \\sqrt ( \\frac{9}{25}) = \\frac{3}{5}$ 。故选 B。",
    "score": 6,
    "topic": "trig"
   },
   {
    "number": 10,
    "type": "choice",
-   "stem": "已知 a = log3(1/2)，b = 31/2，c = (1/2)3，则 a, b, c 的大小关系是 (   )",
+   "stem": "已知 $a = log_{3}(1/2)$，$b = 31/2$，$c = (1/2)3$，则 a, b, c 的大小关系是 (   )",
    "options": [
     "a < c < b",
     "b < a < c",
@@ -235,18 +235,18 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "对数、指数值与 0、1 中间值比较大小",
-   "explanation": "· a = log3(1\n2) < log3 1 = 0 ⇒ a < 0；\n· b = 31/2 = √3 ≈ 1.732 > 1 ⇒ b > 1；\n· c = (1\n2)3 = 1\n8 ∈ (0, 1)。\n综上可得：a < c < b。故选 A。",
+   "explanation": "$\\cdot a = log_{3}(\\frac{1}{2}) < log_{3} 1 = 0 \\Rightarrow a < 0$；\n$\\cdot b = 31/2 = \\sqrt{3} ≈ 1.732 > 1 \\Rightarrow b > 1$；\n$\\cdot c = (\\frac{1}{2})3 = \\frac{1}{8} \\in (0, 1)$。\n综上可得：a < c < b。故选 A。",
    "score": 6,
    "topic": "function"
   },
   {
    "number": 11,
    "type": "choice",
-   "stem": "已知 m, n > 0，若 mn = 81，则 m + n 的最小值是 (   )",
+   "stem": "已知 m, n > 0，若 $mn = 81$，则 m + n 的最小值是 (   )",
    "options": [
     "9",
     "18",
-    "9√3",
+    "$9\\sqrt{3}$",
     "27"
    ],
    "optionLabels": [
@@ -258,14 +258,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "基本不等式（均值不等式）求和的最小值",
-   "explanation": "因为 m, n > 0，利用基本不等式 m + n ≥ 2√(mn)：\nm + n ≥ 2√81 = 2 × 9 = 18。\n当且仅当 m = n = 9 时，等号成立。故最小值为 18。故选 B。",
+   "explanation": "因为 m, n > 0，利用基本不等式 $m + n \\geq 2\\sqrt (mn)$：\n$m + n \\geq 2\\sqrt{81} = 2 \\times 9 = 18$。\n当且仅当 $m = n = 9$ 时，等号成立。故最小值为 18。故选 B。",
    "score": 6,
    "topic": "inequality"
   },
   {
    "number": 12,
    "type": "choice",
-   "stem": "得到 y = cos(x + π/3) 的图象，只要把余弦曲线上所有的点 (   )",
+   "stem": "得到 $y = cos(x + \\pi /3)$ 的图象，只要把余弦曲线上所有的点 (   )",
    "options": [
     "向左平行移动 π/3 个单位长度",
     "向右平行移动 π/3 个单位长度",
@@ -281,7 +281,7 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "三角函数图象的平移变换（左加右减）",
-   "explanation": "原余弦曲线为 y = cos x，目标解析式为 y = cos(x + π\n3)。\n自变量 x 被替换为 x + π\n3 。\n根据“左加右减”原则，加上 π\n3 表示将图象向左平移 π/3 个单位长度。故选 A。",
+   "explanation": "原余弦曲线为 $y = cos x$，目标解析式为 $y = cos(x + \\pi 3)$。\n自变量 x 被替换为 x + π\n3 。\n根据“左加右减”原则，加上 π\n3 表示将图象向左平移 π/3 个单位长度。故选 A。",
    "score": 6,
    "topic": "trig"
   },
@@ -304,7 +304,7 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "分层抽样的按比例抽取计算",
-   "explanation": "在高三年级中，抽样比例为：k = 18\n450 = 1\n25 。\n在高二年级中应抽取的人数为：500 × k = 500 × 1\n25 = 20 人。故选 C。",
+   "explanation": "在高三年级中，抽样比例为：$k = \\frac{18}{450} = \\frac{1}{25}$ 。\n在高二年级中应抽取的人数为：$500 \\times k = 500 \\times \\frac{1}{25} = 20$ 人。故选 C。",
    "score": 6,
    "topic": "probstat"
   },
@@ -313,8 +313,8 @@
    "type": "choice",
    "stem": "已知直线 m 与平面 α，则下列结论成立的是 (   )",
    "options": [
-    "若 m 垂直内一条直线，则 m ⊥ α",
-    "若 m 垂直内两条直线，则 m ⊥ α",
+    "若 m 垂直内一条直线，则 $m \\perp \\alpha$",
+    "若 m 垂直内两条直线，则 $m \\perp \\alpha$",
     "若 m 平行内一条直线，则 m // α",
     "若 m 与平面没有公共点，则 m // α"
    ],
@@ -350,20 +350,20 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "等差数列基本性质与实际应用方程",
-   "explanation": "设 5 人分得钱数依次为 a_1, a_2, a_3, a_4, a_5（成等差数列，公差为 d）。\n① 由 5 人共分 5 钱得：S_5 = 5a_3 = 5 ⇒ a_3 = 1；\n② 由“前 2 人之和等于后 3 人之和”：a_1 + a_2 = a_3 + a_4 + a_5。\n用 a_3, d 表示各项：(1 - 2d) + (1 - d) = 1 + (1 + d) + (1 + 2d)\n⇒ 2 - 3d = 3 + 3d ⇒ 6d = -1 ⇒ d = -1/6。\n③ 第一人分得的钱数：a_1 = a_3 - 2d = 1 - 2(-1\n6) = 1 + 1\n3 = 4\n3 。故选 A。",
+   "explanation": "设 5 人分得钱数依次为 a_1, a_2, a_3, a_4, a_5（成等差数列，公差为 d）。\n① 由 5 人共分 5 钱得：$S_5 = 5a_3 = 5 \\Rightarrow a_3 = 1$；\n② 由“前 2 人之和等于后 3 人之和”：$a_1 + a_2 = a_3 + a_4 + a_5$。\n用 a_3, d 表示各项：$(1 - 2d) + (1 - d) = 1 + (1 + d) + (1 + 2d) \\Rightarrow 2 - 3d = 3 + 3d \\Rightarrow 6d = -1 \\Rightarrow d = -1/6$。\n③ 第一人分得的钱数：$a_1 = a_3 - 2d = 1 - 2(-\\frac{1}{6}) = 1 + \\frac{1}{3} = \\frac{4}{3}$ 。故选 A。",
    "score": 6,
    "topic": "sequence"
   },
   {
    "number": 16,
    "type": "fill",
-   "stem": "已知 a = (-1, 2)，b = (2, t)，且 a ⊥ b，则 t = ______",
+   "stem": "已知 $a = (-1, 2)$，$b = (2, t)$，且 $a \\perp b$，则 t = ______",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "1",
    "knowledge": "平面向量垂直的坐标数量积为零",
-   "explanation": "因为 a ⊥ b ⇒ a · b = 0。\n代入坐标：(-1) × 2 + 2 × t = 0 ⇒ -2 + 2t = 0 ⇒ 2t = 2 ⇒ t = 1。",
+   "explanation": "因为 $a \\perp b \\Rightarrow a \\cdot b = 0$。\n代入坐标：$(-1) \\times 2 + 2 \\times t = 0 \\Rightarrow -2 + 2t = 0 \\Rightarrow 2t = 2 \\Rightarrow t = 1$。",
    "score": 6,
    "topic": "vector"
   },
@@ -376,20 +376,20 @@
    "answer": "",
    "answerText": "2/3",
    "knowledge": "古典概型样本空间列举",
-   "explanation": "从 3 人中选 2 人的所有基本事件总数为：n = C3\n2 = 3 种，即 {(甲,乙), (甲,丙), (乙,丙)}。\n满足“甲、乙恰有一人选中”的组合为：{(甲,丙), (乙,丙)}，共 2 种。\n故所求概率为 P = 2\n3 。",
+   "explanation": "从 3 人中选 2 人的所有基本事件总数为：$n = C_{3} 2 = 3$ 种，即 {(甲,乙), (甲,丙), (乙,丙)}。\n满足“甲、乙恰有一人选中”的组合为：{(甲,丙), (乙,丙)}，共 2 种。\n故所求概率为 $P = \\frac{2}{3}$ 。",
    "score": 6,
    "topic": "probstat"
   },
   {
    "number": 18,
    "type": "fill",
-   "stem": "f(x) 是偶函数，当 x > 0 时，f(x) = 2x + 1，则 f(-3) = ______",
+   "stem": "f(x) 是偶函数，当 x > 0 时，$f(x) = 2x + 1$，则 f(-3) = ______",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "9",
    "knowledge": "偶函数对称性 f(-x) = f(x) 求值",
-   "explanation": "因为 f(x) 是 ℜ 上的偶函数，所以 f(-3) = f(3)。\n因为 3 > 0，代入 x > 0 时的解析式：\nf(3) = 23 + 1 = 8 + 1 = 9。\n故 f(-3) = 9。",
+   "explanation": "因为 f(x) 是 ℜ 上的偶函数，所以 $f(-3) = f(3)$。\n因为 3 > 0，代入 x > 0 时的解析式：\n$f(3) = 23 + 1 = 8 + 1 = 9$。\n故 $f(-3) = 9$。",
    "score": 6,
    "topic": "function"
   },
@@ -402,7 +402,7 @@
    "answer": "",
    "answerText": "21",
    "knowledge": "斐波那契数列递推规律 an = an-1 + an-2",
-   "explanation": "斐波那契数列的递推规律为：从第 3 项起，每一项等于前两项之和。\n已知第 6 项为 8，第 7 项为 13。\n则第 8 项为：a_8 = a_6 + a_7 = 8 + 13 = 21。",
+   "explanation": "斐波那契数列的递推规律为：从第 3 项起，每一项等于前两项之和。\n已知第 6 项为 8，第 7 项为 13。\n则第 8 项为：$a_8 = a_6 + a_7 = 8 + 13 = 21$。",
    "score": 6,
    "topic": "sequence"
   },
@@ -415,35 +415,36 @@
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 解：\n甲用户月用水量为 10 m3 ≤ 12 m3，处于第一阶梯。[2分]\n故应缴纳水费为：\n10 × 3 = 30 元 [4分]\n(2) 解：\n先判断乙用户用水量所属阶梯：\n· 若用水 12 m3，水费为 12 × 3 = 36 元；\n· 若用水 18 m3，水费为 36 + (18 - 12) × 6 = 36 + 36 = 72 元。[5分]\n因为 36 < 54 < 72，说明乙用户的用水量处于第二阶梯（12 < x ≤ 18）。[6分]\n设乙用户该月用水量为 x m3，列方程得：\n36 + 6 × (x - 12) = 54 [7分]\n解得 6(x - 12) = 18 ⇒ x - 12 = 3 ⇒ x = 15 m3。\n答：乙用户该月的用水量为 15 m3。[8分]",
+   "explanation": "(1) 解：\n甲用户月用水量为 $10 m_{3} \\leq 12 m_{3}$，处于第一阶梯。[2分]\n故应缴纳水费为：\n$10 \\times 3 = 30$ 元 [4分]\n(2) 解：\n先判断乙用户用水量所属阶梯：\n· 若用水 12 m3，水费为 $12 \\times 3 = 36$ 元；\n· 若用水 18 m3，水费为 $36 + (18 - 12) \\times 6 = 36 + 36 = 72$ 元。[5分]\n因为 36 < 54 < 72，说明乙用户的用水量处于第二阶梯（$12 < x \\leq 18$）。[6分]\n设乙用户该月用水量为 x m3，列方程得：\n$36 + 6 \\times (x - 12) = 54 [7$分]\n解得 $6(x - 12) = 18 \\Rightarrow x - 12 = 3 \\Rightarrow x = 15 m_{3}$。\n答：乙用户该月的用水量为 15 m3。[8分]",
    "score": 8,
    "topic": "function"
   },
   {
    "number": 21,
    "type": "essay",
-   "stem": "余弦定理与解三角形在 ΔABC 中，已知 a = 2√3，c = 2，B = 30°。(1) 求边长 b 的值；(2) 求 sin A 的值。",
+   "stem": "余弦定理与解三角形在 ΔABC 中，已知 $a = 2\\sqrt{3}$，$c = 2$，$B = 30^{\\circ}$。(1) 求边长 b 的值；(2) 求 sin A 的值。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 解：\n由余弦定理 b2 = a2 + c2 - 2ac cos B，代入已知数据：[3分]\nb2 = (2√3)2 + 22 - 2 × 2√3 × 2 × cos 30° [4分]\n代入 cos 30° = √3\n2 计算：\nb2 = 12 + 4 - 8√3 × √3\n2 = 16 - 12 = 4 [6分]\n解得 b = 2。[7分]\n(2) 解：\n方法一（正弦定理）：\n由正弦定理\na\nsin A =\nb\nsin B 得：[9分]\nsin A = a · sin B\nb\n= 2√3 × sin 30°\n2\n[11分]\n代入 sin 30° = 1\n2 得：\nsin A = 2√3 × (1/2)\n2\n= √3\n2\n[14分]\n方法二（几何角推导）：\n因为 b = 2, c = 2，所以 ΔABC 为等腰三角形，故 C = B = 30°。\n内角和 A = 180° - 30° - 30° = 120°，则 sin A = sin 120° = √3\n2 。",
+   "explanation": "(1) 解：\n由余弦定理 $b_{2} = a_{2} + c_{2} - 2ac cos B$，代入已知数据：[3分$] b_{2} = (2\\sqrt{3})2 + 22 - 2 \\times 2\\sqrt{3} \\times 2 \\times cos 30^{\\circ} [4$分]\n代入 $cos 30^{\\circ} = \\frac{\\sqrt{3}}{2}$ 计算：\n$b_{2} = 12 + 4 - 8\\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 16 - 12 = 4 [6$分]\n解得 $b = 2$。[7分]\n(2) 解：\n方法一（正弦定理）：\n由正弦定理\n$a sin A = b sin B$ 得：[9分$] sin A = a \\cdot sin B b = 2\\sqrt{3} \\times sin 30^{\\circ} 2 [11$分]\n代入 $sin 30^{\\circ} = \\frac{1}{2}$ 得：\n$sin A = 2\\sqrt{3} \\times (1/2) 2 = \\frac{\\sqrt{3}}{2} [14$分]\n方法二（几何角推导）：\n因为 $b = 2, c = 2$，所以 ΔABC 为等腰三角形，故 $C = B = 30^{\\circ}$。\n内角和 $A = 180^{\\circ} - 30^{\\circ} - 30^{\\circ} = 120^{\\circ}$，则 $sin A = sin 120^{\\circ} = \\frac{\\sqrt{3}}{2}$ 。",
    "score": 14,
    "topic": "function"
   },
   {
    "number": 22,
    "type": "essay",
-   "stem": "立体几何：线面垂直证明与三棱锥体积计算如图，PA 是圆柱的母线，AB 是底面圆的直径，C 是底面圆周上异于 A, B 的点，且 PA = AC = BC = 2。(1) 求证：BC ⊥ 平面 PAC；(2) 若 M 是 PC 的中点，求三棱锥 B - ACM 的体积。",
+   "stem": "立体几何：线面垂直证明与三棱锥体积计算如图，PA 是圆柱的母线，AB 是底面圆的直径，C 是底面圆周上异于 A, B 的点，且 $PA = AC = BC = 2$。(1) 求证：$BC \\perp$ 平面 PAC；(2) 若 M 是 PC 的中点，求三棱锥 B - ACM 的体积。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 证明：\n因为线段 AB 为底面圆的直径，且点 C 在圆周上，\n由圆周角定理得 ∠ACB = 90°，即 **BC ⊥ AC**。[2分]\n因为 PA 是圆柱的母线，所以 PA ⊥ 底面圆 ABC。\n而直线 BC ⊂ 平面 ABC，所以 **PA ⊥ BC**（即 BC ⊥ PA）。[4分]\n又因为 AC ∩ PA = A，且 AC, PA ⊂ 平面 PAC，\n根据线面垂直判定定理，可得 **BC ⊥ 平面 PAC**。[7分]\nP\nA\nB\nC\nM\n(2) 解：\n将三棱锥转换底面求解体积：VB - ACM = VM - ABC。[8分]\n因为 PA ⊥ 平面 ABC，线段 PA 为点 P 到平面 ABC 的垂直距离，PA = 2。[9分]\n又因为点 M 为线段 PC 的中点，由比例性质，点 M 到平面 ABC 的高 h 为 PA 的一半：\nh = 1\n2 PA = 1\n2 × 2 = 1 [11分]\n在底面 RtΔABC 中，已知 AC = 2, BC = 2, ∠ACB = 90°，其面积为：\nSΔABC = 1\n2 × AC × BC = 1\n2 × 2 × 2 = 2 [12分]\n根据三棱锥体积计算公式：\nVB - ACM = VM - ABC = 1\n3 × SΔABC × h = 1\n3 × 2 × 1 = 2\n3\n[14分]\n答：三棱锥 B - ACM 的体积为 ** 2\n3 **。",
+   "explanation": "(1) 证明：\n因为线段 AB 为底面圆的直径，且点 C 在圆周上，\n由圆周角定理得 $\\angle ACB = 90^{\\circ}$，即 **$BC \\perp AC$**。[2分]\n因为 PA 是圆柱的母线，所以 $PA \\perp$ 底面圆 ABC。\n而直线 BC ⊂ 平面 ABC，所以 **$PA \\perp BC$**（即 $BC \\perp PA$）。[4分]\n又因为 $AC \\cap PA = A$，且 AC, PA ⊂ 平面 PAC，\n根据线面垂直判定定理，可得 **$BC \\perp$ 平面 PAC**。[7分]\nP\nA\nB\nC\nM\n(2) 解：\n将三棱锥转换底面求解体积：$VB - ACM = VM - ABC$。[8分]\n因为 $PA \\perp$ 平面 ABC，线段 PA 为点 P 到平面 ABC 的垂直距离，$PA = 2$。[9分]\n又因为点 M 为线段 PC 的中点，由比例性质，点 M 到平面 ABC 的高 h 为 PA 的一半：\n$h = \\frac{1}{2} PA = \\frac{1}{2} \\times 2 = 1 [11$分]\n在底面 RtΔABC 中，已知 $AC = 2, BC = 2, \\angle ACB = 90^{\\circ}$，其面积为：\n$S_{\\triangle ABC} = \\frac{1}{2} \\times AC \\times BC = \\frac{1}{2} \\times 2 \\times 2 = 2 [12$分]\n根据三棱锥体积计算公式：\n$VB - ACM = VM - ABC = \\frac{1}{3} \\times S_{\\triangle ABC} \\times h = \\frac{1}{3} \\times 2 \\times 1 = \\frac{2}{3} [14$分]\n答：三棱锥 B - ACM 的体积为 ** $\\frac{2}{3}$ **。",
    "score": 14,
-   "topic": "function"
+   "topic": "function",
+   "fig": "data/img/math/fig-2022-q22.png"
   }
  ],
  "topicCounts": {

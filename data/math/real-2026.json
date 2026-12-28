@@ -12,7 +12,7 @@
   {
    "number": 1,
    "type": "choice",
-   "stem": "已知复数 z = 1 - 2i，则在复平面上所对应的点为 (   )",
+   "stem": "已知复数 $z = 1 - 2i$，则在复平面上所对应的点为 (   )",
    "options": [
     "(1, -2)",
     "(1, 2)",
@@ -28,14 +28,14 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "复数的几何意义",
-   "explanation": "根据复数的几何意义，复数 z = a + bi (a, b ∈ ℜ) 在复平面内对应的点为坐标 (a, b)。\n对于复数 z = 1 - 2i，实部 a = 1，虚部 b = -2，故在复平面内对应的点为 (1, -2)。故选 A。",
+   "explanation": "根据复数的几何意义，复数 $z = a + bi (a, b \\in ℜ)$ 在复平面内对应的点为坐标 (a, b)。\n对于复数 $z = 1 - 2i$，实部 $a = 1$，虚部 $b = -2$，故在复平面内对应的点为 (1, -2)。故选 A。",
    "score": 6,
    "topic": "complex"
   },
   {
    "number": 2,
    "type": "choice",
-   "stem": "已知集合 M = {1, 2, 3}，N = {x | x2 - 1 = 0}，则 M ∪ N = (   )",
+   "stem": "已知集合 $M = {1, 2, 3}$，$N = {x | x_{2} - 1 = 0}$，则 $M \\cup N = ( )$",
    "options": [
     "{1}",
     "{-1, 1}",
@@ -51,14 +51,14 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "解方程与集合的并集运算",
-   "explanation": "解方程 x2 - 1 = 0 得 x = 1 或 x = -1，所以 N = {-1, 1}。\n根据并集的定义，合并集合元素并去除重复项：M ∪ N = {1, 2, 3} ∪ {-1, 1} = {-1, 1, 2, 3}。故选 D。",
+   "explanation": "解方程 $x_{2} - 1 = 0$ 得 $x = 1$ 或 $x = -1$，所以 $N = {-1, 1}$。\n根据并集的定义，合并集合元素并去除重复项：$M \\cup N = {1, 2, 3} \\cup {-1, 1} = {-1, 1, 2, 3}$。故选 D。",
    "score": 6,
    "topic": "sets"
   },
   {
    "number": 3,
    "type": "choice",
-   "stem": "函数 y = sin 4x，x ∈ ℜ 的最小正周期为 (   )",
+   "stem": "函数 $y = sin 4x$，x ∈ ℜ 的最小正周期为 (   )",
    "options": [
     "2π",
     "π",
@@ -74,17 +74,17 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "正弦型函数的周期计算公式",
-   "explanation": "正弦型函数 y = A sin(ωx + φ) 的最小正周期为 T = 2π\n|ω| 。\n这里 ω = 4，则 T = 2π\n4 = π\n2 。故选 C。",
+   "explanation": "正弦型函数 $y = A sin(ωx + φ)$ 的最小正周期为 $T = 2\\pi |ω|$ 。\n这里 $ω = 4$，则 $T = 2\\pi 4 = \\pi 2$ 。故选 C。",
    "score": 6,
    "topic": "trig"
   },
   {
    "number": 4,
    "type": "choice",
-   "stem": "已知命题 P: ∀ x ∈ ℜ, x + 2 ≤ 0，则 ¬P 为 (   )",
+   "stem": "已知命题 $P: ∀ x \\in ℜ, x + 2 \\leq 0$，则 ¬P 为 (   )",
    "options": [
     "∃ x ∈ ℜ, x + 2 > 0",
-    "∃ x ∈ ℜ, x + 2 ≤ 0",
+    "$∃ x \\in ℜ, x + 2 \\leq 0$",
     "∀ x ∈ ℜ, x + 2 > 0",
     "∀ x ∉ ℜ, x + 2 > 0"
    ],
@@ -97,7 +97,7 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "全称命题的否定",
-   "explanation": "全称命题“∀ x ∈ M, p(x)”的否定是特称命题“∃ x ∈ M, ¬p(x)”。\n改写量词并否定结论：将 ∀ 改为 ∃，将 x + 2 ≤ 0 改为 x + 2 > 0，得 ¬P: ∃ x ∈ ℜ, x + 2 > 0。故选 A。",
+   "explanation": "全称命题“∀ x ∈ M, p(x)”的否定是特称命题“∃ x ∈ M, ¬p(x)”。\n改写量词并否定结论：将 ∀ 改为 ∃，将 $x + 2 \\leq 0$ 改为 x + 2 > 0，得 ¬P: ∃ x ∈ ℜ, x + 2 > 0。故选 A。",
    "score": 6,
    "topic": "sets"
   },
@@ -106,10 +106,10 @@
    "type": "choice",
    "stem": "下列函数为奇函数的是 (   )",
    "options": [
-    "y = x3",
-    "y = x2",
-    "y = ex",
-    "y = ln x"
+    "$y = x_{3}$",
+    "$y = x_{2}$",
+    "$y = ex$",
+    "$y = ln x$"
    ],
    "optionLabels": [
     "A",
@@ -120,14 +120,14 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "函数的奇偶性判定",
-   "explanation": "• A：f(x) = x3 定义域为 ℜ，f(-x) = (-x)3 = -x3 = -f(x)，为奇函数；\n• B：f(x) = x2 为偶函数； • C：f(x) = ex 为非奇非偶函数； • D：f(x) = ln x 定义域为 (0, +∞)，非奇非偶。故选 A。",
+   "explanation": "• A：$f(x) = x_{3}$ 定义域为 ℜ，$f(-x) = (-x)3 = -x_{3} = -f(x)$，为奇函数；\n• B：$f(x) = x_{2}$ 为偶函数； • C：$f(x) = ex$ 为非奇非偶函数； • D：$f(x) = ln x$ 定义域为 (0, +∞)，非奇非偶。故选 A。",
    "score": 6,
    "topic": "function"
   },
   {
    "number": 6,
    "type": "choice",
-   "stem": "已知向量 a = (2, 3)，b = (x, -2)，且 a · b = 2，则 x = (   )",
+   "stem": "已知向量 $a = (2, 3)$，$b = (x, -2)$，且 $a \\cdot b = 2$，则 $x = ( )$",
    "options": [
     "-4",
     "2",
@@ -143,14 +143,14 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "平面向量数量积的坐标表示",
-   "explanation": "根据数量积坐标公式 a · b = x1x2 + y1y2：\na · b = 2 · x + 3 · (-2) = 2x - 6 = 2 ⇒ 2x = 8 ⇒ x = 4。故选 D。",
+   "explanation": "根据数量积坐标公式 $a \\cdot b = x_{1}x_{2} + y_{1}y_{2}$：\n$a \\cdot b = 2 \\cdot x + 3 \\cdot (-2) = 2x - 6 = 2 \\Rightarrow 2x = 8 \\Rightarrow x = 4$。故选 D。",
    "score": 6,
    "topic": "vector"
   },
   {
    "number": 7,
    "type": "choice",
-   "stem": "为了得到 y = cos(1 2 x + π 6) 的图像，只需将 y = cos 1 2 x 的图像 (   )",
+   "stem": "为了得到 $y = \\cos(\\frac{1}{2}x + \\frac{\\pi}{6})$ 的图像，只需将 $y = \\cos\\frac{1}{2}x$ 的图像 (   )",
    "options": [
     "向左平移 π/6 单位长度",
     "向右平移 π/6 单位长度",
@@ -166,7 +166,7 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "三角函数图像平移变换（左加右减）",
-   "explanation": "变形：y = cos[1\n2(x + π\n3)]。\n由于平移直接针对自变量 x，加上 π\n3 表示将 y = cos 1\n2x 的图像向左平移 π/3 个单位长度。故选 C。",
+   "explanation": "变形：$y = \\cos(\\frac{1}{2}x + \\frac{\\pi}{6}) = \\cos[\\frac{1}{2}(x + \\frac{\\pi}{3})]$。\n由于平移直接针对自变量 $x$，加上 $\\frac{\\pi}{3}$ 表示将 $y = \\cos\\frac{1}{2}x$ 的图像向左平移 $\\frac{\\pi}{3}$ 个单位长度。故选 C。",
    "score": 6,
    "topic": "trig"
   },
@@ -189,19 +189,19 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "算术平均数计算",
-   "explanation": "总和 S = 105 + 128 + 101 + 142 + 116 + 128 = 720。\n平均数 x̄ = 720\n6 = 120。故选 C。",
+   "explanation": "总和 $S = 105 + 128 + 101 + 142 + 116 + 128 = 720$。\n平均数 $x̄ = \\frac{720}{6} = 120$。故选 C。",
    "score": 6,
    "topic": "probstat"
   },
   {
    "number": 9,
    "type": "choice",
-   "stem": "已知 x > 0, y > 0，若 xy = 2，则 1 x + 2 y 的最小值为 (   )",
+   "stem": "已知 x > 0, y > 0，若 $xy = 2$，则 1 x + 2 y 的最小值为 (   )",
    "options": [
     "1",
-    "√2",
+    "$\\sqrt{2}$",
     "2",
-    "3√2/2"
+    "$3\\sqrt{2}/2$"
    ],
    "optionLabels": [
     "A",
@@ -212,7 +212,7 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "基本不等式（均值不等式）",
-   "explanation": "将 y = 2\nx 代入可得：1\nx + 2\ny = 1\nx + x ≥ 2√(1\nx · x) = 2。\n当且仅当 x = 1, y = 2 时取等号，最小值为 2。故选 C。",
+   "explanation": "将 $y = 2 x$ 代入可得：$1 x + 2 y = 1 x + x \\geq 2\\sqrt (1 x \\cdot x) = 2$。\n当且仅当 $x = 1, y = 2$ 时取等号，最小值为 2。故选 C。",
    "score": 6,
    "topic": "inequality"
   },
@@ -221,8 +221,8 @@
    "type": "choice",
    "stem": "抛2枚硬币，事件A: 第一枚正面朝上，事件B: 第二枚反面朝上，则 (   )",
    "options": [
-    "P(A) = P(B)",
-    "A = B",
+    "$P(A) = P(B)$",
+    "$A = B$",
     "A、B 互斥",
     "A、B 相互对立"
    ],
@@ -235,14 +235,14 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "样本空间与事件性质分析",
-   "explanation": "样本空间 Ω = {(正,正), (正,反), (反,正), (反,反)}。\nA = {(正,正), (正,反)} ⇒ P(A) = 0.5；B = {(正,反), (反,反)} ⇒ P(B) = 0.5。\n故 P(A) = P(B)。交集 A ∩ B = {(正,反)} ≠ ∅，故不互斥也不对立。故选 A。",
+   "explanation": "样本空间 Ω = {(正,正), (正,反), (反,正), (反,反)}。\nA = {(正,正), (正,反)} ⇒ P(A) = 0.5；B = {(正,反), (反,反)} ⇒ P(B) = 0.5。\n故 $P(A) = P(B)$。交集 A ∩ B = {(正,反)} ≠ ∅，故不互斥也不对立。故选 A。",
    "score": 6,
    "topic": "probstat"
   },
   {
    "number": 11,
    "type": "choice",
-   "stem": "已知 α, β 为不同平面，m ⊂ β，则“α ⊥ β”是“m ⊥ α”的 (   ) 条件",
+   "stem": "已知 α, β 为不同平面，m ⊂ β，则“α ⊥ β”是$“m \\perp \\alpha ”$的 (   ) 条件",
    "options": [
     "充分不必要条件",
     "必要不充分条件",
@@ -258,19 +258,19 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "充分条件与必要条件的判定",
-   "explanation": "• 充分性：α ⊥ β, m ⊂ β ↯ m ⊥ α（只有垂直于交线才垂直），不充分；\n• 必要性：m ⊥ α, m ⊂ β ⇒ α ⊥ β（面面垂直判定定理），成立。\n故为必要不充分条件。故选 B。",
+   "explanation": "• 充分性：$\\alpha \\perp \\beta , m \\subset \\beta ↯ m \\perp \\alpha$（只有垂直于交线才垂直），不充分；\n• 必要性：$m \\perp \\alpha , m \\subset \\beta \\Rightarrow \\alpha \\perp \\beta$（面面垂直判定定理），成立。\n故为必要不充分条件。故选 B。",
    "score": 6,
    "topic": "sets"
   },
   {
    "number": 12,
    "type": "choice",
-   "stem": "已知分段函数在 ℜ 上单调递增，则 a 的取值范围为 (   ) f(x) = {-x2 + ax - 1,x ≤ 1 3x - 2,x > 1",
+   "stem": "已知函数 $f(x) = \\begin{cases} -x^2 + ax - 1, & x \\le 1 \\\\ 3^x - 2, & x > 1 \\end{cases}$，若函数 $f(x)$ 在 $\\mathbf{R}$ 上单调递增，则 $a$ 的取值范围为 (   )",
    "options": [
-    "[2, 3)",
-    "[2, 3]",
-    "(-∞, 2]",
-    "[2, +∞)"
+    "$[2, 3)$",
+    "$[2, 3]$",
+    "$(-\\infty, 2]$",
+    "$[2, +\\infty)$"
    ],
    "optionLabels": [
     "A",
@@ -281,7 +281,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "分段函数单调性与衔接条件",
-   "explanation": "① 左段二次函数在 (-∞, 1] 递增：对称轴 a\n2 ≥ 1 ⇒ a ≥ 2；\n② 衔接点 x = 1 处不下降：-12 + a - 1 ≤ 31 - 2 ⇒ a - 2 ≤ 1 ⇒ a ≤ 3。\n取交集得 2 ≤ a ≤ 3，即 a ∈ [2, 3]。故选 B。",
+   "explanation": "① 左段二次函数在 $(-\\infty, 1]$ 上递增：对称轴 $\\frac{a}{2} \\ge 1 \\Rightarrow a \\ge 2$；\n② 衔接点 $x = 1$ 处不下降：$-1^2 + a \\cdot 1 - 1 \\le 3^1 - 2 \\Rightarrow a - 2 \\le 1 \\Rightarrow a \\le 3$。\n取交集得 $2 \\le a \\le 3$，即 $a \\in [2, 3]$。故选 B。",
    "score": 6,
    "topic": "function"
   },
@@ -294,7 +294,7 @@
    "answer": "",
    "answerText": "5",
    "knowledge": "对数与分数指数幂计算",
-   "explanation": "lg 100 = 2，91/2 = √9 = 3，故原式 = 2 + 3 = 5。",
+   "explanation": "$lg 100 = 2$，$91/2 = \\sqrt{9} = 3$，故原式 $= 2 + 3 = 5$。",
    "score": 6,
    "topic": "function"
   },
@@ -307,22 +307,23 @@
    "answer": "",
    "answerText": "1/3",
    "knowledge": "任意角三角函数坐标定义",
-   "explanation": "r = √(42 + 32) = 5，则 cos α = 4/5，sin α = 3/5。\n代入代数式：1 - 4/5\n3/5 = 1/5\n3/5 = 1\n3 。",
+   "explanation": "$r = \\sqrt (42 + 32) = 5$，则 $cos \\alpha = 4/5$，$sin \\alpha = 3/5$。\n代入代数式：$1 - 4/\\frac{5}{3}/5 = 1/\\frac{5}{3}/5 = \\frac{1}{3}$ 。",
    "score": 6,
    "topic": "trig"
   },
   {
    "number": 15,
    "type": "fill",
-   "stem": "在 ΔABC 中，BD⃗ = (1/3)BC⃗，AB⃗ = a，AC⃗ = b，用 a, b 表示 AD⃗ = ______",
+   "stem": "如图，在 $\\triangle ABC$ 中，$\\vec{BD} = \\frac{1}{3}\\vec{BC}$，$\\vec{AB} = a$，$\\vec{AC} = b$，用 $a, b$ 表示 $\\vec{AD}$，则 $\\vec{AD} =$ ______。",
    "options": [],
    "optionLabels": [],
-   "answer": "",
+   "answer": "(2/3)a+(1/3)b",
    "answerText": "(2/3)a + (1/3)b",
    "knowledge": "平面向量分解定理",
-   "explanation": "BC⃗ = b - a ⇒ BD⃗ = 1\n3(b - a)。\nAD⃗ = a + 1\n3(b - a) = 2\n3a + 1\n3b。\nA\nB\nC\nD\na\nb",
+   "explanation": "$\\vec{BC} = b - a \\Rightarrow \\vec{BD} = \\frac{1}{3}(b - a)$。\n$\\vec{AD} = a + \\frac{1}{3}(b - a) = \\frac{2}{3}a + \\frac{1}{3}b$。",
    "score": 6,
-   "topic": "vector"
+   "topic": "vector",
+   "fig": "data/img/math/fig-2026-q15.png"
   },
   {
    "number": 16,
@@ -340,13 +341,13 @@
   {
    "number": 17,
    "type": "fill",
-   "stem": "已知 sin(3π/2 + α) = 1/3，求 cos α = ______",
+   "stem": "已知 $sin(3\\pi /2 + \\alpha ) = 1/3$，求 cos α = ______",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "-1/3",
    "knowledge": "诱导公式应用",
-   "explanation": "由诱导公式 sin(3π/2 + α) = -cos α = 1/3，故 cos α = -1/3。",
+   "explanation": "由诱导公式 $sin(3\\pi /2 + \\alpha ) = -cos \\alpha = 1/3$，故 $cos \\alpha = -1/3$。",
    "score": 6,
    "topic": "trig"
   },
@@ -357,22 +358,22 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "3√2 π",
+   "answerText": "$3\\sqrt{2} \\pi$",
    "knowledge": "圆台侧面积公式",
-   "explanation": "上底半径 r1 = 1，下底半径 r2 = 2，母线长 l = √[12 + (2 - 1)2] = √2。\n侧面积 S侧 = π (r1 + r2) l = π · (1 + 2) · √2 = 3√2 π。",
+   "explanation": "上底半径 $r_{1} = 1$，下底半径 $r_{2} = 2$，母线长 $l = \\sqrt [12 + (2 - 1)2] = \\sqrt{2}$。\n侧面积 S侧 $= \\pi (r_{1} + r_{2}) l = \\pi \\cdot (1 + 2) \\cdot \\sqrt{2} = 3\\sqrt{2} \\pi$。",
    "score": 6,
    "topic": "geometry"
   },
   {
    "number": 19,
    "type": "essay",
-   "stem": "已知函数 f(x) = √(x + 1)。(1) 求函数 f(x) 的定义域；(2) 判断并证明函数 f(x) 的单调性。",
+   "stem": "已知函数 $f(x) = \\sqrt (x + 1)$。(1) 求函数 f(x) 的定义域；(2) 判断并证明函数 f(x) 的单调性。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 解：要使函数有意义，需被开方数 x + 1 ≥ 0 ⇒ x ≥ -1。[2分]\n故函数 f(x) 的定义域为 [-1, +∞)。[4分]\n(2) 判断并证明：\n判断：函数 f(x) 在 [-1, +∞) 上单调递增。[5分]\n证明：任取 x1, x2 ∈ [-1, +∞)，且 x1 < x2。[6分]\nf(x1) - f(x2) = √(x1 + 1) - √(x2 + 1)\n=\n[√(x1+1) - √(x2+1)][√(x1+1) + √(x2+1)]\n√(x1+1) + √(x2+1)\n=\nx1 - x2\n√(x1+1) + √(x2+1)\n[8分]\n因为 x1 < x2 ⇒ x1 - x2 < 0，且分母 √(x1+1) + √(x2+1) > 0，[9分]\n所以 f(x1) - f(x2) < 0 ⇒ f(x1) < f(x2)。\n故函数 f(x) 在 [-1, +∞) 上单调递增。[10分]",
+   "explanation": "(1) 解：要使函数有意义，需被开方数 $x + 1 \\geq 0 \\Rightarrow x \\geq -1$。[2分]\n故函数 f(x) 的定义域为 [-1, +∞)。[4分]\n(2) 判断并证明：\n判断：函数 f(x) 在 [-1, +∞) 上单调递增。[5分]\n证明：任取 x1, x2 ∈ [-1, +∞)，且 x1 < x2。[6分$] f(x_{1}) - f(x_{2}) = \\sqrt (x_{1} + 1) - \\sqrt (x_{2} + 1) = [\\sqrt (x_{1}+1) - \\sqrt (x_{2}+1)][\\sqrt (x_{1}+1) + \\sqrt (x_{2}+1)] \\sqrt (x_{1}+1) + \\sqrt (x_{2}+1) = x_{1} - x_{2} \\sqrt (x_{1}+1) + \\sqrt (x_{2}+1) [8$分]\n因为 $x_{1} < x_{2} \\Rightarrow x_{1} - x_{2} < 0$，且分母 $\\sqrt (x_{1}+1) + \\sqrt (x_{2}+1) > 0$，[9分]\n所以 $f(x_{1}) - f(x_{2}) < 0 \\Rightarrow f(x_{1}) < f(x_{2})$。\n故函数 f(x) 在 [-1, +∞) 上单调递增。[10分]",
    "score": 10,
    "topic": "function"
   },
@@ -385,35 +386,36 @@
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 解：总人数 150 + 100 = 250 人。[1分]\n抽样比例为 5 / 250 = 1 / 50。[2分]\n高一年级应抽取人数为 150 × (1/50) = 3 人。（高二抽取 2 人）。[4分]\n(2) 解：记高一3人为 A1, A2, A3，高二2人为 B1, B2。[5分]\n从5人中任取2人的基本事件总数为 n = C5\n2 = 10 种。[7分]\n设事件 M 为“高一、高二各有1人”，包含基本事件数为 m = C3\n1 × C2\n1 = 3 × 2 = 6 种。[8分]\n概率为 P(M) = m / n = 6 / 10 = 3 / 5（即 0.6）。[10分]",
+   "explanation": "(1) 解：总人数 $150 + 100 = 250$ 人。[1分]\n抽样比例为 $5 / 250 = 1 / 50$。[2分]\n高一年级应抽取人数为 $150 \\times (1/50) = 3$ 人。（高二抽取 2 人）。[4分]\n(2) 解：记高一3人为 A1, A2, A3，高二2人为 B1, B2。[5分]\n从5人中任取2人的基本事件总数为 $n = C_{5} 2 = 10$ 种。[7分]\n设事件 M 为“高一、高二各有1人”，包含基本事件数为 $m = C_{3} 1 \\times C_{2} 1 = 3 \\times 2 = 6$ 种。[8分]\n概率为 $P(M) = m / n = 6 / 10 = 3 / 5$（即 0.6）。[10分]",
    "score": 10,
    "topic": "function"
   },
   {
    "number": 21,
    "type": "essay",
-   "stem": "在 ΔABC 中，A = π/4, B = π/3, b = √6。(1) 求边长 a 的值；(2) 求 ΔABC 的面积 SΔABC。",
+   "stem": "在 ΔABC 中，$A = \\pi /4, B = \\pi /3, b = \\sqrt{6}$。(1) 求边长 a 的值；(2) 求 ΔABC 的面积 SΔABC。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 解：由正弦定理\na\nsin A =\nb\nsin B ，得：a = b · sin A\nsin B 。[2分]\n代入数据：a = √6 × (√2/2)\n√3/2\n= √12\n√3 = 2。[5分]\n(2) 解：C = π - A - B = π - π/4 - π/3 = 5π/12。[6分]\nsin C = sin(π/4 + π/3) = sinπ\n4cosπ\n3 + cosπ\n4sinπ\n3 = √2 + √6\n4\n。[8分]\n由面积公式：SΔABC = 1\n2 a b sin C = 1\n2 × 2 × √6 × √2 + √6\n4\n= 3 + √3\n2\n。[10分]",
+   "explanation": "(1) 解：由正弦定理\n$a sin A = b sin B$ ，得：$a = b \\cdot sin A sin B$ 。[2分]\n代入数据：$a = \\sqrt{6} \\times (\\sqrt{2}/2) \\sqrt{3}/2 = \\sqrt{12} \\sqrt{3} = 2$。[5分]\n(2) 解：$C = \\pi - A - B = \\pi - \\pi /4 - \\pi /3 = 5\\pi /12$。[6分$] sin C = sin(\\pi /4 + \\pi /3) = sin\\pi 4cos\\pi 3 + cos\\pi 4sin\\pi 3 = \\sqrt{2} + \\frac{\\sqrt{6}}{4}$\n。[8分]\n由面积公式：$S_{\\triangle ABC} = \\frac{1}{2} a b sin C = \\frac{1}{2} \\times 2 \\times \\sqrt{6} \\times \\sqrt{2} + \\frac{\\sqrt{6}}{4} = 3 + \\frac{\\sqrt{3}}{2}$\n。[10分]",
    "score": 10,
    "topic": "function"
   },
   {
    "number": 22,
    "type": "essay",
-   "stem": "直三棱柱 ABC-A1B1C1 中，AC ⊥ BC, AC=4, BC=2, CC1=2√3, D,E,F为中点。(1) 求证：AC1 ∥ 平面 DEF；(2) 求三棱锥 G-DEF 的体积（G为 A1C1 上任意一点）。",
+   "stem": "直三棱柱 ABC-A1B1C1 中，$AC \\perp BC, AC=4, BC=2, CC_{1}=2\\sqrt{3}, D,E,F$为中点。(1) 求证：$AC_{1} \\parallel$ 平面 DEF；(2) 求三棱锥 G-DEF 的体积（G为 A1C1 上任意一点）。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 证明：在 ΔABC 中，D, E 为中点 ⇒ DE ∥ AC。[2分]\n在 ΔBCC1 中，E, F 为中点 ⇒ EF ∥ BC1。[4分]\n因为 DE ∩ EF = E，AC ∩ BC1 = C，所以 **平面 DEF ∥ 平面 ABC1**。[5分]\n又 AC1 ⊂ 平面 ABC1，故 **AC1 ∥ 平面 DEF**。[6分]\n(2) 解：因为 A1C1 ∥ AC ∥ DE ⇒ A1C1 ∥ 平面 DEF。[7分]\n所以任意点 G ∈ A1C1 到平面 DEF 的距离与点 C1 的距离相同，得 VG-DEF = VC1-DEF。[8分]\n等体积转换：VC1-DEF = VD-C1EF。\n因为 DE ⊥ AC 且 DE ⊥ CC1 ⇒ DE ⊥ 平面 BCC1B1，故高 DE = 2。[9分]\n在侧面 BCC1B1 中，SΔC1EF = 1\n2 × C1F × EC = 1\n2 × √3 × 1 = √3\n2 。[11分]\n故体积 VG-DEF = 1\n3 × SΔC1EF × DE = 1\n3 × √3\n2 × 2 = √3\n3 。[12分]\nG\nA₁\nB₁\nC₁\nA\nB\nC\nD\nE\nF",
+   "explanation": "(1) 证明：在 $\\triangle ABC$ 中，$D, E$ 分别为 $AB, BC$ 的中点 $\\Rightarrow DE \\parallel AC$。[2分]\n在 $\\triangle BCC_1$ 中，$E, F$ 分别为 $BC, CC_1$ 的中点 $\\Rightarrow EF \\parallel BC_1$。[4分]\n因为 $DE \\cap EF = E$，$AC \\cap BC_1 = C$，所以平面 $DEF \\parallel$ 平面 $ABC_1$。[5分]\n又 $AC_1 \\subset$ 平面 $ABC_1$，故 $AC_1 \\parallel$ 平面 $DEF$。[6分]\n(2) 解：因为 $A_1C_1 \\parallel AC \\parallel DE \\Rightarrow A_1C_1 \\parallel$ 平面 $DEF$，[7分]\n所以 $A_1C_1$ 上任意点 $G$ 到平面 $DEF$ 的距离与点 $C_1$ 到平面 $DEF$ 的距离相同，得 $V_{G-DEF} = V_{C_1-DEF}$。[8分]\n等体积转换：$V_{C_1-DEF} = V_{D-C_1EF}$。\n因为 $DE \\perp AC$ 且 $DE \\perp CC_1 \\Rightarrow DE \\perp$ 平面 $BCC_1B_1$，故高 $DE = 2$。[9分]\n在侧面 $BCC_1B_1$ 中，$S_{\\triangle C_1EF} = \\frac{1}{2} \\times C_1F \\times EC = \\frac{1}{2} \\times \\sqrt{3} \\times 1 = \\frac{\\sqrt{3}}{2}$。[11分]\n故体积 $V_{G-DEF} = \\frac{1}{3} \\times S_{\\triangle C_1EF} \\times DE = \\frac{1}{3} \\times \\frac{\\sqrt{3}}{2} \\times 2 = \\frac{\\sqrt{3}}{3}$。[12分]",
    "score": 12,
-   "topic": "function"
+   "topic": "function",
+   "fig": "data/img/math/fig-2026-q22.png"
   }
  ],
  "topicCounts": {

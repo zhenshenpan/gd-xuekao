@@ -12,7 +12,7 @@
   {
    "number": 1,
    "type": "choice",
-   "stem": "已知集合 M = {0, 2, 4}，N = {1, 2, 3}，P = {0, 3}，则 (M ∪ N) ∩ P = (   )",
+   "stem": "已知集合 $M = {0, 2, 4}$，$N = {1, 2, 3}$，$P = {0, 3}$，则 $(M \\cup N) \\cap P = ( )$",
    "options": [
     "{0, 1, 2, 3, 4}",
     "{0, 3}",
@@ -28,14 +28,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "集合的并集与交集混合运算",
-   "explanation": "① 先求并集：M ∪ N = {0, 2, 4} ∪ {1, 2, 3} = {0, 1, 2, 3, 4}；\n② 再求交集：(M ∪ N) ∩ P = {0, 1, 2, 3, 4} ∩ {0, 3} = {0, 3}。故选 B。",
+   "explanation": "① 先求并集：$M \\cup N = {0, 2, 4} \\cup {1, 2, 3} = {0, 1, 2, 3, 4}$；\n② 再求交集：$(M \\cup N) \\cap P = {0, 1, 2, 3, 4} \\cap {0, 3} = {0, 3}$。故选 B。",
    "score": 4,
    "topic": "sets"
   },
   {
    "number": 2,
    "type": "choice",
-   "stem": "函数 y = lg(x + 1) 的定义域是 (   )",
+   "stem": "函数 $y = lg(x + 1)$ 的定义域是 (   )",
    "options": [
     "(-∞, +∞)",
     "(0, +∞)",
@@ -51,14 +51,14 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "常用对数函数的真数大于零约束",
-   "explanation": "要使对数函数有意义，需满足真数大于零：\nx + 1 > 0 ⇒ x > -1。\n用区间表示为 (-1, +∞)。故选 C。",
+   "explanation": "要使对数函数有意义，需满足真数大于零：\n$x + 1 > 0 \\Rightarrow x > -1$。\n用区间表示为 (-1, +∞)。故选 C。",
    "score": 4,
    "topic": "function"
   },
   {
    "number": 3,
    "type": "choice",
-   "stem": "设 i 为虚数单位，则复数 (1 - i)/i = (   )",
+   "stem": "设 i 为虚数单位，则复数 $(1 - i)/i = ( )$",
    "options": [
     "1 + i",
     "1 - i",
@@ -74,7 +74,7 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "复数代数形式的分式除法与 i2 = -1",
-   "explanation": "分子分母同乘以 -i 或直接化简：\n1 - i\ni = (1 - i)(-i)\ni(-i)\n= -i + i2\n1\n= -1 - i。故选 D。",
+   "explanation": "分子分母同乘以 -i 或直接化简：\n$1 - i i = (1 - i)(-i) i(-i) = -i + i_{2} 1 = -1 - i$。故选 D。",
    "score": 4,
    "topic": "complex"
   },
@@ -97,19 +97,19 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "球体体积公式与充分必要条件判定",
-   "explanation": "球体体积公式为 V = 4\n3π r3。\n• 若半径 r = 1，则体积 V = 4\n3π，故甲 ⇒ 乙；\n• 若体积 V = 4\n3π，解得半径 r = 1，故乙 ⇒ 甲。\n因此，甲是乙的充要条件。故选 C。",
+   "explanation": "球体体积公式为 $V = \\frac{4}{3}\\pi r_{3}$。\n• 若半径 $r = 1$，则体积 $V = \\frac{4}{3}\\pi$，故甲 ⇒ 乙；\n• 若体积 $V = \\frac{4}{3}\\pi$，解得半径 $r = 1$，故乙 ⇒ 甲。\n因此，甲是乙的充要条件。故选 C。",
    "score": 4,
    "topic": "geometry"
   },
   {
    "number": 5,
    "type": "choice",
-   "stem": "直线 l 过点 A(1, 2)，且与直线 y = (1/2)x + 1 垂直，则直线 l 的方程是 (   )",
+   "stem": "直线 l 过点 A(1, 2)，且与直线 $y = (1/2)x + 1$ 垂直，则直线 l 的方程是 (   )",
    "options": [
-    "y = 2x",
-    "y = -2x + 4",
-    "y = (1/2)x + 3/2",
-    "y = -(1/2)x + 5/2"
+    "$y = 2x$",
+    "$y = -2x + 4$",
+    "$y = (1/2)x + 3/2$",
+    "$y = -(1/2)x + 5/2$"
    ],
    "optionLabels": [
     "A",
@@ -120,19 +120,19 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "两条直线垂直的斜率关系 (k1k2 = -1) 与点斜式方程",
-   "explanation": "已知直线斜率 k_1 = 1\n2 ，其垂直直线的斜率 k_2 = -2。\n由点斜式方程，过点 A(1, 2) 的直线方程为：\ny - 2 = -2(x - 1) ⇒ y = -2x + 4。故选 B。",
+   "explanation": "已知直线斜率 $k_1 = \\frac{1}{2}$ ，其垂直直线的斜率 $k_2 = -2$。\n由点斜式方程，过点 A(1, 2) 的直线方程为：\n$y - 2 = -2(x - 1) \\Rightarrow y = -2x + 4$。故选 B。",
    "score": 4,
    "topic": "analytic"
   },
   {
    "number": 6,
    "type": "choice",
-   "stem": "顶点在坐标原点，准线为 x = -2 的抛物线的标准方程是 (   )",
+   "stem": "顶点在坐标原点，准线为 $x = -2$ 的抛物线的标准方程是 (   )",
    "options": [
-    "y2 = 8x",
-    "y2 = -8x",
-    "x2 = 8y",
-    "x2 = -8y"
+    "$y_{2} = 8x$",
+    "$y_{2} = -8x$",
+    "$x_{2} = 8y$",
+    "$x_{2} = -8y$"
    ],
    "optionLabels": [
     "A",
@@ -143,19 +143,19 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "抛物线的准线方程与标准方程互化",
-   "explanation": "准线方程为 x = -p\n2 = -2 ⇒ p = 4。\n焦点在 x 轴正半轴，开口向右，抛物线标准方程为：\ny2 = 2px = 8x。故选 A。",
+   "explanation": "准线方程为 $x = -p 2 = -2 \\Rightarrow p = 4$。\n焦点在 x 轴正半轴，开口向右，抛物线标准方程为：\n$y_{2} = 2px = 8x$。故选 A。",
    "score": 4,
    "topic": "analytic"
   },
   {
    "number": 7,
    "type": "choice",
-   "stem": "已知三点 A(-3, 3)，B(0, 1) 和 C(1, 0)，则 |AB⃗ + BC⃗| = (   )",
+   "stem": "已知三点 A(-3, 3)，B(0, 1) 和 C(1, 0)，则 $|\\vec{AB} + \\vec{BC}| = ( )$",
    "options": [
     "5",
     "4",
-    "√13 + √2",
-    "√13 - √2"
+    "$\\sqrt{13} + \\sqrt{2}$",
+    "$\\sqrt{13} - \\sqrt{2}$"
    ],
    "optionLabels": [
     "A",
@@ -166,19 +166,19 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "向量加法三角形法则与两点间距离公式",
-   "explanation": "由向量加法首尾相接法则：AB⃗ + BC⃗ = AC⃗。\n向量 AC⃗ = (1 - (-3), 0 - 3) = (4, -3)。\n模长：|AC⃗| = √(42 + (-3)2) = √(16 + 9) = √25 = 5。故选 A。",
+   "explanation": "由向量加法首尾相接法则：$\\vec{AB} + \\vec{BC} = \\vec{AC}$。\n向量 $\\vec{AC} = (1 - (-3), 0 - 3) = (4, -3)$。\n模长：$|\\vec{AC}| = \\sqrt (42 + (-3)2) = \\sqrt (16 + 9) = \\sqrt{25} = 5$。故选 A。",
    "score": 4,
    "topic": "vector"
   },
   {
    "number": 8,
    "type": "choice",
-   "stem": "已知角 α 的终边过点 P(√5, -2)，则下列等式不正确的是 (   )",
+   "stem": "已知角 α 的终边过点 $P(\\sqrt{5}, -2)$，则下列等式不正确的是 (   )",
    "options": [
-    "sin α = -2/3",
-    "sin(α + π) = 2/3",
-    "cos α = √5/3",
-    "tan α = √5/3"
+    "$sin \\alpha = -2/3$",
+    "$sin(\\alpha + \\pi ) = 2/3$",
+    "$cos \\alpha = \\sqrt{5}/3$",
+    "$tan \\alpha = \\sqrt{5}/3$"
    ],
    "optionLabels": [
     "A",
@@ -189,7 +189,7 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "任意角三角函数的坐标定义与诱导公式",
-   "explanation": "点 P(√5, -2)，距离 r = √[(√5)2 + (-2)2] = √(5 + 4) = 3。\n• sin α = y/r = -2/3，A正确；\n• sin(α + π) = -sin α = 2/3，B正确；\n• cos α = x/r = √5/3，C正确；\n• tan α = y/x = -2/√5 = -2√5/5 ≠ √5/3，D项不正确。故选 D。",
+   "explanation": "点 $P(\\sqrt{5}, -2)$，距离 $r = \\sqrt [(\\sqrt{5})2 + (-2)2] = \\sqrt (5 + 4) = 3$。\n$• sin \\alpha = y/r = -2/3$，A正确；\n$• sin(\\alpha + \\pi ) = -sin \\alpha = 2/3$，B正确；\n$• cos \\alpha = x/r = \\sqrt{5}/3$，C正确；\n$• tan \\alpha = y/x = -2/\\sqrt{5} = -2\\sqrt{5}/5 \\neq \\sqrt{5}/3$，D项不正确。故选 D。",
    "score": 4,
    "topic": "trig"
   },
@@ -198,10 +198,10 @@
    "type": "choice",
    "stem": "下列等式恒成立的是 (   )",
    "options": [
-    "1/3√x = x-2/3 (x ≠ 0)",
-    "(3x)2 = 3x2",
-    "log3(x2 + 1) + log3 2 = log3(x2 + 3)",
-    "log3(1 / 3x) = -x"
+    "$1/3\\sqrt{x} = x-2/3 (x \\neq 0)$",
+    "$(3x)2 = 3x_{2}$",
+    "$log_{3}(x_{2} + 1) + log_{3} 2 = log_{3}(x_{2} + 3)$",
+    "$log_{3}(1 / 3x) = -x$"
    ],
    "optionLabels": [
     "A",
@@ -212,14 +212,14 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "指数幂运算法则与对数运算性质辨析",
-   "explanation": "• A项：1/3√x = x-1/3 ≠ x-2/3，错误；\n• B项：(3x)2 = 32x ≠ 3x2\n，错误；\n• C项：log_3(x2 + 1) + log_3 2 = log_3[2(x2 + 1)] = log_3(2x2 + 2)，错误；\n• D项：log_3(1 / 3x) = log_3(3-x) = -x，恒成立，正确。故选 D。",
+   "explanation": "• A项：$1/3\\sqrt{x} = x-1/3 \\neq x-2/3$，错误；\n• B项：$(3x)2 = 32x \\neq 3x_{2}$\n，错误；\n• C项：$log_3(x_{2} + 1) + log_3 2 = log_3[2(x_{2} + 1)] = log_3(2x_{2} + 2)$，错误；\n• D项：$log_3(1 / 3x) = log_3(3-x) = -x$，恒成立，正确。故选 D。",
    "score": 4,
    "topic": "function"
   },
   {
    "number": 10,
    "type": "choice",
-   "stem": "已知数列 {an} 满足 a1 = 1，an+1 - an = 2，则前 n 项和 Sn = (   )",
+   "stem": "已知数列 {an} 满足 $a_{1} = 1$，$an+1 - an = 2$，则前 n 项和 $Sn = ( )$",
    "options": [
     "n2 + 1",
     "n2",
@@ -235,14 +235,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "等差数列前 n 项和公式 Sn = n a1 + n(n-1)d/2",
-   "explanation": "由 a_{n+1} - a_n = 2 可知，{a_n} 是首项 a_1 = 1、公差 d = 2 的等差数列。\n代入前 n 项和公式：\nS_n = n(1) + n(n - 1)\n2\n× 2 = n + n2 - n = n2。故选 B。",
+   "explanation": "由 $a_{n+1} - a_n = 2$ 可知，{a_n} 是首项 $a_1 = 1$、公差 $d = 2$ 的等差数列。\n代入前 n 项和公式：\n$S_n = n(1) + n(n - 1) 2 \\times 2 = n + n_{2} - n = n_{2}$。故选 B。",
    "score": 4,
    "topic": "sequence"
   },
   {
    "number": 11,
    "type": "choice",
-   "stem": "设 x, y 满足 { x ≤ 3, y ≤ x, y ≥ -x }，则 z = 2x + y 的最大值为 (   )",
+   "stem": "设 x, y 满足 ${ x \\leq 3, y \\leq x, y \\geq -x }$，则 $z = 2x + y$ 的最大值为 (   )",
    "options": [
     "3",
     "5",
@@ -258,7 +258,7 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "线性规划问题的可行域顶点求最值",
-   "explanation": "求解约束条件形成的可行域三个顶点坐标：\n• 联立 y = x 与 y = -x ⇒ (0, 0)；\n• 联立 x = 3 与 y = x ⇒ (3, 3)；\n• 联立 x = 3 与 y = -x ⇒ (3, -3)。\n代入目标函数 z = 2x + y：\n- 于 (0, 0)：z = 0；\n- 于 (3, 3)：z = 2(3) + 3 = 9；\n- 于 (3, -3)：z = 2(3) - 3 = 3。\n最大值为 9。故选 C。",
+   "explanation": "求解约束条件形成的可行域三个顶点坐标：\n• 联立 $y = x$ 与 $y = -x \\Rightarrow (0, 0)$；\n• 联立 $x = 3$ 与 $y = x \\Rightarrow (3, 3)$；\n• 联立 $x = 3$ 与 $y = -x \\Rightarrow (3, -3)$。\n代入目标函数 $z = 2x + y$：\n- 于 (0, 0)：$z = 0$；\n- 于 (3, 3)：$z = 2(3) + 3 = 9$；\n- 于 (3, -3)：$z = 2(3) - 3 = 3$。\n最大值为 9。故选 C。",
    "score": 4,
    "topic": "inequality"
   },
@@ -267,10 +267,10 @@
    "type": "choice",
    "stem": "已知点 A(-1, 8) 和点 B(5, 2)，则以线段 AB 为直径的圆的标准方程是 (   )",
    "options": [
-    "(x - 2)2 + (y - 5)2 = 3√2",
-    "(x - 2)2 + (y - 5)2 = 18",
-    "(x + 2)2 + (y + 5)2 = 3√2",
-    "(x + 2)2 + (y + 5)2 = 18"
+    "$(x - 2)2 + (y - 5)2 = 3\\sqrt{2}$",
+    "$(x - 2)2 + (y - 5)2 = 18$",
+    "$(x + 2)2 + (y + 5)2 = 3\\sqrt{2}$",
+    "$(x + 2)2 + (y + 5)2 = 18$"
    ],
    "optionLabels": [
     "A",
@@ -281,7 +281,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "线段中点公式与圆的标准方程求解",
-   "explanation": "① 圆心为线段 AB 的中点：x_0 = -1 + 5\n2\n= 2，y_0 = 8 + 2\n2\n= 5 ⇒ (2, 5)；\n② 半径 R = 1\n2|AB| = 1\n2√[(5 - (-1))2 + (2 - 8)2] = 1\n2√(36 + 36) = 3√2，则 R2 = 18。\n圆的标准方程为：(x - 2)2 + (y - 5)2 = 18。故选 B。",
+   "explanation": "① 圆心为线段 AB 的中点：$x_0 = -1 + \\frac{5}{2} = 2$，$y_0 = 8 + \\frac{2}{2} = 5 \\Rightarrow (2, 5)$；\n② 半径 $R = \\frac{1}{2}|AB| = \\frac{1}{2}\\sqrt [(5 - (-1))2 + (2 - 8)2] = \\frac{1}{2}\\sqrt (36 + 36) = 3\\sqrt{2}$，则 $R_{2} = 18$。\n圆的标准方程为：$(x - 2)2 + (y - 5)2 = 18$。故选 B。",
    "score": 4,
    "topic": "analytic"
   },
@@ -290,10 +290,10 @@
    "type": "choice",
    "stem": "下列不等式一定成立的是 (   )",
    "options": [
-    "x + 1/x ≥ 2 (x ≠ 0)",
-    "x2 + 1/(x2 + 1) ≥ 1 (x ∈ ℝ)",
-    "x2 + 1 ≤ 2x (x ∈ ℝ)",
-    "x2 + 5x + 6 ≥ 0 (x ∈ ℝ)"
+    "$x + 1/x \\geq 2 (x \\neq 0)$",
+    "$x_{2} + 1/(x_{2} + 1) \\geq 1 (x \\in ℝ)$",
+    "$x_{2} + 1 \\leq 2x (x \\in ℝ)$",
+    "$x_{2} + 5x + 6 \\geq 0 (x \\in ℝ)$"
    ],
    "optionLabels": [
     "A",
@@ -304,14 +304,14 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "基本不等式的应用与条件验证",
-   "explanation": "• A项：对 x < 0，x + 1/x ≤ -2，错误；\n• B项：配凑基本不等式结构：\nx2 +\n1\nx2 + 1\n= (x2 + 1) +\n1\nx2 + 1\n- 1 ≥ 2√[(x2 + 1) ·\n1\nx2 + 1\n] - 1 = 2 - 1 = 1。\n当且仅当 x = 0 时等号成立，**恒成立，正确**；\n• C项：(x - 1)2 ≤ 0 仅当 x = 1 成立，错误；\n• D项：在区间 (-3, -2) 不成立，错误。故选 B。",
+   "explanation": "• A项：对 x < 0，$x + 1/x \\leq -2$，错误；\n• B项：配凑基本不等式结构：\n$x_{2} + 1 x_{2} + 1 = (x_{2} + 1) + 1 x_{2} + 1 - 1 \\geq 2\\sqrt [(x_{2} + 1) \\cdot 1 x_{2} + 1 ] - 1 = 2 - 1 = 1$。\n当且仅当 $x = 0$ 时等号成立，**恒成立，正确**；\n• C项：$(x - 1)2 \\leq 0$ 仅当 $x = 1$ 成立，错误；\n• D项：在区间 (-3, -2) 不成立，错误。故选 B。",
    "score": 4,
    "topic": "inequality"
   },
   {
    "number": 14,
    "type": "choice",
-   "stem": "偶函数 f(x) 当 x ∈ (-∞, 0] 时，f(x) = x2 - sin x，则当 x ∈ [0, +∞) 时，f(x) = (   )",
+   "stem": "偶函数 f(x) 当 x ∈ (-∞, 0] 时，$f(x) = x_{2} - sin x$，则当 x ∈ [0, +∞) 时，$f(x) = ( )$",
    "options": [
     "x2 + sin x",
     "-x2 - sin x",
@@ -327,7 +327,7 @@
    "answer": "A",
    "answerText": "A",
    "knowledge": "利用偶函数性质求对称区间解析式",
-   "explanation": "设 x ≥ 0 ⇒ -x ≤ 0。\n代入 x ≤ 0 时的解析式得：\nf(-x) = (-x)2 - sin(-x) = x2 + sin x。\n根据偶函数性质 f(x) = f(-x) = x2 + sin x。故选 A。",
+   "explanation": "设 $x \\geq 0 \\Rightarrow -x \\leq 0$。\n代入 $x \\leq 0$ 时的解析式得：\n$f(-x) = (-x)2 - sin(-x) = x_{2} + sin x$。\n根据偶函数性质 $f(x) = f(-x) = x_{2} + sin x$。故选 A。",
    "score": 4,
    "topic": "function"
   },
@@ -350,7 +350,7 @@
    "answer": "C",
    "answerText": "C",
    "knowledge": "数据平移对平均数与方差的影响性质",
-   "explanation": "每个数据均加上常数 a = 6：\n• 新平均数：x̄' = x̄ + 6 = 4 + 6 = 10；\n• 新方差：数据相对集中程度不变，方差保持不变，s'^2 = s^2 = 3。\n故平均数和方差分别为 10 和 3。故选 C。",
+   "explanation": "每个数据均加上常数 $a = 6$：\n• 新平均数：$x̄' = x̄ + 6 = 4 + 6 = 10$；\n• 新方差：数据相对集中程度不变，方差保持不变，$s'^2 = s^2 = 3$。\n故平均数和方差分别为 10 和 3。故选 C。",
    "score": 4,
    "topic": "trig"
   },
@@ -363,20 +363,20 @@
    "answer": "",
    "answerText": "5",
    "knowledge": "等比中项的性质 x2 = a · b",
-   "explanation": "由等比中项性质得：x^2 = 5\n3 × 15 = 25。\n已知 x > 0，开平方解得 x = 5。",
+   "explanation": "由等比中项性质得：$x^2 = \\frac{5}{3} \\times 15 = 25$。\n已知 x > 0，开平方解得 $x = 5$。",
    "score": 4,
    "topic": "sequence"
   },
   {
    "number": 17,
    "type": "fill",
-   "stem": "函数 f(x) = sin x cos(x+1) + sin(x+1) cos x 的最小正周期是 ______",
+   "stem": "函数 $f(x) = sin x cos(x+1) + sin(x+1) cos x$ 的最小正周期是 ______",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "π",
    "knowledge": "两角和的正弦公式与周期 T = 2π/ω",
-   "explanation": "利用两角和公式 sin(α + β) = sin α cos β + cos α sin β 化简：\nf(x) = sin[x + (x + 1)] = sin(2x + 1)。\n最小正周期 T = 2π\n2 = π。",
+   "explanation": "利用两角和公式 $sin(\\alpha + \\beta ) = sin \\alpha cos \\beta + cos \\alpha sin \\beta$ 化简：\n$f(x) = sin[x + (x + 1)] = sin(2x + 1)$。\n最小正周期 $T = 2\\pi 2 = \\pi$。",
    "score": 4,
    "topic": "trig"
   },
@@ -389,48 +389,49 @@
    "answer": "",
    "answerText": "1/4",
    "knowledge": "排列问题与古典概型计算",
-   "explanation": "① 组成两位数基本事件总数：N = A_4^2 = 4 × 3 = 12 种；\n② 小于 20 意味着十位数字必须为 1，个位为 2, 3, 4，共 m = 3 种（12, 13, 14）；\n概率 P = 3\n12 = 1\n4 （或 0.25）。",
+   "explanation": "① 组成两位数基本事件总数：$N = A_4^2 = 4 \\times 3 = 12$ 种；\n② 小于 20 意味着十位数字必须为 1，个位为 2, 3, 4，共 $m = 3$ 种（12, 13, 14）；\n概率 $P = \\frac{3}{12} = \\frac{1}{4}$ （或 0.25）。",
    "score": 4,
    "topic": "probstat"
   },
   {
    "number": 19,
    "type": "fill",
-   "stem": "椭圆离心率 e = 1/2，焦点在 x 轴，|PF1| + |PF2| = 4，标准方程为 ______",
+   "stem": "椭圆离心率 $e = 1/2$，焦点在 x 轴，$|PF_{1}| + |PF_{2}| = 4$，标准方程为 ______",
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "x2/4 + y2/3 = 1",
+   "answerText": "$x_{2}/4 + y_{2}/3 = 1$",
    "knowledge": "椭圆定义与离心率求标准方程",
-   "explanation": "① 由定义：|PF_1| + |PF_2| = 2a = 4 ⇒ a = 2，则 a^2 = 4；\n② 由离心率：e = c\na = 1\n2 ⇒ c = 1；\n③ b^2 = a^2 - c^2 = 4 - 1 = 3。\n故椭圆标准方程为 x2/4 + y2/3 = 1。",
+   "explanation": "① 由定义：$|PF_1| + |PF_2| = 2a = 4 \\Rightarrow a = 2$，则 $a^2 = 4$；\n② 由离心率：$e = c a = \\frac{1}{2} \\Rightarrow c = 1$；\n$③ b^2 = a^2 - c^2 = 4 - 1 = 3$。\n故椭圆标准方程为 $x_{2}/4 + y_{2}/3 = 1$。",
    "score": 4,
    "topic": "analytic"
   },
   {
    "number": 20,
    "type": "essay",
-   "stem": "解三角形：等腰三角形证明与正余弦定理在 ΔABC 中，已知a cos A =b cos B 。(1) 证明：ΔABC 为等腰三角形；(2) 若 a = 2，c = 3，求 sin C 的值。",
+   "stem": "解三角形：等腰三角形证明与正余弦定理在 ΔABC 中，已知$a cos A =b cos B$ 。(1) 证明：ΔABC 为等腰三角形；(2) 若 $a = 2$，$c = 3$，求 sin C 的值。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 证明：\n由正弦定理\na\nsin A =\nb\nsin B ⇒ a = 2R sin A, b = 2R sin B。[1分]\n代入已知等式\na\ncos A =\nb\ncos B 得：\n2R sin A\ncos A = 2R sin B\ncos B ⇒ tan A = tan B [3分]\n因为 A, B ∈ (0, π)，正切函数在开区间上单调，所以 A = B。[5分]\n从而 a = b，故 ΔABC 为等腰三角形。[6分]\n(2) 解：\n由 (1) 知 a = b = 2，已知 c = 3。[7分]\n在 ΔABC 中，由余弦定理得：\ncos C = a2 + b2 - c2\n2ab\n= 22 + 22 - 32\n2 × 2 × 2\n= 4 + 4 - 9\n8\n= -1\n8\n[9分]\n因为 C ∈ (0, π)，所以 sin C > 0：\nsin C = √(1 - cos2 C) = √[1 - (-1\n8)2] = √(1 - 1\n64) = √(63\n64) = 3√7\n8\n[12分]\n答：sin C 的值为 ** 3√7\n8 **。",
+   "explanation": "(1) 证明：\n由正弦定理\n$a sin A = b sin B \\Rightarrow a = 2R sin A, b = 2R sin B$。[1分]\n代入已知等式\n$a cos A = b cos B$ 得：\n$2R sin A cos A = 2R sin B cos B \\Rightarrow tan A = tan B [3$分]\n因为 A, B ∈ (0, π)，正切函数在开区间上单调，所以 $A = B$。[5分]\n从而 $a = b$，故 ΔABC 为等腰三角形。[6分]\n(2) 解：\n由 (1) 知 $a = b = 2$，已知 $c = 3$。[7分]\n在 ΔABC 中，由余弦定理得：\n$cos C = a_{2} + b_{2} - c_{2} 2ab = 22 + 22 - \\frac{32}{2} \\times 2 \\times 2 = 4 + 4 - \\frac{9}{8} = -\\frac{1}{8} [9$分]\n因为 C ∈ (0, π)，所以 sin C > 0：\n$sin C = \\sqrt (1 - cos_{2} C) = \\sqrt [1 - (-\\frac{1}{8})2] = \\sqrt (1 - \\frac{1}{64}) = \\sqrt (\\frac{63}{64}) = 3\\sqrt \\frac{7}{8} [12$分]\n答：sin C 的值为 ** $3\\sqrt \\frac{7}{8}$ **。",
    "score": 12,
    "topic": "function"
   },
   {
    "number": 21,
    "type": "essay",
-   "stem": "立体几何：线面平行、体积计算与线面垂直证明如图3，在四棱锥 P - ABCD 中，PA ⊥ AB，PA ⊥ AD，AC ⊥ CD，∠ABC = 60°，PA = AB = BC = 2，E 是 PC 的中点。(1) 证明：AP ⊥ CD；(2) 求三棱锥 P - ABC 的体积；(3) 证明：AE ⊥ 平面 PCD。",
+   "stem": "立体几何：线面平行、体积计算与线面垂直证明如图3，在四棱锥 P - ABCD 中，$PA \\perp AB$，$PA \\perp AD$，$AC \\perp CD$，$\\angle ABC = 60^{\\circ}$，$PA = AB = BC = 2$，E 是 PC 的中点。(1) 证明：$AP \\perp CD$；(2) 求三棱锥 P - ABC 的体积；(3) 证明：$AE \\perp$ 平面 PCD。",
    "options": [],
    "optionLabels": [],
    "answer": "",
    "answerText": "见解析",
    "knowledge": "",
-   "explanation": "(1) 证明：\n已知 PA ⊥ AB 且 PA ⊥ AD。\n因为 AB ∩ AD = A，且 AB, AD ⊂ 平面 ABCD，\n根据线面垂直判定定理，得 **PA ⊥ 平面 ABCD**。[2分]\n因为直线 CD ⊂ 平面 ABCD，\n所以 **AP ⊥ CD**。[4分]\n(2) 解：\n由 (1) 知 PA ⊥ 平面 ABCD，故 PA = 2 即为三棱锥 P - ABC 的高。[5分]\n在底面 ΔABC 中，已知 AB = BC = 2，∠ABC = 60°，\n所以 ΔABC 是边长为 2 的等边三角形。[6分]\n底面积 S_{ΔABC} = √3\n4 × 22 = √3。[7分]\n因此，三棱锥 P - ABC 的体积为：\nV_{P - ABC} = 1\n3 × S_{ΔABC} × PA = 1\n3 × √3 × 2 = 2√3\n3\n[8分]\n(3) 证明：\n在等边 ΔABC 中，AC = AB = 2。\n因为 PA ⊥ 平面 ABCD，且 AC ⊂ 平面 ABCD ⇒ PA ⊥ AC，\n所以在 RtΔPAC 中，PA = 2, AC = 2 ⇒ ΔPAC 为等腰直角三角形。[9分]\n已知 E 是斜边 PC 的中点，由等腰三角形三线合一得 **AE ⊥ PC**。[10分]\n由 (1) 知 AP ⊥ CD，已知 AC ⊥ CD。\n因为 AP ∩ AC = A，且 AP, AC ⊂ 平面 PAC，\nP\nA\nB\nC\nD\nE\n所以 CD ⊥ 平面 PAC。\n又因为直线 AE ⊂ 平面 PAC，所以 **CD ⊥ AE**，即 **AE ⊥ CD**。[11分]\n因为 PC ∩ CD = C，且 PC, CD ⊂ 平面 PCD，\n根据线面垂直判定定理，可得 **AE ⊥ 平面 PCD**。[12分]",
+   "explanation": "(1) 证明：\n已知 $PA \\perp AB$ 且 $PA \\perp AD$。\n因为 $AB \\cap AD = A$，且 AB, AD ⊂ 平面 ABCD，\n根据线面垂直判定定理，得 **$PA \\perp$ 平面 ABCD**。[2分]\n因为直线 CD ⊂ 平面 ABCD，\n所以 **$AP \\perp CD$**。[4分]\n(2) 解：\n由 (1) 知 $PA \\perp$ 平面 ABCD，故 $PA = 2$ 即为三棱锥 P - ABC 的高。[5分]\n在底面 ΔABC 中，已知 $AB = BC = 2$，$\\angle ABC = 60^{\\circ}$，\n所以 ΔABC 是边长为 2 的等边三角形。[6分]\n底面积 $S_{\\triangle ABC} = \\frac{\\sqrt{3}}{4} \\times 22 = \\sqrt{3}$。[7分]\n因此，三棱锥 P - ABC 的体积为：\n$V_{P - ABC} = \\frac{1}{3} \\times S_{\\triangle ABC} \\times PA = \\frac{1}{3} \\times \\sqrt{3} \\times 2 = 2\\sqrt \\frac{3}{3} [8$分]\n(3) 证明：\n在等边 ΔABC 中，$AC = AB = 2$。\n因为 $PA \\perp$ 平面 ABCD，且 AC ⊂ 平面 $ABCD \\Rightarrow PA \\perp AC$，\n所以在 RtΔPAC 中，$PA = 2, AC = 2 \\Rightarrow \\triangle PAC$ 为等腰直角三角形。[9分]\n已知 E 是斜边 PC 的中点，由等腰三角形三线合一得 **$AE \\perp PC$**。[10分]\n由 (1) 知 $AP \\perp CD$，已知 $AC \\perp CD$。\n因为 $AP \\cap AC = A$，且 AP, AC ⊂ 平面 PAC，\nP\nA\nB\nC\nD\nE\n所以 $CD \\perp$ 平面 PAC。\n又因为直线 AE ⊂ 平面 PAC，所以 **$CD \\perp AE$**，即 **$AE \\perp CD$**。[11分]\n因为 $PC \\cap CD = C$，且 PC, CD ⊂ 平面 PCD，\n根据线面垂直判定定理，可得 **$AE \\perp$ 平面 PCD**。[12分]",
    "score": 12,
-   "topic": "function"
+   "topic": "function",
+   "fig": "data/img/math/fig-2017-q21.png"
   }
  ],
  "topicCounts": {

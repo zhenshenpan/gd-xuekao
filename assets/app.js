@@ -59,6 +59,7 @@
   function openModal(html) {
     $('#modal-root').innerHTML = `<div class="modal-mask"><div class="modal">${html}</div></div>`;
     $('#modal-root .modal-mask').addEventListener('click', e => { if (e.target.classList.contains('modal-mask')) closeModal(); });
+    typeset($('#modal-root'));
   }
   function closeModal() { $('#modal-root').innerHTML = ''; }
   function confirmModal(title, desc, okText, onOk, danger) {
@@ -162,8 +163,14 @@
     // 完形/语法填空的空位 ___21___ / ___36___
     s = s.replace(/_{2,}\s*(\d{1,2})\s*_{2,}/g, '<span class="blank">$1</span>');
     s = s.replace(/_{3,}/g, '<span class="blank gap">　</span>');
+    // 向量组合箭头（U+20D7）在部分字体缺字形，改为上划线显示
+    s = s.replace(/([A-Za-z]{1,2})⃗/g, '<span class="vec">$1</span>');
     s = s.replace(/\n/g, '<br>');
     return s;
+  }
+  function typeset(el) {
+    if (!el || !window.renderMathInElement) return;
+    try { renderMathInElement(el, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], throwOnError: false, strict: 'ignore', errorColor: 'inherit', ignoredTags: ['script', 'noscript', 'style', 'textarea', 'option', 'pre', 'code'] }); } catch (e) { }
   }
   function normAns(s) {
     return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '').replace(/[，。；：、！？“”"'’‘（）()【】\[\]{}]/g, '').replace(/／/g, '/');
@@ -378,7 +385,7 @@
     let html = `<div class="qcard" data-qno="${q.number}">${passageHTML(p, q, state.collapsible)}`;
     html += `<div class="qhead mt12"><span class="pill blue">第 ${q.number} 题</span><span class="pill">${typeName(q)}</span>${q.score ? `<span class="pill">${q.score} 分</span>` : ''}${q.knowledge ? `<span class="pill purple">${esc(q.knowledge)}</span>` : (q.topic ? `<span class="pill purple">${esc(topicName(p.subject, q.topic))}</span>` : '')}</div>`;
     if (q.type === 'essay') {
-      html += `<div class="qstem">${fmt(q.stem)}</div>`;
+      html += `<div class="qstem">${fmt(q.stem)}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" onclick="window.open(this.src,'_blank')"></div>` : ''}`;
       html += `<textarea class="essay-box" placeholder="${state.mode === 'exam' ? '在这里写下你的答案要点（选填，交卷后自评）' : '在这里写下你的思路/答案（选填，自评用）'}" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
       if (!rv && state.mode !== 'exam') html += `<div class="mt12"><button class="btn primary" data-act="reveal">查看参考答案</button></div>`;
       if (rv) {
@@ -432,15 +439,26 @@
   }
 
   /* ---------------- 整卷模考 ---------------- */
-  let exam = null; // {pid, answers:{}, idx, startedAt, timer}
+  let exam = null; // {pid, answers:{}, idx, elapsed, startedAt, tick}
   function examKey(pid) { return 'xk.exam.' + pid; }
-  function saveExam() { if (exam) jsave(examKey(exam.pid), { answers: exam.answers, idx: exam.idx, startedAt: exam.startedAt }); }
+  function examUsed() { return exam ? (exam.elapsed || 0) + Math.floor((Date.now() - exam.startedAt) / 1000) : 0; }
+  function saveExam() { if (exam) jsave(examKey(exam.pid), { answers: exam.answers, idx: exam.idx, startedAt: Date.now(), elapsed: examUsed() }); }
+  function pauseExam() {
+    if (!exam) return;
+    const used = examUsed();
+    if (exam.tick) { clearInterval(exam.tick); exam.tick = null; }
+    exam.elapsed = used; exam.startedAt = Date.now();
+    jsave(examKey(exam.pid), { answers: exam.answers, idx: exam.idx, startedAt: exam.startedAt, elapsed: used });
+    exam = null;
+  }
   async function examView(pid) {
     const meta0 = paperById(pid);
     if (meta0 && meta0.image) { location.hash = '#/paper/' + pid; return; }
     const p = await getPaper(pid);
     const saved = jload(examKey(pid), null);
-    exam = { pid, answers: saved ? saved.answers || {} : {}, idx: saved ? Math.min(saved.idx || 0, p.questions.length - 1) : 0, startedAt: saved ? saved.startedAt : Date.now(), tick: null };
+    const hasElapsed = saved && typeof saved.elapsed === 'number';
+    exam = { pid, answers: saved ? saved.answers || {} : {}, idx: saved ? Math.min(saved.idx || 0, p.questions.length - 1) : 0, elapsed: hasElapsed ? Math.max(0, saved.elapsed) : 0, startedAt: Date.now(), tick: null };
+    if (!hasElapsed) saveExam();
     const view = $('#view');
     view.innerHTML = `<div class="exam-top"><button class="btn sm exam-exit" id="ex-exit" title="退出考试（进度会保存）">${icon('back')}<span>退出</span></button>
         <div class="grow"><div class="tiny">${esc(p.shortTitle || p.title)} · 整卷模考</div><div class="row" style="gap:8px"><span class="timer" id="ex-timer">00:00</span><span class="tiny" id="ex-prog"></span></div></div>
@@ -448,7 +466,7 @@
       <div id="ex-body"></div>`;
     const body = $('#ex-body');
     const duration = (p.duration || 90) * 60;
-    function tickTimer() { const el = $('#ex-timer'); if (!el) return; const used = Math.floor((Date.now() - exam.startedAt) / 1000); el.textContent = fmtTime(used); const left = duration - used; if (left <= 0) { clearInterval(exam.tick); doSubmit(true); } else if (left <= 300) el.style.color = 'var(--red)'; }
+    function tickTimer() { const el = $('#ex-timer'); if (!el || !exam) return; const used = examUsed(); el.textContent = fmtTime(used); const left = duration - used; if (left <= 0) { clearInterval(exam.tick); exam.tick = null; doSubmit(true); } else if (left <= 300) el.style.color = 'var(--red)'; }
     function renderQ() {
       const q = p.questions[exam.idx];
       const chosen = exam.answers[q.number] || '';
@@ -463,6 +481,7 @@
       $('#ex-prev').onclick = () => { exam.idx--; saveExam(); renderQ(); window.scrollTo(0, 0); };
       $('#ex-next').onclick = () => { if (exam.idx === p.questions.length - 1) trySubmit(); else { exam.idx++; saveExam(); renderQ(); window.scrollTo(0, 0); } };
       bindQuestionCard(body, p, q, { revealed: false }, null);
+      typeset(body);
     }
     function openSheet() {
       const ans = exam.answers;
@@ -477,8 +496,8 @@
       confirmModal('确认交卷？', un ? `还有 ${un} 道题未作答，交卷后未答题按 0 分计。` : '全部题目已作答，交卷后立即出分并显示解析。', '交卷', () => doSubmit(false));
     }
     async function doSubmit(auto) {
-      clearInterval(exam.tick);
-      const usedSec = Math.floor((Date.now() - exam.startedAt) / 1000);
+      if (exam.tick) { clearInterval(exam.tick); exam.tick = null; }
+      const usedSec = examUsed();
       let objScore = 0, objTotal = 0, right = 0, wrong = 0, blank = 0, essayQ = 0;
       p.questions.forEach(q => {
         const given = exam.answers[q.number];
@@ -501,7 +520,7 @@
       if (auto) toast('考试时间到，已自动交卷');
       location.hash = '#/result/' + pid;
     }
-    $('#ex-exit').onclick = () => { confirmModal('退出考试？', '作答进度会保存，下次可以继续。', '退出', () => { saveExam(); clearInterval(exam.tick); exam = null; location.hash = '#/paper/' + pid; }); };
+    $('#ex-exit').onclick = () => { confirmModal('退出考试？', '作答进度和已用时间都会保存，下次进入继续计时。', '退出', () => { pauseExam(); location.hash = '#/paper/' + pid; }); };
     $('#ex-sheet').onclick = openSheet;
     $('#ex-submit').onclick = trySubmit;
     renderQ(); tickTimer(); exam.tick = setInterval(tickTimer, 1000);
@@ -542,9 +561,11 @@
         const q = p.questions.find(x => x.number === +el.dataset.q); const given = pr.answers[q.number];
         const ev = (pr.essayEval || {})[q.number];
         const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: q.type === 'essay' ? true : true, correct: q.type === 'fill' ? checkFill(given, q) : (q.type === 'essay' ? ev === 'ok' : given === q.answer), mode: q.type === 'essay' ? 'result-eval' : 'review', selfDone: !!ev, collapsible: false };
-        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(q.qid)}<div class="modal-actions"><button class="btn primary" id="rm-close">关闭</button></div>`);
+        const wrongRec = prog.q[q.qid] && prog.q[q.qid].wrongCount > 0;
+        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(q.qid)}<div class="modal-actions">${wrongRec ? `<button class="btn" id="rm-similar">🔁 举一反三</button>` : ''}<button class="btn primary" id="rm-close">关闭</button></div>`);
         bindNoteBox($('#modal-root'));
         $('#rm-close').onclick = closeModal;
+        const simBtn = $('#rm-similar'); if (simBtn) simBtn.onclick = () => startSimilar(p, q, '#/result/' + pid);
         if (q.type === 'essay') {
           const apply = ok => {
             pr.essayEval = pr.essayEval || {}; pr.essayEval[q.number] = ok ? 'ok' : 'bad';
@@ -594,6 +615,7 @@
         const nb = document.createElement('div'); nb.innerHTML = noteBoxHTML(q.qid);
         if (nb.innerHTML) { body.appendChild(nb); bindNoteBox(nb); }
       }
+      typeset(body);
     }
     function afterAnswer(ok) {
       if (!drill.state.recorded) {
@@ -614,6 +636,35 @@
     };
     $('#dr-back').onclick = () => { location.hash = drill.backHref || '#/topics'; };
   }
+  /* ---------------- 举一反三：同考点同类题 ---------------- */
+  async function collectSimilar(p, q, n) {
+    if (!q.topic) return [];
+    const metas = manifest.papers.filter(m => m.subject === p.subject && m.file && !m.image && m.id !== p.id);
+    const out = [];
+    for (const m of metas) {
+      try {
+        const pp = await getPaper(m.id);
+        pp.questions.forEach(x => {
+          if (x.topic === q.topic && x.type !== 'essay' && x.options && x.options.length) out.push({ p: pp, q: x });
+        });
+      } catch (e) { }
+    }
+    const yr = (p.meta && p.meta.year) || 2026;
+    out.sort((a, b) => Math.abs(((a.p.meta && a.p.meta.year) || 2020) - yr) - Math.abs(((b.p.meta && b.p.meta.year) || 2020) - yr));
+    const picks = []; const byYear = {};
+    for (const it of out) { const y = (it.p.meta && it.p.meta.year) || 0; byYear[y] = (byYear[y] || 0) + 1; if (byYear[y] <= 1) picks.push(it); if (picks.length >= n) break; }
+    if (picks.length < n) for (const it of out) { if (picks.length >= n) break; if (!picks.includes(it)) picks.push(it); }
+    return picks;
+  }
+  async function startSimilar(p, q, backHref) {
+    if (!q.topic) { toast('这道题没有标注考点，暂时无法举一反三'); return; }
+    toast('正在挑选同考点题目…');
+    const list = await collectSimilar(p, q, 5);
+    if (!list.length) { toast('题库里暂时没有同考点的其他题目'); return; }
+    closeModal();
+    startDrill({ title: `举一反三 · ${topicName(p.subject, q.topic)}`, sub: p.subject, list, mode: 'similar', backHref: backHref || '#/review' });
+  }
+
   function finishDrill() {
     const d = drill; drill = null;
     const t = d.stats.right + d.stats.wrong;
@@ -716,9 +767,10 @@
     $$('.review-item', $('#view')).forEach(el => el.onclick = async () => {
       const qid = el.dataset.qid; const r = prog.q[qid];
       const p = await getPaper(r.pid); const q = p.questions.find(x => x.number === r.num); if (!q) return;
-      openModal(`<div>${questionCardHTML(p, q, { chosen: '', given: '', revealed: true, correct: false, mode: 'review', collapsible: false }).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(qid)}<div class="modal-actions"><button class="btn primary" id="rv-close">关闭</button></div>`);
+      openModal(`<div>${questionCardHTML(p, q, { chosen: '', given: '', revealed: true, correct: false, mode: 'review', collapsible: false }).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(qid)}<div class="modal-actions"><button class="btn" id="rv-similar">🔁 举一反三</button><button class="btn primary" id="rv-close">关闭</button></div>`);
       bindNoteBox($('#modal-root'));
       $('#rv-close').onclick = closeModal;
+      $('#rv-similar').onclick = () => startSimilar(p, q, '#/review');
     });
     const startList = async ids => {
       const list = [];
@@ -822,7 +874,7 @@
     ${weak.length ? `<div class="section-title">薄弱考点 TOP${weak.length}</div><div class="card">${weak.map(w => `<div class="list-row"><div class="grow"><div style="font-weight:600;font-size:14.5px">${esc(topicName(w.sub, w.tid))} <span class="tiny">· ${subMap[w.sub]?.name}</span></div><div class="bar mt4"><i class="red" style="width:${w.acc}%"></i></div></div><span class="pill red">${w.acc}%</span></div>`).join('')}</div>` : ''}
     ${(prog.sessions || []).filter(s => s.type === 'exam').length >= 2 ? `<div class="section-title">模考成绩走势（最近 12 次）</div><div class="card">${chartSVG(prog.sessions)}<div class="tiny">按客观题得分率绘制</div></div>` : ''}
     <div class="section-title">最近学习记录</div>
-    <div class="card">${sess.length ? sess.map(s => `<div class="list-row"><div class="grow"><div style="font-weight:600;font-size:14px">${esc(s.title)}</div><div class="tiny">${new Date(s.ts).toLocaleString('zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })} · ${s.type === 'exam' ? '整卷模考' : s.type === 'review' ? '错题复习' : '考点专项'}</div></div><span class="pill ${s.type === 'exam' ? 'blue' : s.type === 'review' ? 'red' : 'green'}">${s.totalScore ? `${s.score}/${s.totalScore} 分` : `${s.right}/${s.total} 题`}</span></div>`).join('') : '<div class="empty">还没有学习记录，去做一套卷子吧</div>'}</div>
+    <div class="card">${sess.length ? sess.map(s => `<div class="list-row"><div class="grow"><div style="font-weight:600;font-size:14px">${esc(s.title)}</div><div class="tiny">${new Date(s.ts).toLocaleString('zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })} · ${s.type === 'exam' ? '整卷模考' : s.type === 'review' ? '错题复习' : s.type === 'similar' ? '举一反三' : '考点专项'}</div></div><span class="pill ${s.type === 'exam' ? 'blue' : s.type === 'review' ? 'red' : 'green'}">${s.totalScore ? `${s.score}/${s.totalScore} 分` : `${s.right}/${s.total} 题`}</span></div>`).join('') : '<div class="empty">还没有学习记录，去做一套卷子吧</div>'}</div>
     <div class="section-title">设置</div>
     <div class="card">
       <div class="kv"><span>外观主题</span><div class="seg"><button class="${settings.theme === 'system' ? 'on' : ''}" data-theme="system">跟随系统</button><button class="${settings.theme === 'light' ? 'on' : ''}" data-theme="light">浅色</button><button class="${settings.theme === 'dark' ? 'on' : ''}" data-theme="dark">深色</button></div></div>
@@ -855,8 +907,9 @@
   async function render() {
     const token = ++renderToken;
     closeModal();
+    if (exam) pauseExam(); // 离开模考页面即暂停计时（含点侧栏切走）
     const parts = parseHash(); const view = $('#view');
-    const go = (nav, html) => { if (token !== renderToken) return false; currentNav = nav; renderShell(nav); view.innerHTML = html; view.scrollTop = 0; return true; };
+    const go = (nav, html) => { if (token !== renderToken) return false; currentNav = nav; renderShell(nav); view.innerHTML = html; view.scrollTop = 0; typeset(view); return true; };
     try {
       if (!manifest) { await loadManifest(); }
       const r = parts[0] || 'home';
