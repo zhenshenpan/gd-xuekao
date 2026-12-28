@@ -1,0 +1,429 @@
+{
+ "id": "math-real-2025",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2025,
+ "kind": "real",
+ "title": "2025年 广东学考数学真题",
+ "shortTitle": "2025年真题",
+ "duration": 90,
+ "totalScore": 150,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "已知集合 M = {0, 1, 2}，集合 N = {1, 2, 3}，则 M ∩ N = (   )",
+   "options": [
+    "{1, 2}",
+    "{0, 1, 2}",
+    "{1, 2, 3}",
+    "{0, 1, 2, 3}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "集合的交集运算",
+   "explanation": "根据交集的定义，M ∩ N 表示属于集合 M 且属于集合 N 的公共元素。\n对比集合 M = {0, 1, 2} 与 N = {1, 2, 3}，公共元素为 1, 2，故 M ∩ N = {1, 2}。故选 A。",
+   "score": 6,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "复数 z = 4 - 3i 在复平面对应的点位于 (   )",
+   "options": [
+    "第一象限",
+    "第二象限",
+    "第三象限",
+    "第四象限"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "复数的几何意义与象限判断",
+   "explanation": "复数 z = a + bi (a, b ∈ ℜ) 在复平面内对应的点坐标为 (a, b)。\n对于复数 z = 4 - 3i，实部 a = 4 > 0，虚部 b = -3 < 0。\n点 (4, -3) 的横坐标为正、纵坐标为负，故位于第四象限。故选 D。",
+   "score": 6,
+   "topic": "complex"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "函数 f(x) = ln(x - 1) 的定义域是 (   )",
+   "options": [
+    "[1, +∞)",
+    "(1, +∞)",
+    "(-∞, 1]",
+    "(-∞, 1)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "对数函数的真数大于零条件",
+   "explanation": "要使对数函数 f(x) = ln(x - 1) 有意义，需真数部分大于 0，即：\nx - 1 > 0 ⇒ x > 1。\n用区间形式表示为 (1, +∞)。故选 B。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "设命题 P: ∀ x ∈ ℜ, |x| ≥ 0，则 P 的否定是 (   )",
+   "options": [
+    "∀ x ∈ ℜ, |x| ≤ 0",
+    "∀ x ∈ ℜ, |x| < 0",
+    "∃ x ∈ ℜ, |x| ≥ 0",
+    "∃ x ∈ ℜ, |x| < 0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "全称命题的否定规律",
+   "explanation": "全称命题“∀ x ∈ M, p(x)”的否定是特称命题“∃ x ∈ M, ¬p(x)”。\n变换步骤：① 全称量词“∀”变为存在量词“∃”；② 结论“|x| ≥ 0”否定为“|x| < 0”。\n故 ¬P 为：∃ x ∈ ℜ, |x| < 0。故选 D。",
+   "score": 6,
+   "topic": "sets"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "已知函数 f(x) = ex，则正确的是 (   )",
+   "options": [
+    "f(-1) = -f(1)",
+    "f(-1) = f(1)",
+    "f(1) > f(0)",
+    "f(1) < f(0)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "指数函数的单调性与函数值比较",
+   "explanation": "指数函数 f(x) = ex 的底数 e ≈ 2.718 > 1，故 f(x) 在 ℜ 上单调递增。\n• 计算点值：f(1) = e1 = e，f(0) = e0 = 1，f(-1) = e-1 = 1/e。\n• 因为 1 > 0 且 f(x) 递增，所以 f(1) > f(0)（即 e > 1），选项 C 正确。故选 C。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "已知向量 a = (2, x)，b = (-2, 1)，若 a // b，则 x = (   )",
+   "options": [
+    "-1",
+    "1",
+    "-4",
+    "4"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "平面向量共线（平行）的坐标条件",
+   "explanation": "若 a = (x1, y1)，b = (x2, y2)，则 a // b ⇔ x1y2 - x2y1 = 0。\n代入数据：2 × 1 - (-2) × x = 0 ⇒ 2 + 2x = 0 ⇒ 2x = -2 ⇒ x = -1。故选 A。",
+   "score": 6,
+   "topic": "vector"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "8位学生数学分数：85, 93, 95, 92, 88, 92, 95, 90，第25百分位数为 (   )",
+   "options": [
+    "88",
+    "89",
+    "90",
+    "94"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "百分位数的计算方法",
+   "explanation": "① 将样本数据从小到大排序：85, 88, 90, 92, 92, 93, 95, 95（共 n = 8 个数据）。\n② 计算位置指数：i = n × 25% = 8 × 0.25 = 2（整数）。\n③ 根据规定，若 i 为整数，则第 25 百分位数为第 i 项与第 i+1 项的算术平均值：\n即第 2 项（88）与第 3 项（90）的平均数：88 + 90\n2\n= 89。故选 B。",
+   "score": 6,
+   "topic": "probstat"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "已知 sin(π/2 + α) = 1/3，则 cos α = (   )",
+   "options": [
+    "1/3",
+    "-1/3",
+    "2√2/3",
+    "-2√2/3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "三角函数诱导公式",
+   "explanation": "根据诱导公式 sin(π/2 + α) = cos α。\n已知 sin(π/2 + α) = 1/3，直接得出 cos α = 1/3。故选 A。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "得到 y = sin(2x + π/4) 的图象，只需把 y = sin 2x 的图象上所有点 (   )",
+   "options": [
+    "向左平移 π/4 个单位长度",
+    "向右平移 π/4 个单位长度",
+    "向左平移 π/8 个单位长度",
+    "向右平移 π/8 个单位长度"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "三角函数图像平移法则（提取自变量系数）",
+   "explanation": "将目标解析式提取系数 2：y = sin[2(x + π/8)]。\n对比 y = sin 2x，相当于用 x + π/8 替换原式中的 x。\n根据“左加右减”原则，加上 π/8 表示将图像向左平移 π/8 个单位长度。故选 C。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "已知 x, y > 0，且 2x + y = 4，则 xy 的最大值为 (   )",
+   "options": [
+    "2√2",
+    "2",
+    "4√2",
+    "4"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "基本不等式（均值不等式）求乘积最大值",
+   "explanation": "因为 x, y > 0，所以 2x > 0, y > 0。\n由基本不等式 a + b ≥ 2√(ab) 得：\n2x + y ≥ 2√(2x · y) = 2√(2xy)。\n代入 2x + y = 4：4 ≥ 2√(2xy) ⇒ √(2xy) ≤ 2 ⇒ 2xy ≤ 4 ⇒ xy ≤ 2。\n当且仅当 2x = y = 2，即 x = 1, y = 2 时等号成立。故 xy 的最大值为 2。故选 B。",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "直线 a, b 分别在平面 α, β 内，“a, b 相交”是“α, β 相交”的 (   )",
+   "options": [
+    "充分不必要条件",
+    "必要不充分条件",
+    "充要条件",
+    "既不充分也不必要条件"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "空间线面位置关系与充要条件判断",
+   "explanation": "• 充分性：若直线 a 与 b 相交于点 P，由于 a ⊂ α，b ⊂ β，则 P ∈ α 且 P ∈ β，即平面 α 与 β 有公共点 P，故平面 α 与 β 一\n定相交，充分性成立；\n• 必要性：若平面 α 与 β 相交，各自内部的直线 a, b 可以是平行线或异面直线，不一定相交，必要性不成立。\n因此，“直线 a 和直线 b 相交”是“平面 α 和平面 β 相交”的充分不必要条件。故选 A。",
+   "score": 6,
+   "topic": "geometry"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "若 g(x) = f(x) - k 有三个零点，则 k 的取值范围是 (   )已知函数 f(x) = {x2 + 2x - 3,x ≤ 0-1 + ln x,x > 0",
+   "options": [
+    "k ≥ -4",
+    "k < -4",
+    "-4 < k < -3",
+    "-4 < k ≤ -3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "分段函数图像交点与函数零点问题",
+   "explanation": "函数 g(x) = f(x) - k 有三个零点 ⇔ 直线 y = k 与 y = f(x) 图像有三个交点。\n① 当 x ≤ 0 时：f(x) = x2 + 2x - 3 = (x + 1)2 - 4。抛物线顶点为 (-1, -4)，端点 f(0) = -3。\n若要使 y = k 在 (-∞, 0] 上有 2 个交点，需满足 -4 < k ≤ -3；\n② 当 x > 0 时：f(x) = -1 + ln x 在 (0, +∞) 上单调递增，值域为 (-∞, +∞)。对任意实数 k，直线 y = k 在右侧恒有 1 个交点。\n综合左右两段，要使总交点数为 3，必须满足 -4 < k ≤ -3。故选 D。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 13,
+   "type": "fill",
+   "stem": "已知事件 A 与 B 相互独立，P(A) = 0.5, P(B) = 0.6，则 P(AB) = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "0.3",
+   "knowledge": "相互独立事件的乘法公式",
+   "explanation": "因为事件 A 与 B 相互独立，根据独立事件积事件概率公式：\nP(AB) = P(A) · P(B) = 0.5 × 0.6 = 0.3。",
+   "score": 6,
+   "topic": "probstat"
+  },
+  {
+   "number": 14,
+   "type": "fill",
+   "stem": "在平行四边形 ABCD 中，AB⃗ = a, AD⃗ = b, DE⃗ = (1/2)DC⃗，用 a, b 表示 AE⃗ = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "(1/2)a + b",
+   "knowledge": "平面向量基本定理与加法法则",
+   "explanation": "在平行四边形 ABCD 中，对边 DC⃗ = AB⃗ = a。\n因为 DE⃗ = 1\n2 DC⃗ = 1\n2 a。\n由向量加法三角形法则：AE⃗ = AD⃗ + DE⃗ = b + 1\n2 a = 1\n2 a + b。",
+   "score": 6,
+   "topic": "vector"
+  },
+  {
+   "number": 15,
+   "type": "fill",
+   "stem": "计算：(1/2)-1 + log4 16 = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "4",
+   "knowledge": "负指数幂与对数运算",
+   "explanation": "① 负指数幂：(1\n2)-1 = 2；\n② 对数计算：log4 16 = log4 (42) = 2。\n原式 = 2 + 2 = 4。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "解不等式 x2 + 3x - 4 > 0 的解集为 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "{x | x < -4 或 x > 1}",
+   "knowledge": "一元二次不等式的解法",
+   "explanation": "对二次三项式因式分解得：(x + 4)(x - 1) > 0。\n方程两根为 x1 = -4，x2 = 1。开口向上，大于零取两边：\n解集为 {x | x < -4 或 x > 1}（或区间表示为 (-∞, -4) ∪ (1, +∞)）。\nA\nB\nC\nD\nE\na\nb",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "已知 tan θ = 3，则 (sin θ - cos θ) / (sin θ + cos θ) = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "1/2",
+   "knowledge": "齐次分式化切法",
+   "explanation": "将分式分子、分母同时除以 cos θ：\nsin θ - cos θ\nsin θ + cos θ = tan θ - 1\ntan θ + 1\n代入 tan θ = 3 计算：3 - 1\n3 + 1 = 2\n4 = 1\n2 。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "圆锥侧面积与轴截面面积比值为 2π，则母线与底面所成角的正切值为 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "√3 / 3",
+   "knowledge": "圆锥几何特征与线面角求解",
+   "explanation": "设圆锥底面半径为 r，高为 h，母线长为 l = √(r2 + h2)。\n① 侧面积 S侧 = π r l；轴截面（底为 2r，高为 h 的三角形）面积 S截 = 1\n2 · 2r · h = rh。\n② 由题意比值：\nS侧\nS截\n= π r l\nrh = π l\nh = 2π ⇒ l\nh = 2 ⇒ l = 2h。\n③ 代入 l2 = r2 + h2 ⇒ (2h)2 = r2 + h2 ⇒ 3h2 = r2 ⇒ r = √3 h。\n④ 母线与底面所成角 θ 的正切值：tan θ = h\nr = h\n√3 h = 1\n√3 = √3\n3 。",
+   "score": 6,
+   "topic": "geometry"
+  },
+  {
+   "number": 19,
+   "type": "essay",
+   "stem": "函数解析式与奇偶性证明已知函数 f(x) = xa + 1 x 的图象经过点 (2, 5 2)。(1) 求 f(x) 的解析式；(2) 判断 f(x) 的奇偶性，并说明理由。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n将点 (2, 5\n2) 代入函数 f(x) = xa + 1\nx 得：\n2a + 1\n2 = 5\n2\n[2分]\n解得 2a = 2，因为 21 = 2，所以 a = 1。[4分]\n故函数 f(x) 的解析式为 f(x) = x + 1\nx\n。[5分]\n(2) 解：\n函数 f(x) 为奇函数。[6分]\n理由如下：\n① 函数 f(x) = x + 1\nx 的定义域为 {x ∈ ℜ | x ≠ 0}（或 (-∞, 0) ∪ (0, +∞)），定义域关于原点对称。[7分]\n② 对定义域内的任意 x，计算 f(-x)：\nf(-x) = (-x) + 1\n-x = -x - 1\nx = -(x + 1\nx) = -f(x) [9分]\n根据奇函数的定义，函数 f(x) 是奇函数。[10分]",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "居民月度用水量统计与估算为了解某900户居民的小区月度用水情况，随机抽取10户调查月度用水量（单位：吨）：5.6,  10.0,  8.6,  2.2,  6.4,  7.4,  7.8,  5.4,  14.0,  13.6 (1) 求这10户居民月度用水量的平均值 x̄；(2) 求这10户居民月度用水量落在区间 [x̄ - 3.5, x̄ + 3.5] 的概率，并据此估算该小区居民月度用水量落在此区间的户数。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n平均值公式 x̄ = 1\n10 ∑ xi，求和得：\n5.6 + 10.0 + 8.6 + 2.2 + 6.4 + 7.4 + 7.8 + 5.4 + 14.0 + 13.6 = 81.0 ext{ (吨)} [2分]\n计算平均值：x̄ = 81.0\n10 = 8.1 吨。[4分]\n(2) 解：\n由 (1) 知 x̄ = 8.1，则区间 [x̄ - 3.5, x̄ + 3.5] = [8.1 - 3.5, 8.1 + 3.5] = [4.6, 11.6]。[5分]\n检查 10 户样本数据，落在区间 [4.6, 11.6] 内的有：\n5.6,  10.0,  8.6,  6.4,  7.4,  7.8,  5.4，共 7 户。[7分]\n（不在区间内的为 2.2 < 4.6，14.0 > 11.6，13.6 > 11.6，共 3 户）。\n样本中落在此区间的概率为 P = 7\n10 = 0.7。[8分]\n据此估算该小区 900 户居民中落在此区间的户数为：\n900 × 0.7 = 630 ext{ (户)} [10分]",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "解三角形与中线长求解在 ΔABC 中，已知 A = 120°，a = 6，c = 2√3。(1) 求角 C；(2) 如 D 为 AC 的中点，求 BD 的长。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n在 ΔABC 中，由正弦定理\na\nsin A =\nc\nsin C 得：\nsin C = c · sin A\na\n[2分]\n代入数据 A = 120°，sin 120° = √3\n2 ：\nsin C = 2√3 × (√3 / 2)\n6\n= 3\n6 = 1\n2\n[4分]\n因为 A = 120° 为钝角，所以角 C 必为锐角（0° < C < 60°）。\n故 C = 30°（或 π\n6 ）。[5分]\n(2) 解：\n由三角形内角和定理：B = 180° - A - C = 180° - 120° - 30° = 30°。[6分]\n因为 B = C = 30°，所以 ΔABC 为等腰三角形，故边 b = c = 2√3。[7分]\n已知点 D 是 AC 的中点，所以：\nAD = 1\n2 b = 1\n2 × 2√3 = √3 [8分]\n在 ΔABD 中，已知 AB = c = 2√3，AD = √3，A = 120°。\n由余弦定理得：\nBD2 = AB2 + AD2 - 2 · AB · AD · cos A [9分]\nBD2 = (2√3)2 + (√3)2 - 2 × 2√3 × √3 × cos 120°\nBD2 = 12 + 3 - 2 × 6 × (-1/2) = 15 + 6 = 21\n故 BD = √21。[10分]",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 22,
+   "type": "essay",
+   "stem": "立体几何：线面垂直证明与二面角求解如图，三棱锥 P - ABC 中，∠PCA = ∠PCB = ∠ACB = 90°，AC = 3，BC = 4，PC = 5。(1) 求证：PC ⊥ AB；(2) 求侧面 PAB 与底面 ABC 所成二面角的正切值。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 证明：\n因为 ∠PCA = 90°，所以 PC ⊥ AC。[1分]\n因为 ∠PCB = 90°，所以 PC ⊥ BC。[2分]\n又因为 AC ∩ BC = C，且 AC, BC ⊂ 平面 ABC，\n根据线面垂直判定定理，可得 **PC ⊥ 平面 ABC**。[4分]\n又因为直线 AB ⊂ 平面 ABC，\n所以 **PC ⊥ AB**。[6分]\n(2) 解：\n在底面 RtΔABC 中，过点 C 作 CH ⊥ AB 于点 H，连接 PH。[7分]\n由 (1) 知 PC ⊥ 平面 ABC，因为 AB ⊂ 平面 ABC，所以 AB ⊥ PC。\n又因为 CH ⊥ AB，且 PC ∩ CH = C，PC, CH ⊂ 平面 PCH，\n所以 AB ⊥ 平面 PCH。\n又因为 PH ⊂ 平面 PCH，所以 AB ⊥ PH。[8分]\n因此，**∠PHC 即为侧面 PAB 与底面 ABC 所成二面角的平面角**。[9分]\n在 RtΔABC 中，AC = 3，BC = 4，∠ACB = 90°，\n斜边 AB = √(AC2 + BC2) = √(32 + 42) = 5。\n由三角形面积公式 1\n2 × AC × BC = 1\n2 × AB × CH 得：\nCH = AC × BC\nAB\n= 3 × 4\n5 = 12\n5\n[10分]\n在 RtΔPCH 中，∠PCH = 90°，PC = 5，CH = 12\n5 ，\n所以二面角的正切值为：\ntan ∠PHC = PC\nCH = 5\n12/5 = 25\n12\n[12分]\n答：侧面 PAB 与底面 ABC 所成二面角的正切值为 25\n12 。\nP\nC\nA\nB\nH",
+   "score": 12,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 2,
+  "complex": 1,
+  "function": 9,
+  "vector": 2,
+  "probstat": 2,
+  "trig": 2,
+  "inequality": 2,
+  "geometry": 2
+ }
+}
