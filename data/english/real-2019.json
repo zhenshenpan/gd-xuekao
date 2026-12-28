@@ -1,0 +1,1036 @@
+{
+ "id": "english-real-2019",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2019,
+ "kind": "real",
+ "title": "2019年 广东学考英语真题",
+ "shortTitle": "2019年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Once there was a woman who was greatly disturbed by her husband. He seemed to care little about her. So the woman took her trouble to the local magician. She told him her story, full of pity for herself. “Can you give me some magic powers to make him love me again?” she asked anxiously. The magician thought for a moment and replied, “I will help you, but first you must bring to me three hairs from a living lion. These I must have before I can give you my magic powers.” There was indeed a lion that often came near to the village. It was frightening. The woman thought again and again and at last she had an idea. The next morning, she took a young sheep and waited anxiously. When she saw the lion approaching, she left the sheep in the path of the lion quickly and went back home. So it happened that, every day early in the morning, the woman would rise and take a young sheep to the lion. Gradually, the lion came to know the woman. Seeing the lion’s trust in her, the woman carefully pulled three hairs from it and set out for the magician’s house. “Look,” she said happily as she entered, “here they are!” And she gave him the three hairs. “How did you make it?” asked the magician in surprise. The woman told him the whole story. A smile spread over the magician’s face. “You may treat your husband the same way you've treated the lion,” he said."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Nowadays, many of us spend about 10 hours a day in front of a computer or other electronic devices and less than 30 minutes a day outdoors. The result is that our brain easily feels tired. We need to give the brain a rest, but how? David Strayer is a professor of psychology at the University of Utah. He claims that camping may be just what a tech-tired brain needs. His argument finds strong support from Carl and Kate, two experienced campers. Carl, who works for a mobile phone company, says that being outdoors makes him feel relaxed. It also prepares him for the work he must do. “Camping gives us a chance to be in touch with nature and it’s very relaxing. When you return to work on Monday, you’re in a better state of mind. I really like the way I feel on Monday.” Kate is a senior editor. She says camping brings her some peace she couldn’t have otherwise. She even finds herself more creative. David Strayer explains that camping allows close contact with nature, and being in nature calms the brain and helps it to focus. When people go camping, they need to learn about animals and natural environments; they have to deal with the weather, learn to stay dry in the rain or warm in the snow and have to learn how to keep the feet in good condition when hiking and walking. Some might say that taking a long walk in the woods or by the ocean or in a city park is wonderful, too. But camping requires that one spend more time in nature and it can test him in different ways. And it brings more health benefit as well."
+  },
+  "readC": {
+   "id": "readC",
+   "label": "C",
+   "text": "“I’m going to fail!” My best friend cried. She and I had this conversation almost every day while we were in high school. The truth was that my friend never failed in any subject. I just think that she can’t accept failures because she lives her life as a perfectionist（完美主义者）. What she fails to understand is that a lot of good can come from failures. For example, failure can help build relationships. Once I was cooking dinner for a friend. I was tired, and several dishes I tried to make turned out bad. I grew more and more upset until my friend told me that I shouldn’t worry. She cared more about our friendship than the dishes. That day, I learned that failure doesn't always make people dislike you. In fact, after she said those words to me, I grew closer to her. Failure can make success even more exciting. Every few years, there would be an important test in the PE class at our school. Students had to run a mile within eight minutes. I was never good at running, so I failed every time until the third year at school. Then I began working out regularly, and yet I still failed that year. A few days later, however, the teacher gave me and some other students another chance to run and I got a pass finally! You can’t imagine how excited I was after that. I felt the memory of the success was as sweet as honey, because I had to overcome failure to reach it. Now it’s clear to see that failure can teach us good lessons. It’s not an end — it can be a beginning."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "People often ask successful men and women questions about how they succeeded. What schools did they 21 ? What did they study? Why did they choose a particular career（职业）? The answers are 22 . But business writer Tom Corley has 23 one thing in his study that most of them have in common: they 24 every day. Corley’s 25 shows that 85 percent of successful people read at least two books a month. That comes to reading twenty four books a 26 . They have discovered the importance of continuing to learn 27 things. Some 28 business leaders with reading habits include Bill Gates, Warren Buffett and Elon Musk. They are 29 about what they read, though. They read for 30 rather than fun. They also read to 31 themselves. What types of 32 do they choose? They read life stories of other 33 people. They 34 read science, history and health books. Business management, leadership, career advice and current events are other favorite answers. Let’s learn from those who have 35 success, and open a good book today."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "词或使用括号中词语的正确形式填空。 Once, there lived a poor man in a small village. He was very clever but didn’t want 36 (work) at all. He lived on 37 the villagers gave him every day. One day, he got a basket of eggs 38 a kind lady. He began to think that he would save the eggs until they were in short supply. Then he could earn a small amount of money by 39 (sell) them at a very good price. And then he would buy a couple of goats. Very soon, he would have 40 large group of goats. The goat milk would bring him much more money. With the money, he would buy a cow. 41 (it) milk would bring him a lot of money. He would become much 42 (rich), build a big house and marry a pretty woman. They would have a lot of 43 (child). While he was lost in thought, 44 (unlucky), he fell over a stone and all the eggs dropped onto the ground. He was very sad. That 45 (bring) an end to the man’s beautiful dream."
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Thank you for your help. — .",
+   "options": [
+    "Never mind",
+    "You are welcome",
+    "No, thanks",
+    "It doesn’t matter"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "You are welcome",
+   "explanation": "Molly 老师考点剖析：本题考查日常交际中的“致谢与应答”。对方表达感谢“Thank you for your help”，标准礼貌应\n答为“You are welcome”（不客气/不用谢）。\n【句意翻译】— 谢谢你的帮助。 — 不客气。\n【干扰项拆解】A. Never mind（没关系/别放在心上）；C. No, thanks（不用了，谢谢）；D. It doesn't matter（没关系/不要\n紧）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Do you mind closing the door? — .",
+   "options": [
+    "Don’t mention it",
+    "I don’t like it",
+    "Not at all",
+    "Never mind"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Not at all",
+   "explanation": "Molly 老师考点剖析：本题考查“Do you mind...?”（你介意……吗？）句型的回答。同意关门表达“不介意”时，\n用“Not at all”（一点也不介意/好的）。\n【句意翻译】— 你介意把门关上吗？ — 一点也不介意/好的。\n【干扰项拆解】A. Don't mention it（不客气）；B. I don't like it（我不喜欢）；D. Never mind（没关系）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—I feel so nervous about the final exam. — .",
+   "options": [
+    "Take it easy",
+    "No hurry",
+    "I think so",
+    "No problem"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Take it easy",
+   "explanation": "Molly 老师考点剖析：本题考查“安慰与缓解紧张”的交际用语。对方表示对期末考试很紧张（feel nervous），安慰对方\n放轻松用“Take it easy”（放轻松/别紧张）。\n【句意翻译】— 我对期末考试感到好紧张。 — 放轻松，别紧张。\n【干扰项拆解】B. No hurry（不着急）；C. I think so（我也这么想）；D. No problem（没问题）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Tom, you’ve made rapid progress in English! — .",
+   "options": [
+    "I think so",
+    "Not too bad",
+    "Thank you",
+    "It’s all right"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Thank you",
+   "explanation": "Molly 老师考点剖析：本题考查对“夸奖与赞扬”的回应。对方称赞“你的英语取得了快速进步”，在英语文化中应礼貌表\n达感谢（Thank you）。\n【句意翻译】— 汤姆，你的英语进步飞快！ — 谢谢你。\n【干扰项拆解】A. I think so（我也觉得如此）；B. Not too bad（还不算太糟）；D. It's all right（没关系/不用谢）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Excuse me, could you please tell me how to get to the railway station? — . You can’t miss it.",
+   "options": [
+    "Yes, I can",
+    "It’s my pleasure to help you",
+    "That’s easy",
+    "Turn left at the first crossing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Turn left at the first crossing",
+   "explanation": "Molly 老师考点剖析：本题考查“问路与指路”的交际用语。问句询问如何去火车站，答语后半句为“你不会错过的”，因\n此空格处应给出具体的指路指令，“Turn left at the first crossing”（在第一个路口左转）完全契合。\n【句意翻译】— 打扰一下，请问去火车站怎么走？ — 在第一个路口左转，你不会错过的。\n【干扰项拆解】A. Yes, I can（是的，我可以）；B. It's my pleasure to help you（乐意为你效劳）；C. That's easy（那很简\n单）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What was the woman’s problem according to Paragraph 1?",
+   "options": [
+    "Her husband took no notice of her.",
+    "The woman was afraid of her husband.",
+    "Her husband always got her into trouble.",
+    "The woman and her husband had a hard life."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Her husband took no notice of her.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“...greatly disturbed by her husband. He seemed to care little about\nher.”\n【解析】同义替换题，care little about her（几乎不在乎她）等同于 took no notice of her（无视她/对她不理不睬）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Whom did the woman ask for help?",
+   "options": [
+    "A sheep.",
+    "A lion.",
+    "A magician",
+    "Her husband."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "A magician",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“So the woman took her trouble to the local magician.”\n【解析】细节理解题，妇人向当地的魔术师/智者（A magician）寻求帮助。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Before she got the magic power, the woman had to .",
+   "options": [
+    "make magic powers with the magician",
+    "get three hairs from a living lion",
+    "drive the lion away from the village",
+    "leave a sheep in the path of the lion"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "get three hairs from a living lion",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“...first you must bring to me three hairs from a living lion. These I must\nhave before I can give you my magic powers.”\n【解析】魔术师要求妇人必须先拿到活狮身上的三根毛发（get three hairs from a living lion）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did the woman take a sheep to the lion?",
+   "options": [
+    "To confuse the lion.",
+    "To catch the lion.",
+    "To get the lion’s trust.",
+    "To show her pity for the lion."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "To get the lion's trust.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段“...Gradually, the lion came to know the woman. Seeing the lion's trust\nin her, the woman carefully pulled three hairs...”\n【解析】妇人每天给狮子送羊，是为了逐渐建立并获得狮子的信任（To get the lion's trust）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the best title for the passage?",
+   "options": [
+    "An Honest Magician",
+    "Husband and Wife",
+    "An Angry Lion",
+    "Good Advice"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Good Advice",
+   "explanation": "Molly 全文主旨归纳：智者借“拔狮毛”一事启发妇人，爱与信任需要耐心地付出与建立。魔术师最后的话“用对待狮子的\n耐心去对待丈夫”是一条真挚的“好建议（Good Advice）”。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\ndisturb\n/dɪˈstɜːb/\nv.\n打扰；使不安\nanxiously\n/ˈæŋkʃəsli/\nadv.\n焦虑地，着急地\napproach\n/əˈprəʊtʃ/\nv.\n靠近，接近\ngradually\n/ˈɡrædʒuəli/\nadv.\n逐渐地，慢慢地\ntrust\n/trʌst/\nn./v.\n信任，信赖\n第一节 Passage B（电子疲劳与露营的诸多益处）",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the result of using electronic devices too much?",
+   "options": [
+    "We will waste time.",
+    "Our brain will feel tired.",
+    "Our study will be influenced.",
+    "Our brain will be refreshed."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Our brain will feel tired.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“Nowadays, many of us spend... in front of a computer... The result is\nthat our brain easily feels tired.”\n【解析】细节理解题，长时间面对电子设备会导致我们的大脑感到疲劳（Our brain will feel tired）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "How does Carl feel after camping?",
+   "options": [
+    "Warm.",
+    "Calm.",
+    "Relaxed.",
+    "Peaceful."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Relaxed.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“Carl... says that being outdoors makes him feel relaxed.”\n【解析】细节理解题，Carl 表示在户外露营让他感到非常放松（Relaxed）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why does the author take Carl and Kate as examples?",
+   "options": [
+    "To share a good camping site.",
+    "To share their work experiences.",
+    "To show their interest in camping.",
+    "To show the advantages of camping."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "To show the advantages of camping.",
+   "explanation": "Molly 例证目的剖析：【文本定位】第二段引用 Carl 与 Kate 两位资深露营者的切身体会（放松、平静、激发创造力），目\n的是展示露营的好处与优势（To show the advantages of camping）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following is the benefit of camping?",
+   "options": [
+    "It helps protect the environment.",
+    "It helps us learn more about nature.",
+    "It teaches us to keep warm in the rain.",
+    "It teaches us to avoid difficult situations."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "It helps us learn more about nature.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“When people go camping, they need to learn about animals and\nnatural environments...”\n【解析】细节理解题，露营能够帮助人们更好地了解动物和自然环境（helps us learn more about nature）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the author’s attitude towards camping?",
+   "options": [
+    "Positive.",
+    "Negative.",
+    "Uninterested.",
+    "Doubtful."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Positive.",
+   "explanation": "Molly 作者态度归纳：作者全篇列举露营对缓解脑疲劳、促进身心健康的好处，并在尾段指出“brings more health\nbenefit”，态度显然是积极支持的（Positive）。\n第一节 Passage C（拥抱失败：失败是成功的开端）",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What can we learn about the author’s best friend from the first two paragraphs?",
+   "options": [
+    "She liked taking tests.",
+    "She was afraid of failures.",
+    "She often failed in study.",
+    "She knew how to be perfect."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "She was afraid of failures.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“I'm going to fail!”及第二段“...she can't accept failures because she\nlives her life as a perfectionist.”\n【解析】作者的好朋友是个完美主义者，无法接受失败，说明她非常害怕失败（She was afraid of failures）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What did the author finally get from a failed cooking?",
+   "options": [
+    "Bad feelings.",
+    "Worries.",
+    "A closer friendship.",
+    "More experience."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "A closer friendship.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段末句“...failure doesn't always make people dislike you. In fact... I grew\ncloser to her.”\n【解析】作者从那次做饭失败中体验到了朋友的理解，拉近了彼此的距离，收获了更亲密的友谊（A closer friendship）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "Why did the author feel excited after the running test?",
+   "options": [
+    "Because she could work out regularly.",
+    "Because she received honey as a reward.",
+    "Because she got another chance to take the test.",
+    "Because she achieved success after many failures."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Because she achieved success after many failures.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段“I felt the memory of the success was as sweet as honey, because I had\nto overcome failure to reach it.”\n【解析】作者之所以兴奋，是因为她在经历了多次失败并不断克服困难后最终取得了成功（achieved success after many\nfailures）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The underlined word overcome in Paragraph 4 is closest in meaning to .",
+   "options": [
+    "successfully deal with",
+    "quickly respond to",
+    "narrowly escape from",
+    "eagerly come up with"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "successfully deal with",
+   "explanation": "Molly 词义推断与定位剖析：【文本定位】第四段“...because I had to overcome failure to reach it.”\n【解析】overcome 意为“克服/战胜”，与 successfully deal with（成功处理/应对）同义。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The author wrote this passage .",
+   "options": [
+    "to show the negative effects of failures",
+    "to point out her best friend’s fear of failures",
+    "to encourage the readers to face failures bravely",
+    "to introduce different types of failures"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "to encourage the readers to face failures bravely",
+   "explanation": "Molly 全文主旨归纳：【文本定位】尾段“Now it's clear to see that failure can teach us good lessons. It's not an\nend... it can be a beginning.”\n【解析】作者通过两个亲身经历说明失败能带来益处，意在鼓励读者勇敢面对失败（encourage readers to face failures\nbravely）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "leave",
+    "attend",
+    "build",
+    "visit"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "attend",
+   "explanation": "B. attend\n动词搭配：attend schools 意为“就读于哪些学校”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "different",
+    "correct",
+    "confusing",
+    "similar"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "different",
+   "explanation": "A. different\n语境对比：答案因人而异“各不相同（different）”，但有一点是共同的。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "understood",
+    "thought",
+    "discovered",
+    "finished"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "discovered",
+   "explanation": "C. discovered\n动作描写：商业作家在研究中“发现（discovered）”了一个共同点。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "write",
+    "exercise",
+    "meet",
+    "read"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "read",
+   "explanation": "D. read\n线索复现：呼应下文的核心主题“每天阅读（read every day）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "rule",
+    "plan",
+    "study",
+    "advice"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "study",
+   "explanation": "C. study\n名词复现：呼应上文的“in his study”，即研究（study）显示。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "week",
+    "day",
+    "month",
+    "year"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "year",
+   "explanation": "D. year\n逻辑计算：每月读2本（2 books a month），一年即24本书（24 books a year）。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "simple",
+    "new",
+    "difficult",
+    "possible"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "new",
+   "explanation": "B. new\n词义搭配：认识到不断学习“新事物（new things）”的重要性。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "crazy",
+    "handsome",
+    "international",
+    "ordinary"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "international",
+   "explanation": "C. international\n形容词修饰：比尔盖茨、巴菲特与马斯克是“国际（international）”商业领袖。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "selective",
+    "worried",
+    "mad",
+    "careless"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "selective",
+   "explanation": "A. selective\n形容词辨析：他们对阅读内容非常“有选择性（selective）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "truth",
+    "knowledge",
+    "belief",
+    "honor"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "knowledge",
+   "explanation": "B. knowledge\n名词对比：他们阅读是为了获取“知识（knowledge）”而非消遣。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "improve",
+    "value",
+    "control",
+    "protect"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "improve",
+   "explanation": "A. improve\n动词搭配：阅读也是为了“提升（improve）”他们自己。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "career",
+    "answers",
+    "people",
+    "books"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "books",
+   "explanation": "D. books\n线索复现：下文列举了各种书的类型，故问选择什么类型的“书籍（books）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "honest",
+    "successful",
+    "kind",
+    "happy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "successful",
+   "explanation": "B. successful\n线索复现：呼应上文成功人士，阅读其他“成功的（successful）”人的传记。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "never",
+    "seldom",
+    "almost",
+    "also"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "also",
+   "explanation": "D. also\n副词递进：他们“也（also）”读科学、历史和健康类书籍。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "created",
+    "discussed",
+    "achieved",
+    "explained"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "achieved",
+   "explanation": "C. achieved\n固定搭配：achieved success 意为“取得成功”。\n📝 Molly 老师带你读全文（完形填空全文通译）：\n人们经常向成功的男女人士请教关于他们如何成功的问题。他们曾就读于哪些学校？他们学了什么专业？他们为什么选择某个特定\n的职业？答案各不相同。但商业作家汤姆·科利在他的研究中发现了一个大多数成功人士的共同点：他们每天都阅读。\n科利的研究显示，85%的成功人士每月至少读两本书。这相当于每年读24本书。他们发现了持续学习新事物的重要性。一些拥有阅\n读习惯的国际商业领袖包括比尔·盖茨、沃伦·巴菲特和埃隆·马斯克。不过，他们对阅读的内容非常讲究挑选。他们阅读是为了获取\n知识，而不仅仅是为了消遣娱乐。他们阅读也是为了提升自己。\n他们会选择哪些类型的书呢？他们会阅读其他成功人士的人生传记。他们还会阅读科学、历史和健康方面的书籍。企业管理、领导\n力、职业建议和时事也是其他受欢迎的答案。让我们向那些取得成功的人学习，今天就翻开一本好书吧。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to work",
+   "explanation": "Molly 考点拆解：考查非谓语动词。want to do sth. 为固定搭配，意为“想要做某事”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "what",
+   "explanation": "Molly 考点拆解：考查宾语从句连接词。介词 on 后接宾语从句，what 在从句中作动词 gave 的宾语，意为“……的东\n西”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "from",
+   "explanation": "Molly 考点拆解：考查介词/固定短语。get sth. from sb. 意为“从某人处获得某物”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "selling",
+   "explanation": "Molly 考点拆解：考查非谓语动词。介词 by 后接动名词作宾语，故填 selling。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "Molly 考点拆解：考查冠词。a large group of... 为固定短语，意为“一大群……”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "Its",
+   "explanation": "Molly 考点拆解：考查代词。修饰名词 milk 需用形容词性物主代词 Its（它的），句首注意首字母大写。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "richer",
+   "explanation": "Molly 考点拆解：考查形容词比较级。程度副词 much 修饰形容词比较级，rich 的比较级为 richer（更富有）。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "children",
+   "explanation": "Molly 考点拆解：考查名词复数。a lot of 后接可数名词复数，child 的不规则复数形式为 children。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "unfortunately",
+   "explanation": "Molly 考点拆解：考查词性转换/副词。修饰整个句子作状语需用副词，unlucky 转为副词 unfortunately（不幸的是），首\n字母大写。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "brought",
+   "explanation": "Molly 考点拆解：考查谓语动词时态。全篇为过去时叙事，动词 bring 用过去式 brought。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "你是李华，就读于一所国际学校。你写信给《英文早报》的编辑Bob，希望结识一位来\n自英语国家的笔友（pen pal），以便相互学习对方的语言和文化；你容易相处，熟悉中\n国历史，喜欢中国传统音乐。\n内容要点：\n（1）写信目的；\n（2）自我介绍；\n（3）表示感谢。\n注意：1. 词数80 左右；\n2. 开头和结尾已经给出，不算词数；\n3. 可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。\nDear Bob,\nLooking forward to your reply.\nYours,\nLi Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "46. 向《英文早报》编辑 Bob 申请寻找英语笔友信件解析与高分范文\nMolly 写作三步拆解法：\n1. 审题与结构：应用文（求助/申请信）。收件人为编辑 Bob。三个核心要点：① 写信目的（希望结识一位英语国家笔友，\n互学语言文化）；② 自我介绍（就读国际学校、容易相处、熟悉中国历史、喜欢中国传统音乐）；③ 表达感谢与期待。\n2. 高分词汇与表达：international school（国际学校）, pen pal（笔友）, native English-speaking countries（英语国\n家）, easy-going（随和好相处）, be familiar with（熟悉）, traditional Chinese music（中国传统音乐）。\n3. 格式规范：严格保留 Dear Bob 开头，Looking forward to your reply. Yours, Li Hua 结尾，正文三个段落均首行缩进两\n格。\n🏆 Molly 独家满分示范范文（正文段落首行缩进两格）\nDear Bob,\nI am Li Hua, a student currently studying at an international school. I am writing to ask if you could help me find an\nEnglish-speaking pen pal through your newspaper, so that we can learn about each other's language and culture.\nAs for myself, I am an easy-going and friendly person who gets along well with others. In my spare time, I am\nparticularly familiar with Chinese history and have a great passion for traditional Chinese music.\nI would be extremely grateful for your kind assistance.\nLooking forward to your reply.\nYours,\nLi Hua\n【亮点句型与高级替换】\n1. ...so that we can learn about each other's language and culture. （用 so that 引导目的状语从句，表达清晰自然）。\n2. ...an easy-going and friendly person who gets along well... （定语从句展现良好语言修养）。\n3. ...have a great passion for traditional Chinese music. （have a great passion for 替换普通的 like，词汇更高级）。\n📋 学考/春考评分细则逐项对照：\n内容要点（5分）\n写信目的明确（找英语国家笔友）、自我介绍到位（随和、熟悉历史、喜欢传统音乐）、表达感\n谢，要点无遗漏。\n语法与词汇（6分）\n准确使用 easy-going, be familiar with, passion for, so that 从句等，无语法错误。\n篇章结构（3分）\n符合标准信件结构，开篇点明目的-自我介绍-表达感谢，段落首行均缩进两格。\n卷面与字数（1分）\n正文词数约85字，格式规范整洁。",
+   "title": "书面表达（15分）",
+   "topic": "writing",
+   "score": 15
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
