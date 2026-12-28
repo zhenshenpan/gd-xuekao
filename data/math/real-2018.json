@@ -1,0 +1,428 @@
+{
+ "id": "math-real-2018",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2018,
+ "kind": "real",
+ "title": "2018年 广东学考数学真题",
+ "shortTitle": "2018年真题",
+ "duration": 90,
+ "totalScore": 100,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "已知集合 M = {-1, 0, 1, 2}，N = {x | -1 ≤ x < 2}，则 M ∩ N = (   )",
+   "options": [
+    "M",
+    "N",
+    "{-1, 0, 1}",
+    "{0, 1, 2}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "集合的交集运算",
+   "explanation": "根据交集的定义，M ∩ N 表示既属于集合 M 又属于集合 N 的公共元素。\n筛选集合 M = {-1, 0, 1, 2} 中满足 -1 ≤ x < 2 的元素：-1, 0, 1（注意 2 不满足 x < 2）。\n故 M ∩ N = {-1, 0, 1}。故选 C。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "对任意的实数 x, y，下列等式不成立的是 (   )",
+   "options": [
+    "lg x3 = 3 lg x",
+    "lg y - lg x = lg(y/x)",
+    "lg x = ln x / ln 10",
+    "lg(x + y) = lg x + lg y"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "对数运算法则及基本性质辨析",
+   "explanation": "• A项：lg x3 = 3 lg x，根据真数幂次法则，正确；\n• B项：lg y - lg x = lg(y/x)，根据对数减法法则，正确；\n• C项：lg x = ln x\nln 10 ，根据换底公式，正确；\n• D项：和的对数不等于对数的和（正确的法则是积的对数：lg(x · y) = lg x + lg y），故 D 项不成立。故选 D。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "已知分段函数 f(x)，则 f(0) = (   )已知函数 f(x) = {x3 - 1,x ≥ 0 2x,x < 0",
+   "options": [
+    "1/2",
+    "0",
+    "-1",
+    "-2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "分段函数的求值问题",
+   "explanation": "自变量 x = 0 满足区间 x ≥ 0，代入第一段解析式计算：\nf(0) = 03 - 1 = -1。故选 C。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "设 i 为虚数单位，x 是实数，若复数 x/(1 + i) 的虚部为 2，则 x = (   )",
+   "options": [
+    "-4",
+    "-2",
+    "2",
+    "4"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "复数分式除法与虚部定义",
+   "explanation": "对复数进行分母实数化分子分母同乘以共轭复数 (1 - i)：\nx\n1 + i =\nx(1 - i)\n(1 + i)(1 - i) = x - xi\n2 = x\n2 - x\n2 i\n该复数的实部为 x/2，虚部为 -x/2。\n根据题意虚部为 2：-x\n2 = 2 ⇒ x = -4。故选 A。",
+   "score": 4,
+   "topic": "complex"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "设 a 为常数，则函数 f(x) = x2 - x + a 存在零点的充要条件是 (   )",
+   "options": [
+    "a ≤ 1/4",
+    "a > 1/4",
+    "a ≤ 1",
+    "a > 1"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "二次函数零点与判别式 Δ ≥ 0 的充要条件",
+   "explanation": "二次函数 f(x) = x2 - x + a 存在零点 ⇔ 对应二次方程 x2 - x + a = 0 有实数根 ⇔ 判别式 Δ ≥ 0。\n计算判别式：Δ = (-1)2 - 4(1)(a) = 1 - 4a ≥ 0 ⇒ 4a ≤ 1 ⇒ a ≤ 1\n4 。故选 A。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "已知向量 a = (1, 1)，b = (0, 2)，则下列结论正确的是 (   )",
+   "options": [
+    "|a| = |b|",
+    "a · b = 3",
+    "a // b",
+    "(2a - b) ⊥ b"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "平面向量模长、数量积与垂直条件判定",
+   "explanation": "• A项：|a| = √(12+12) = √2，|b| = 2，不相等；\n• B项：a · b = 1 imes 0 + 1 imes 2 = 2 e 3，错误；\n• C项：1 imes 2 - 1 imes 0 = 2 e 0，不平行；\n• D项：2a - b = 2(1,1) - (0,2) = (2,2) - (0,2) = (2,0)。\n计算数量积：(2a - b) · b = 2 imes 0 + 0 imes 2 = 0 ⇒ (2a - b) ⊥ b，正确。故选 D。",
+   "score": 4,
+   "topic": "vector"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "班级共 50 人（男生 20 人），分层抽样抽取 15 人，则应选取的男、女生人数分别是 (   )",
+   "options": [
+    "9 和 6",
+    "8 和 7",
+    "7 和 8",
+    "6 和 9"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "分层抽样的按比例抽取计算",
+   "explanation": "女生人数为：50 - 20 = 30 人。\n抽样比例为：15\n50 = 3\n10 。\n• 应抽取男生人数：20 × 3\n10 = 6 人；\n• 应抽取女生人数：30 × 3\n10 = 9 人。故选 D。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "如图1，几何体正视图和侧视图都是矩形（宽2高1），俯视图是正方形（边长2），体积为 ()",
+   "options": [],
+   "optionLabels": [],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "三视图还原几何体（长方体）与体积计算",
+   "explanation": "由三视图可知该几何体是一个长方体，底面为边长 2 的正方形，高为 1。\n长方体体积公式：V = a · b · h = 2 imes 2 imes 1 = 4。故选 C。\n正(主)视图\n2\n1\n侧(左)视图\n俯视图",
+   "score": 4,
+   "topic": "geometry"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "设 x, y 满足 { x - y + 1 ≥ 0, x + y ≥ 0, x ≤ 0 }，则 z = x - 2y 的最小值为 (   )",
+   "options": [
+    "-2",
+    "-3/2",
+    "-1",
+    "0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "线性规划可行域顶点求最值",
+   "explanation": "求可行域的三个边界交叉顶点：\n• 联立 x = 0 与 x - y + 1 = 0 ⇒ (0, 1)；\n• 联立 x = 0 与 x + y = 0 ⇒ (0, 0)；\n• 联立 x - y + 1 = 0 与 x + y = 0 ⇒ (-1/2, 1/2)。\n将顶点依次代入目标函数 z = x - 2y：\n- 于 (0, 1)：z = 0 - 2(1) = -2；\n- 于 (0, 0)：z = 0；\n- 于 (-1/2, 1/2)：z = -1/2 - 2(1/2) = -1.5。\n比较得最小值为 -2。故选 A。",
+   "score": 4,
+   "topic": "inequality"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "如图2，O 是平行四边形 ABCD 对角线交点，则下列等式正确的是 (   )",
+   "options": [],
+   "optionLabels": [],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "平面向量加减法则的多边形连续加法",
+   "explanation": "根据向量首尾相连相加法则：\nAO⃗ + OB⃗ = AB⃗，接着 AB⃗ + BC⃗ = AC⃗。\n即 AO⃗ + OB⃗ + BC⃗ = AC⃗ 恒成立，选项 C 正确。故选 C。",
+   "score": 4,
+   "topic": "vector"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "ΔABC 中，a = √3，b = 2，c = √13，则 C = (   )",
+   "options": [
+    "π/6",
+    "5π/6",
+    "π/3",
+    "2π/3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "余弦定理求解钝角公式",
+   "explanation": "由余弦定理：\ncos C = a2 + b2 - c2\n2ab\n= (\\sqrt{3})2 + 22 - (\\sqrt{13})2\n2 imes √3 imes 2\n= 3 + 4 - 13\n4√3\n= -6\n4√3 = -√3\n2\n因为 C ∈ (0, π)，所以 C = 5π\n6 （或 150°）。故选 B。",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "函数 f(x) = 4 sin x cos x，则 f(x) 的最大值和最小正周期分别为 (   )",
+   "options": [
+    "2 和 2π",
+    "2 和 π",
+    "4 和 2π",
+    "4 和 π"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "二倍角正弦公式化简 f(x) = 2 sin 2x",
+   "explanation": "利用倍角公式 2 sin x cos x = sin 2x 变形：\nf(x) = 2 imes (2 sin x cos x) = 2 sin 2x。\n• 最大值为 **2**；\n• 最小正周期 T = 2π\n2 = π。故选 B。\nA\nD\nC\nB\nO",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "stem": "椭圆 x2/a2 + y2/4 = 1 (a > 2)，焦距 |F1F2| = 4√3，则 |PF1| + |PF2| = (   )",
+   "options": [
+    "4",
+    "8",
+    "4√2",
+    "4√7"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "椭圆定义 |PF1| + |PF2| = 2a",
+   "explanation": "已知焦点在 x 轴，b2 = 4 ⇒ b = 2。\n焦距 2c = 4√3 ⇒ c = 2√3。\n由 a2 = b2 + c2 = 4 + (2√3)2 = 4 + 12 = 16 ⇒ a = 4。\n根据椭圆第一定义，椭圆上任意一点到两焦点距离和为 2a = 2 imes 4 = 8。故选 B。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "stem": "f(x) 为 R 上的减函数且为奇函数，x1 < 0，x2 > 0，不正确的是 (   )",
+   "options": [
+    "f(0) = 0",
+    "f(x1) > 0",
+    "f(x1 + 1/x1) ≤ f(2)",
+    "f(x2 + 1/x2) ≤ f(2)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "奇函数性质与单调性放缩判定",
+   "explanation": "• A/B选项：定义在 R 上的奇函数满足 f(0) = 0；因为 x_1 < 0 且 f 单调递减，故 f(x_1) > f(0) = 0，A、B均正确；\n• D选项：对 x_2 > 0，由均值不等式 x_2 +\nrac{1}{x_2} ≥ 2，因为 f 单调递减，所以 f(x_2 +\nrac{1}{x_2}) ≤ f(2)，D正确；\n• C选项：对 x_1 < 0，x_1 +\nrac{1}{x_1} ≤ -2，单调递减得 f(x_1 +\nrac{1}{x_1}) ≥ f(-2) = -f(2) > f(2)，故 C 选项推导不成立\n（错误）。故选 C。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "stem": "数列 {an} 前 n 项和 Sn = 2n+1 - 2，则 a1 2 + a2 2 + ... + an 2 = (   )",
+   "options": [
+    "(2n-1 + 1)2",
+    "4(2n - 1)2",
+    "4(4n-1 + 2) / 3",
+    "4(4n - 1) / 3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "由 Sn 求通项 an 及平方数列的前 n 项和",
+   "explanation": "① 当 n = 1 时，a_1 = S_1 = 22 - 2 = 2；\n② 当 n ≥ 2 时，a_n = S_n - S_{n-1} = (2n+1 - 2) - (2n - 2) = 2n（n=1 时亦满足），故 a_n = 2n。\n③ 平方数列 a_n2 = (2n)2 = 4n 是首项为 4、公比为 4 的等比数列。\n求和：a_12 + a_22 + ... + a_n2 = 4(4n - 1)\n4 - 1\n= 4(4n - 1)\n3\n。故选 D。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "已知角 α 终边经过点 P(4, -3)，则 cos α = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "4/5",
+   "knowledge": "任意角余弦函数的坐标定义",
+   "explanation": "点 P(4, -3) 到原点距离\nr = √(42 + (-3)2) = 5。\n根据坐标定义：cos α = x\nr = 4\n5 。",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "在等比数列 {an} 中，a1 = 1，a2 = 2，则 a4 = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "8",
+   "knowledge": "等比数列通项公式",
+   "explanation": "公比 q = a_2\na_1 = 2。\n第四项 a_4 = a_1 q3 = 1 imes 23 = 8。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "2个白球，3个黑球，从中任取两球，取出的两球颜色相同的概率是 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "2/5",
+   "knowledge": "古典概型概率计算",
+   "explanation": "从 5 个球中任取 2 个球总组合数：n = C_5^2 = 10 种。\n同色组合：同白 C_2^2 = 1 种，同黑 C_3^2 = 3 种，分子 m = 1 + 3 = 4 种。\n概率 P = 4\n10 = 2\n5 （或 0.4）。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 19,
+   "type": "fill",
+   "stem": "奇函数 f(x) 当 x ≥ 0 时，f(x) = x2 - 4x，则当 x < 0 时，f(x) = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-x2 - 4x",
+   "knowledge": "利用奇函数性质求负半轴解析式",
+   "explanation": "设 x < 0 ⇒ -x > 0。\n代入正半轴解析式得：f(-x) = (-x)2 - 4(-x) = x2 + 4x。\n根据奇函数定义 f(-x) = -f(x) ⇒ -f(x) = x2 + 4x ⇒ f(x) = -x2 - 4x。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "等差数列通项公式与新数列前 n 项和若等差数列 {a_n} 满足 a_1 + a_3 = 8，且 a_6 + a_{12} = 36。(1) 求 {a_n} 的通项公式；(2) 设数列 {b_n} 满足 b_1 = 2，b_{n+1} = a_{n+1} - 2a_n，求 {b_n} 的前 n 项和 S_n。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n设等差数列 {a_n} 的首项为 a_1，公差为 d。\n由 a_1 + a_3 = 8 ⇒ a_1 + (a_1 + 2d) = 2a_1 + 2d = 8 ⇒ a_1 + d = 4；[2分]\n由 a_6 + a_{12} = 36 ⇒ (a_1 + 5d) + (a_1 + 11d) = 2a_1 + 16d = 36 ⇒ a_1 + 8d = 18。[4分]\n两式相减得：7d = 14 ⇒ d = 2，进而解得 a_1 = 2。[5分]\n故数列 {a_n} 的通项公式为：\na_n = a_1 + (n - 1)d = 2 + 2(n - 1) = 2n [6分]\n(2) 解：\n由 (1) 知 a_n = 2n，则 a_{n+1} = 2(n + 1) = 2n + 2。\n代入递推关系：\nb_{n+1} = a_{n+1} - 2a_n = (2n + 2) - 2(2n) = 2 - 2n = 2(1 - n) \\quad (n \\ge 1) [8分]\n则当 n \\ge 2 时，b_n = 2(1 - (n - 1)) = 4 - 2n。\n当 n = 1 时，4 - 2(1) = 2 = b_1 亦满足，故 b_n = 4 - 2n 对任意 n \\ge 1 均成立。[10分]\n这说明 {b_n} 是首项 b_1 = 2、末项 b_n = 4 - 2n 的等差数列，其前 n 项和为：\nS_n = n(b_1 + b_n)\n2\n= n(2 + 4 - 2n)\n2\n= n(6 - 2n)\n2\n= 3n - n^2 [12分]\n答：{a_n} 的通项公式为 a_n = 2n，{b_n} 的前 n 项和 S_n = 3n - n^2。",
+   "score": 12,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "立体几何：线面平行与线面垂直证明如图3，三棱锥 P - ABC 中，PA ⊥ 平面 ABC，PB = BC，F 是 BC 的中点，DE 垂直平分 PC，且 DE 分别交 AC, PC 于点 D,E。(1) 证明：EF // 平面 ABP；(2) 证明：BD ⊥ AC。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 证明：\n因为直线 DE 垂直平分线段 PC，所以点 E 是线段 PC 的中点。[2分]\n又已知点 F 是线段 BC 的中点，\n在 ΔPBC 中，由三角形中位线定理可得 **EF // PB**。[4分]\n因为直线 PB ⊂ 平面 ABP，且直线 EF ⊄ 平面 ABP，\n根据线面平行的判定定理，可得 **EF // 平面 ABP**。[6分]\n(2) 证明：\n因为 PA ⊥ 平面 ABC，AC ⊂ 平面 ABC，所以 **PA ⊥ AC**。[7分]\n在 RtΔPAC 中，\u0007∠ PAC = 90°，由于 DE ⊥ PC 且 E 为 PC 中点，\n由相似三角形 ΔCDE ∼ ΔCPA 得：\nCD\nCP = CE\nCA ⇒ CD · CA = CE · CP = 1\n2 CP^2 = 1\n2(PA^2 + AC^2) [9分]\n在 ΔABC 中，过点 B 作 BD' ⊥ AC 于点 D'。\n在 RtΔPAB 与 RtΔABD'，RtΔCBD' 中，由 PB = BC 得：\nPB^2 = PA^2 + AB^2 = PA^2 + (AD'^2 + BD'^2)\nBC^2 = CD'^2 + BD'^2 = (AC - AD')^2 + BD'^2 = AC^2 - 2AC · AD' + AD'^2 + BD'^2\n两式相等：PA^2 = AC^2 - 2AC · AD' ⇒ 2AC · AD' = AC^2 - PA^2 ⇒ AD' = AC^2 - PA^2\n2AC\n。[11分]\n而由上面 CD · AC =\nrac{1}{2}(PA^2 + AC^2)，求得：\nAD = AC - CD = AC - PA^2 + AC^2\n2AC\n= AC^2 - PA^2\n2AC\n。\n这说明垂足点 D' 与点 D 完全重合，即 **BD ⊥ AC**。[12分]\nP\nA\nB\nC\nD\nE\nF",
+   "score": 12,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 2,
+  "function": 6,
+  "complex": 1,
+  "vector": 2,
+  "probstat": 2,
+  "geometry": 1,
+  "inequality": 1,
+  "trig": 3,
+  "analytic": 1,
+  "sequence": 2
+ }
+}
