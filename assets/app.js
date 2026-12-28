@@ -220,12 +220,13 @@
     <div class="grid3">
       ${subs.map(s => {
         const ps = manifest.papers.filter(p => p.subject === s.id);
+        const imgN = ps.filter(p => p.image).length;
         const qn = ps.reduce((a, p) => a + p.qCount, 0);
         const dn = Object.keys(prog.q).filter(k => prog.q[k].sub === s.id).length;
         return `<div class="card clickable" onclick="location.hash='#/papers/${s.id}'">
-          <div class="row between"><span class="pill" style="background:${s.color}1c;color:${s.color}">${s.name}</span><span class="tiny">${ps.length} 套 · ${qn} 题</span></div>
+          <div class="row between"><span class="pill" style="background:${s.color}1c;color:${s.color}">${s.name}</span><span class="tiny">真题 ${ps.length - imgN} 套 · 模拟 ${imgN} 套</span></div>
           <div style="font-size:20px;font-weight:800;margin-top:14px;letter-spacing:-.3px">${s.name} · 学考</div>
-          <div class="tiny mt4" style="margin-top:3px">真题 + 2027 模拟卷</div>
+          <div class="tiny mt4" style="margin-top:3px">十年真题 ${qn} 题 + 2027 模拟卷原卷</div>
           <div class="bar mt12"><i style="width:${qn ? Math.round(dn / qn * 100) : 0}%;background:${s.color}"></i></div>
           <div class="tiny" style="margin-top:6px">已练 ${dn} / ${qn} 题</div>
         </div>`;
@@ -244,6 +245,14 @@
     const mock = ps.filter(p => p.kind !== 'real').sort((a, b) => (a.year - b.year) || (a.set - b.set));
     const st = totalStats();
     const card = p => {
+      if (p.image) {
+        return `<div class="paper-card" onclick="location.hash='#/paper/${p.id}'">
+        <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb)"><b>${p.year}</b><span>${esc(p.setName || '模拟')}</span></div>
+        <div class="grow"><div class="paper-title">${esc(p.title)}</div>
+          <div class="paper-meta">原卷图片版 · ${p.pages.length} 页 · ${p.totalScore} 分 · ${p.duration} 分钟 · 含答案册</div></div>
+        <span class="pill">图片</span>
+      </div>`;
+      }
       const done = Object.keys(prog.q).filter(k => prog.q[k].pid === p.id).length;
       const pct = p.qCount ? Math.round(done / p.qCount * 100) : 0;
       const pr = prog.papers[p.id];
@@ -254,15 +263,17 @@
         <div class="ring" style="--p:${pct}"><i>${pct}%</i></div>
       </div>`;
     };
+    const imgN = ps.filter(p => p.image).length;
     return `
-    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套 · ${ps.reduce((a, p) => a + p.qCount, 0)} 题 · 已练 ${st.done} 题</div></div></div>
+    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${ps.length - imgN} 套 · ${ps.reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${imgN} 套 · 原卷图片版） · 已练 ${st.done} 题</div></div></div>
     <div class="seg">${manifest.subjects.map(x => `<button class="${x.id === curSubject ? 'on' : ''}" onclick="location.hash='#/papers/${x.id}'">${x.name}</button>`).join('')}</div>
     ${real.length ? `<div class="section-title">历年真题 · ${real.length} 套</div>${real.map(card).join('')}` : ''}
-    ${mock.length ? `<div class="section-title">2027 全真模拟卷 · ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
+    ${mock.length ? `<div class="section-title">2027 模拟卷（原卷图片版）· ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
     ${!ps.length ? `<div class="empty"><div class="big">📚</div>${s ? s.name : ''}题库正在整理中</div>` : ''}`;
   }
 
   async function paperDetailView(pid) {
+    if (paperById(pid) && paperById(pid).image) return imagePaperView(pid);
     const p = await getPaper(pid); const meta = p.meta; const s = subMap[meta.subject];
     const pr = prog.papers[pid];
     const done = p.questions.filter(q => prog.q[q.qid]).length;
@@ -290,6 +301,30 @@
     <div class="grid3">${Object.keys(typeCount).map(t => `<div class="stat"><div class="num" style="font-size:20px">${typeCount[t]} 题</div><div class="lab">${typeName({ type: t })}</div></div>`).join('')}</div>
     <div class="section-title">涉及考点</div>
     <div class="chip-list">${Object.keys(topics).map(t => `<a class="chip" href="#/topic/${meta.subject}/${t}">${esc(topicName(meta.subject, t))}<i>${topics[t]}</i></a>`).join('') || '<span class="tiny">暂无考点标签</span>'}</div>`;
+  }
+
+  /* ---- 2027 模拟卷: 原卷图片版 ---- */
+  function imagePaperView(pid) {
+    const m = paperById(pid); const s = subMap[m.subject];
+    return `
+    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="history.back()">${icon('back')} 返回</button></div>
+    <div class="card">
+      <div class="row wrap">
+        <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb);width:64px;height:64px"><b>${m.year}</b><span>${esc(m.setName || '模拟')}</span></div>
+        <div class="grow"><div style="font-size:22px;font-weight:800;letter-spacing:-.4px">${esc(m.title)}</div>
+          <div class="row wrap mt8"><span class="pill blue">${s.name}</span><span class="pill">原卷图片版</span><span class="pill">${m.pages.length} 页（A3 双页对开）</span><span class="pill">${m.totalScore} 分</span><span class="pill">${m.duration} 分钟</span></div></div>
+      </div>
+      <div class="tiny mt12">该套为 2027 版模拟卷，原 PDF 为纯图片扫描件（公式/排版无法可靠转成文字），因此以<strong>原卷图片</strong>收录：先自己限时做完，再点下方「查看答案册」对照答案与解析。答案册为合集，按试卷标题查找本套。</div>
+    </div>
+    <div class="section-title">试卷原卷 · ${m.pages.length} 页</div>
+    <div class="paper-imgs">${m.pages.map((u, i) => `<figure class="paper-page"><figcaption>第 ${i + 1} 页 / 共 ${m.pages.length} 页</figcaption><img loading="lazy" src="${u}" alt="第 ${i + 1} 页" onclick="window.open(this.src,'_blank')"></figure>`).join('')}</div>
+    <div class="section-title">参考答案</div>
+    <div class="row wrap" style="gap:10px;margin-bottom:10px"><button class="btn primary" id="img-ans-toggle">查看答案册（${m.answerPages.length} 页）</button><span class="tiny">${esc(m.answerNote || '')}</span></div>
+    <div id="img-ans-box" style="display:none" class="paper-imgs">${m.answerPages.map((u, i) => `<figure class="paper-page"><figcaption>答案册 第 ${i + 1} 页 / 共 ${m.answerPages.length} 页</figcaption><img loading="lazy" src="${u}" alt="答案第 ${i + 1} 页" onclick="window.open(this.src,'_blank')"></figure>`).join('')}</div>`;
+  }
+  function bindImagePaper() {
+    const b = $('#img-ans-toggle'); if (!b) return;
+    b.onclick = () => { const box = $('#img-ans-box'); const show = box.style.display === 'none'; box.style.display = show ? '' : 'none'; b.textContent = show ? '收起答案册' : `查看答案册（${box.children.length} 页）`; if (show) box.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   }
 
   /* ---------------- 试题渲染 ---------------- */
@@ -362,6 +397,8 @@
   function examKey(pid) { return 'xk.exam.' + pid; }
   function saveExam() { if (exam) jsave(examKey(exam.pid), { answers: exam.answers, idx: exam.idx, startedAt: exam.startedAt }); }
   async function examView(pid) {
+    const meta0 = paperById(pid);
+    if (meta0 && meta0.image) { location.hash = '#/paper/' + pid; return; }
     const p = await getPaper(pid);
     const saved = jload(examKey(pid), null);
     exam = { pid, answers: saved ? saved.answers || {} : {}, idx: saved ? Math.min(saved.idx || 0, p.questions.length - 1) : 0, startedAt: saved ? saved.startedAt : Date.now(), tick: null };
@@ -767,7 +804,7 @@
       const r = parts[0] || 'home';
       if (r === 'home' || r === '') { go('home', homeView()); }
       else if (r === 'papers') { go('papers', papersView(parts[1])); }
-      else if (r === 'paper' && parts[1]) { const html = await paperDetailView(parts[1]); go('papers', html); }
+      else if (r === 'paper' && parts[1]) { const html = await paperDetailView(parts[1]); if (go('papers', html)) bindImagePaper(); }
       else if (r === 'exam' && parts[1]) { currentNav = 'papers'; renderShell('papers'); await examView(parts[1]); return; }
       else if (r === 'result' && parts[1]) { const html = await resultView(parts[1]); if (go('papers', html)) bindResultView(parts[1]); }
       else if (r === 'topics') { go('topics', topicsView(parts[1])); }
