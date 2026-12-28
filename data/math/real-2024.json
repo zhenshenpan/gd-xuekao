@@ -1,0 +1,419 @@
+{
+ "id": "math-real-2024",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2024,
+ "kind": "real",
+ "title": "2024年 广东学考数学真题",
+ "shortTitle": "2024年真题",
+ "duration": 90,
+ "totalScore": 150,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "已知集合 M = {1, 2}，N = {-1, 0, 1}，则 M ∪ N = (   )",
+   "options": [
+    "{1}",
+    "{0, 1, 2}",
+    "{-1, 0}",
+    "{-1, 0, 1, 2}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "集合的并集运算",
+   "explanation": "根据并集的定义，M ∪ N 表示属于集合 M 或属于集合 N 的所有元素构成的集合（保持元素的互异性）。\n合并集合 M = {1, 2} 与 N = {-1, 0, 1} 可得 M ∪ N = {-1, 0, 1, 2}。故选 D。",
+   "score": 6,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "函数 y = √(x - 2) 的定义域是 (   )",
+   "options": [
+    "[2, +∞)",
+    "(2, +∞)",
+    "(-∞, 2]",
+    "(-∞, 2)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "二次根式有意义的条件",
+   "explanation": "要使函数 y = √(x - 2) 有意义，根号下的被开方式必须大于或等于 0，即：\nx - 2 ≥ 0 ⇒ x ≥ 2。\n用区间形式表示为 [2, +∞)。故选 A。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "已知角 α 的终边经过点 P(3, 4)，则 tan α = (   )",
+   "options": [
+    "3/4",
+    "4/3",
+    "3/5",
+    "4/5"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "任意角正切函数的坐标定义",
+   "explanation": "根据任意角三角函数的坐标定义，若角 α 的终边过点 P(x, y)，则 tan α = y\nx 。\n已知 x = 3, y = 4，直接代入得 tan α = 4\n3 。故选 B。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "设命题 p: ∀ x ∈ ℜ, x2 ≥ 0，则 p 的否定为 (   )",
+   "options": [
+    "∀ x ∈ ℜ, x2 < 0",
+    "∃ x ∈ ℜ, x2 ≥ 0",
+    "∀ x ∈ ℜ, x2 ≤ 0",
+    "∃ x ∈ ℜ, x2 < 0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "全称命题的否定规律",
+   "explanation": "全称命题“∀ x ∈ M, p(x)”的否定是存在量词命题（特称命题）“∃ x ∈ M, ¬p(x)”。\n变换步骤：① 将全称量词“∀”换为存在量词“∃”；② 将结论“x2 ≥ 0”否定为“x2 < 0”。\n因此，¬p 为：∃ x ∈ ℜ, x2 < 0。故选 D。",
+   "score": 6,
+   "topic": "sets"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "下列图象中，有可能表示偶函数的是 (   )",
+   "options": [],
+   "optionLabels": [],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "偶函数的图象对称轴特征（关于y轴对称）",
+   "explanation": "偶函数满足 f(-x) = f(x)，其几何图象关于 y 轴对称。\n• A选项：图象关于原点对称，属于奇函数；\n• B选项：非对称图象，为非奇非偶函数；\n• C选项：二次抛物线关于 y 轴轴对称，满足 f(-x) = f(x)，有可能表示偶函数；\n• D选项：过原点的直线关于原点对称，属于奇函数。故选 C。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "不等式 x2 + 4x - 12 < 0 的解集为 (   )",
+   "options": [
+    "{x | 2 < x < 6}",
+    "{x | -6 < x < -2}",
+    "{x | -6 < x < 2}",
+    "{x | -2 < x < 6}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "一元二次不等式的因式分解与求解",
+   "explanation": "将二次三项式因式分解：x2 + 4x - 12 = (x + 6)(x - 2) < 0。\n对应二次方程的两个根为 x_1 = -6, x_2 = 2。\n因为抛物线开口向上，小于 0 取两根之间的区间，即 -6 < x < 2。\n解集表示为 {x | -6 < x < 2}。故选 C。",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "得到 y = cos(x - π/4) 的图象，只需把余弦曲线上所有的点 (   )",
+   "options": [
+    "向左平移 π/4 个单位长度",
+    "向右平移 π/4 个单位长度",
+    "向左平移 1/4 个单位长度",
+    "向右平移 1/4 个单位长度"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "三角函数图像的平移变换（左加右减）",
+   "explanation": "对比基础余弦曲线 y = cos x 与目标解析式 y = cos(x - π\n4)。\n用 x - π\n4 替换了原式中的 x。\n根据“左加右减”法则，减去 π\n4 对应于将图象向右平移 π/4 个单位长度。故选 B。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "已知函数 f(x) = log3 x，则 f(9) = (   )",
+   "options": [
+    "1",
+    "-1",
+    "2",
+    "-2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "对数的运算性质",
+   "explanation": "将 x = 9 代入解析式计算：\nf(9) = log3 9 = log3 (32) = 2。故选 C。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "sin 30° cos 60° + cos 30° sin 60° = (   )",
+   "options": [
+    "1",
+    "√3 / 2",
+    "1/2",
+    "3/2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "两角和的正弦公式及特殊角三角函数值",
+   "explanation": "方法一（公式法）：利用两角和正弦公式 sin(α + β) = sinα cosβ + cosα sinβ：\nsin 30° cos 60° + cos 30° sin 60° = sin(30° + 60°) = sin 90° = 1。\n方法二（直接计算）：\n原式 = 1\n2 × 1\n2 + √3\n2 × √3\n2 = 1\n4 + 3\n4 = 1。故选 A。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "已知 a = (x, 3)，b = (2, 1)，若 a ⊥ b，则 x = (   )",
+   "options": [
+    "6",
+    "-6",
+    "3/2",
+    "-3/2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "平面向量垂直的坐标条件",
+   "explanation": "若 a = (x_1, y_1), b = (x_2, y_2)，则 a ⊥ b ⇔ a · b = x_1 x_2 + y_1 y_2 = 0。\n代入坐标：x · 2 + 3 · 1 = 0 ⇒ 2x + 3 = 0 ⇒ 2x = -3 ⇒ x = -3\n2 。故选 D。",
+   "score": 6,
+   "topic": "vector"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "10人参加社区服务次数：4, 4, 4, 7, 7, 8, 8, 9, 9, 10，则估算该班 (   )",
+   "options": [
+    "众数为 7",
+    "平均数为 7",
+    "第75百分位数为 8.5",
+    "中位数为 7"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "样本数字特征（平均数、众数、中位数、百分位数）分析",
+   "explanation": "对各选项依次验证计算：\n• A项：出现次数最多的是 4（出现 3 次），故众数为 4，A错误；\n• B项：总和 S = 4×3 + 7×2 + 8×2 + 9×2 + 10 = 12 + 14 + 16 + 18 + 10 = 70，平均数 x̄ = 70\n10 = 7，B正确；\n• C项：i = 10 × 75% = 7.5，取第 8 个数（9），故第75百分位数为 9，C错误；\n• D项：中位数为第 5 与第 6 个数的平均值 7 + 8\n2\n= 7.5，D错误。故选 B。",
+   "score": 6,
+   "topic": "probstat"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "直线 l, m，其中 m ⊂ α，则“l // α”是“l // m”的 (   ) 条件",
+   "options": [
+    "充分不必要条件",
+    "必要不充分条件",
+    "充要条件",
+    "既不充分也不必要条件"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "空间线面平行的判定定理与充分必要条件",
+   "explanation": "• 充分性判断：若 l // α 且 m ⊂ α，直线 l 与 m 没有公共点，可能平行也可能是异面直线，推不出 l // m，充分性不成立；\n• 必要性判断：若 l // m 且 m ⊂ α，直线 l 可能在平面 α 外（此时 l // α），但若直线 l 也在平面 α 内（l ⊂ α），则 l 与 α 不平\n行，推不出 l // α，必要性不成立。\n因此，“l // α”是“l // m”的既不充分也不必要条件。故选 D。",
+   "score": 6,
+   "topic": "geometry"
+  },
+  {
+   "number": 13,
+   "type": "fill",
+   "stem": "已知复数 z = 2 - i，则 |z| = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "√5",
+   "knowledge": "复数的模（绝对值）计算",
+   "explanation": "复数 z = a + bi 的模公式为 |z| = √(a2 + b2)。\n已知实部 a = 2，虚部 b = -1，则：\n|z| = √[22 + (-1)2] = √(4 + 1) = √5。",
+   "score": 6,
+   "topic": "complex"
+  },
+  {
+   "number": 14,
+   "type": "fill",
+   "stem": "已知幂函数 y = xa 图象经过点 (2, 4)，则 a = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "2",
+   "knowledge": "待定系数法求幂函数指数",
+   "explanation": "将点 (2, 4) 代入幂函数解析式：\n2a = 4 ⇒ 2a = 22 ⇒ a = 2。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 15,
+   "type": "fill",
+   "stem": "函数 y = sin(2x + π/4) 的最小正周期为 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "π",
+   "knowledge": "正弦型函数的周期计算",
+   "explanation": "正弦型函数 y = A sin(ωx + φ) 的最小正周期为 T = 2π\n|ω| 。\n由解析式知 ω = 2，则 T = 2π\n2 = π。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "已知 x > 0，则 x + 4/x 的最小值是 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "4",
+   "knowledge": "基本不等式（均值不等式）求最小值",
+   "explanation": "因为 x > 0，利用基本不等式 a + b ≥ 2√(ab) 得：\nx + 4\nx ≥ 2√(x · 4\nx) = 2√4 = 4。\n当且仅当 x = 4\nx ⇒ x2 = 4 ⇒ x = 2 时等号成立。故最小值为 4。",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "正方体顶点都在球面上，棱长为 2，则球的半径为 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "√3",
+   "knowledge": "正方体外接球半径公式",
+   "explanation": "棱长为 a 的正方体外接球，其体对角线长等于球的直径 2R。\n正方体体对角线长 D = √(a2 + a2 + a2) = √3 a。\n代入棱长 a = 2 得：2R = √3 × 2 ⇒ R = √3。",
+   "score": 6,
+   "topic": "geometry"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "《九章算术》衰分问题：甲560钱，乙350钱，丙180钱，共交税100钱，按比例出钱，设乙出 a 钱（四舍五入保留整数），则 a = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "32",
+   "knowledge": "数学文化与按比例分配计算",
+   "explanation": "三人带钱总数为：560 + 350 + 180 = 1090（钱）。\n乙所占的持钱比例为：350\n1090 = 35\n109 。\n根据按比例分配，乙应负担的关税金额为：\na = 100 × 35\n109 = 3500\n109 ≈ 32.11（钱）。\n四舍五入保留整数，得 a = 32。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 19,
+   "type": "essay",
+   "stem": "余弦定理与正弦定理解三角形在 ΔABC 中，已知 a = 5，b = 8，C = π 3 。(1) 求边长 c 的值；(2) 求 sin B 的值。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n在 ΔABC 中，已知 a = 5, b = 8, C = π\n3 。\n由余弦定理 c2 = a2 + b2 - 2ab cos C 得：[2分]\nc2 = 52 + 82 - 2 × 5 × 8 × cosπ\n3\n[3分]\n代入 cosπ\n3 = 1\n2 ：\nc2 = 25 + 64 - 80 × 1\n2 = 89 - 40 = 49\n解得 c = 7。[5分]\n(2) 解：\n由正弦定理 b\nsin B = c\nsin C ，变形可得：\nsin B = b · sin C\nc\n[7分]\n代入 b = 8, c = 7, sin C = sinπ\n3 = √3\n2 ：\nsin B = 8 × (√3 / 2)\n7\n= 4√3\n7\n[10分]\n答：c = 7，sin B = 4√3\n7\n。",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "分段函数模型的构建与应用某城市阶梯电价：不超过 200 kW·h 的部分按 0.6 元/(kW·h) 收费；超过 200 kW·h 的部分按 1.2 元/(kW·h) 收费。设月用电量为 x kW·h，电费为 y 元。(1) 请写出关于 x 的函数解析式；(2) 若某户本月用电量为 230 kW·h，求此户本月应交纳的电费。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n① 当 0 ≤ x ≤ 200 时，电费为 y = 0.6x；[2分]\n② 当 x > 200 时，前 200 kW·h 需交 200 × 0.6 = 120 元，超出部分为 (x - 200) kW·h，按 1.2 元收费：\ny = 120 + 1.2(x - 200) = 1.2x - 120。[4分]\n写成分段函数形式为：\ny = {\n0.6x,\n0 ≤ x ≤ 200\n1.2x - 120, x > 200\n[6分]\n(2) 解：\n因为月用电量 x = 230 > 200，代入第二段解析式：[7分]\ny = 200 × 0.6 + (230 - 200) × 1.2 [8分]\ny = 120 + 30 × 1.2 = 120 + 36 = 156 元 [10分]\n答：该户居民本月应交纳的电费为 156 元。",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "独立事件与互斥事件概率计算共 20 道灯谜，甲独立猜对 16 道，乙独立猜对 12 道，猜对每道灯谜等可能。(1) 任选一道灯谜，求甲和乙各自猜对的概率；(2) 任选一道灯谜，求甲和乙至少有一人猜对的概率。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n设事件 A 为“甲猜对选中的灯谜”，事件 B 为“乙猜对选中的灯谜”。[1分]\n由古典概型公式得：\n甲猜对的概率：P(A) = 16\n20 = 4\n5 = 0.8；[3分]\n乙猜对的概率：P(B) = 12\n20 = 3\n5 = 0.6。[5分]\n(2) 解：\n方法一（对立事件法）：\n甲猜错的概率为 P(Ā) = 1 - 0.8 = 0.2，乙猜错的概率为 P(B̄) = 1 - 0.6 = 0.4。[6分]\n因为甲乙独立，两人都猜错的概率为：\nP(ĀB̄) = P(Ā) · P(B̄) = 0.2 × 0.4 = 0.08 [8分]\n故甲和乙至少有一人猜对的概率为：\nP = 1 - P(ĀB̄) = 1 - 0.08 = 0.92 {(或 }\nrac{23}{25} {)} [10分]\n方法二（直接法）：\nP = P(A) + P(B) - P(AB) = 0.8 + 0.6 - (0.8 × 0.6) = 1.4 - 0.48 = 0.92。",
+   "score": 10,
+   "topic": "function"
+  },
+  {
+   "number": 22,
+   "type": "essay",
+   "stem": "立体几何：线面平行证明与三角形面积最小值如图1，直线 EA 和 DC 都垂直于平面 ABC，AB ⊥ AC，AB = AC = AE = 2，F 是线段 BE 上一动点。(1) 求证：DC // 平面 ABE；(2) 求 ΔACF 面积的最小值。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 证明：\n因为直线 EA ⊥ 平面 ABC，DC ⊥ 平面 ABC，\n根据“垂直于同一个平面的两条直线平行”，可得 **DC // EA**。[3分]\n因为直线 EA ⊂ 平面 ABE，且直线 DC ¬⊂ 平面 ABE，\n根据线面平行的判定定理，可得 **DC // 平面 ABE**。[6分]\n(2) 解：\n因为 EA ⊥ 平面 ABC，AC ⊂ 平面 ABC，所以 AC ⊥ EA。\n已知 AB ⊥ AC，即 AC ⊥ AB。[7分]\n又因为 AB ∩ EA = A，且 AB, EA ⊂ 平面 ABE，\n根据线面垂直判定定理，可得 **AC ⊥ 平面 ABE**。[8分]\n因为 F 是线段 BE 上一点，所以 AF ⊂ 平面 ABE，故 **AC ⊥ AF**。\n这表明 ΔACF 恒为直角三角形，其中 ∠CAF = 90°。[9分]\n其面积为：\nSΔACF = 1\n2 × AC × AF = 1\n2 × 2 × AF = AF [10分]\n要使 ΔACF 的面积最小，只需线段 AF 的长度最小。\n当且仅当 AF ⊥ BE 于点 F 时，AF 达到点 A 到直线 BE 的垂线段最小距离。\n在 RtΔABE 中，AB = 2, AE = 2，斜边 BE = √(22 + 22) = 2√2。[11分]\n由等面积法求直角三角形斜边上的高：\nAFmin = AB × AE\nBE\n= 2 × 2\n2√2 = √2\n因此，ΔACF 面积的最小值为 **√2**。[12分]",
+   "score": 12,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 2,
+  "function": 9,
+  "trig": 4,
+  "inequality": 2,
+  "vector": 1,
+  "probstat": 1,
+  "geometry": 2,
+  "complex": 1
+ }
+}
