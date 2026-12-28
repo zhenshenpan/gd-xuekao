@@ -342,19 +342,21 @@
     html += `<div class="qhead mt12"><span class="pill blue">第 ${q.number} 题</span><span class="pill">${typeName(q)}</span>${q.score ? `<span class="pill">${q.score} 分</span>` : ''}${q.knowledge ? `<span class="pill purple">${esc(q.knowledge)}</span>` : (q.topic ? `<span class="pill purple">${esc(topicName(p.subject, q.topic))}</span>` : '')}</div>`;
     if (q.type === 'essay') {
       html += `<div class="qstem">${fmt(q.stem)}</div>`;
-      html += `<textarea class="essay-box" placeholder="在这里写下你的思路/答案（选填，自评用）" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
-      if (!rv) html += `<div class="mt12"><button class="btn primary" data-act="reveal">查看参考答案</button></div>`;
+      html += `<textarea class="essay-box" placeholder="${state.mode === 'exam' ? '在这里写下你的答案要点（选填，交卷后自评）' : '在这里写下你的思路/答案（选填，自评用）'}" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
+      if (!rv && state.mode !== 'exam') html += `<div class="mt12"><button class="btn primary" data-act="reveal">查看参考答案</button></div>`;
       if (rv) {
         html += `<div class="result-panel neutral"><div class="verdict">参考答案</div><div class="expl" style="margin-top:8px">${fmt(q.explanation || q.answerText || '见原卷')}</div></div>`;
-        if (state.mode === 'drill' && !state.selfDone) {
+        if ((state.mode === 'drill' || state.mode === 'result-eval') && !state.selfDone) {
           html += `<div class="mt12 row wrap"><span class="small muted">对照参考答案，自评一下：</span><button class="btn green" data-act="self-ok">我做对了</button><button class="btn danger" data-act="self-bad">我做错了</button></div>`;
+        } else if (state.selfDone) {
+          html += `<div class="mt12"><span class="pill ${state.correct ? 'green' : 'red'}">你的自评：${state.correct ? '✓ 做对了' : '✗ 做错了'}（错题本已更新）</span></div>`;
         }
       }
       return html + '</div>';
     }
-    html += `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>`;
+    html += `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" onclick="window.open(this.src,'_blank')"></div>` : ''}`;
     if (q.type === 'fill') {
-      html += `<div class="fill-box"><input type="text" data-input="${q.number}" placeholder="输入答案" value="${esc(state.given || '')}" ${rv ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">${rv ? '' : '<button class="btn primary" data-act="submit-fill">提交</button>'}</div>`;
+      html += `<div class="fill-box"><input type="text" data-input="${q.number}" placeholder="输入答案" value="${esc(state.given || '')}" ${rv ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">${rv || state.mode === 'exam' ? '' : '<button class="btn primary" data-act="submit-fill">提交</button>'}</div>`;
     } else {
       html += `<div class="opts">${(q.options || []).map((o, i) => {
         const k = OPTK[i]; let cls = '';
@@ -486,11 +488,13 @@
     <div class="section-title">逐题回顾</div>
     ${p.questions.map(q => {
       const given = pr.answers[q.number]; const has = given != null && String(given).trim() !== '';
+      const ev = (pr.essayEval || {})[q.number];
       let cls = 'skip', mark = q.number;
-      if (q.type === 'essay') { cls = has ? 'wait' : 'skip'; }
+      if (q.type === 'essay') { cls = ev === 'ok' ? 'ok' : ev === 'bad' ? 'bad' : (has ? 'wait' : 'skip'); }
       else if (!has) { cls = 'skip'; }
       else if ((q.type === 'fill') ? checkFill(given, q) : given === q.answer) cls = 'ok'; else cls = 'bad';
-      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}</div><div class="tiny">${esc((q.stem || '').slice(0, 46))}</div></div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
+      const evTxt = q.type === 'essay' ? `<span class="pill ${ev === 'ok' ? 'green' : ev === 'bad' ? 'red' : 'orange'}" style="margin-left:6px">${ev === 'ok' ? '自评 ✓' : ev === 'bad' ? '自评 ✗' : '待自评'}</span>` : '';
+      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}${evTxt}</div><div class="tiny">${esc((q.stem || '').slice(0, 46))}</div></div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
     }).join('')}
     <div class="row mt16 wrap"><a class="btn primary" href="#/exam/${pid}">再做一次</a><a class="btn" href="#/paper/${pid}">返回试卷</a><a class="btn ghost" href="#/review">去复习错题</a></div>`;
   }
@@ -499,9 +503,19 @@
       const pr = prog.papers[pid]; if (!pr) return;
       $$('.review-item', $('#view')).forEach(el => el.onclick = () => {
         const q = p.questions.find(x => x.number === +el.dataset.q); const given = pr.answers[q.number];
-        const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: true, correct: q.type === 'fill' ? checkFill(given, q) : given === q.answer, mode: 'review', collapsible: false };
-        if (q.type === 'essay') state.revealed = true;
-        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div><div class="modal-actions"><button class="btn primary" onclick="document.getElementById('modal-root').innerHTML=''">关闭</button></div>`);
+        const ev = (pr.essayEval || {})[q.number];
+        const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: q.type === 'essay' ? true : true, correct: q.type === 'fill' ? checkFill(given, q) : (q.type === 'essay' ? ev === 'ok' : given === q.answer), mode: q.type === 'essay' ? 'result-eval' : 'review', selfDone: !!ev, collapsible: false };
+        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div><div class="modal-actions"><button class="btn primary" id="rm-close">关闭</button></div>`);
+        $('#rm-close').onclick = closeModal;
+        if (q.type === 'essay') {
+          const apply = ok => {
+            pr.essayEval = pr.essayEval || {}; pr.essayEval[q.number] = ok ? 'ok' : 'bad';
+            recordAnswer(q, p, ok, { exam: true });
+            saveProg(); closeModal(); toast(ok ? '已记为做对' : '已记为做错，已加入错题本'); render();
+          };
+          const body = $('#modal-root .modal');
+          bindQuestionCard(body, p, q, state, { onSelfOk: () => apply(true), onSelfBad: () => apply(false) });
+        }
       });
     });
   }
@@ -597,7 +611,7 @@
 
   async function topicDetailView(sub, tid) {
     // 找出该考点下所有题（加载该学科全部试卷）
-    const metas = manifest.papers.filter(p => p.subject === sub);
+    const metas = manifest.papers.filter(p => p.subject === sub && p.file && !p.image);
     const items = [];
     for (const m of metas) {
       const p = await getPaper(m.id);

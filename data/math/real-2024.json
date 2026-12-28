@@ -105,14 +105,20 @@
    "number": 5,
    "type": "choice",
    "stem": "下列图象中，有可能表示偶函数的是 (   )",
-   "options": [],
+   "options": [
+    "见图 A",
+    "见图 B",
+    "见图 C",
+    "见图 D"
+   ],
    "optionLabels": [],
    "answer": "C",
    "answerText": "C",
    "knowledge": "偶函数的图象对称轴特征（关于y轴对称）",
    "explanation": "偶函数满足 f(-x) = f(x)，其几何图象关于 y 轴对称。\n• A选项：图象关于原点对称，属于奇函数；\n• B选项：非对称图象，为非奇非偶函数；\n• C选项：二次抛物线关于 y 轴轴对称，满足 f(-x) = f(x)，有可能表示偶函数；\n• D选项：过原点的直线关于原点对称，属于奇函数。故选 C。",
    "score": 6,
-   "topic": "function"
+   "topic": "function",
+   "fig": "data/img/math/fig-2024-q5.png"
   },
   {
    "number": 6,

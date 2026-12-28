@@ -197,14 +197,20 @@
    "number": 9,
    "type": "choice",
    "stem": "如图1，长方体中 AB = AD = 1，BD1 = 2，则 AA1 = (   )",
-   "options": [],
+   "options": [
+    "1",
+    "√2",
+    "2",
+    "√3"
+   ],
    "optionLabels": [],
    "answer": "B",
    "answerText": "B",
    "knowledge": "长方体体对角线长公式 BD1",
    "explanation": "2 = AB2 + AD2 + AA1\n2\n设长方体的高 AA_1 = h。\n由体对角线长公式得：\nBD_1^2 = AB^2 + AD^2 + AA_1^2 ⇒ 2^2 = 1^2 + 1^2 + h^2\n⇒ 4 = 2 + h^2 ⇒ h^2 = 2 ⇒ h = √2。故选 B。\nA\nB\nC\nD\nA₁\nB₁\nC₁\nD₁",
    "score": 4,
-   "topic": "function"
+   "topic": "function",
+   "fig": "data/img/math/fig-2019-q9.png"
   },
   {
    "number": 10,
@@ -279,14 +285,20 @@
    "number": 13,
    "type": "choice",
    "stem": "在 ΔABC 中，AB⃗ = a，AC⃗ = b，BC⃗ = 4BD⃗，用 a, b 表示 AD⃗ = (   )",
-   "options": [],
+   "options": [
+    "1/4·a＋3/4·b",
+    "5/4·a＋1/4·b",
+    "3/4·a＋1/4·b",
+    "5/4·a－1/4·b"
+   ],
    "optionLabels": [],
    "answer": "C",
    "answerText": "C",
    "knowledge": "平面向量加减法则与向量基底分解",
    "explanation": "由向量减法三角形法则得：BC⃗ = AC⃗ - AB⃗ = b - a。\n已知 BC⃗ = 4 BD⃗ ⇒ BD⃗ = 1\n4 BC⃗ = 1\n4 (b - a)。\n根据向量加法法则：\nAD⃗ = AB⃗ + BD⃗ = a + 1\n4(b - a) = 3\n4a + 1\n4b。故选 C。\nA\nB\nC\nD",
    "score": 4,
-   "topic": "vector"
+   "topic": "vector",
+   "fig": "data/img/math/fig-2019-q13.png"
   },
   {
    "number": 14,

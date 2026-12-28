@@ -278,3 +278,6 @@ html[data-theme="dark"] .seg button.on{background:#3a3d45;color:#fff}
 .paper-page { margin: 0; background: var(--card, #fff); border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05); }
 .paper-page figcaption { font-size: 12px; color: var(--text-3); padding: 8px 14px; border-bottom: 1px solid rgba(127,127,127,.12); }
 .paper-page img { display: block; width: 100%; height: auto; cursor: zoom-in; background: #fff; }
+.qfig { margin: 12px 0 4px; text-align: center; }
+.qfig img { max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+[data-theme=dark] .qfig img { filter: brightness(.92); }

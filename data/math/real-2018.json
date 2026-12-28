@@ -143,7 +143,7 @@
    "answer": "D",
    "answerText": "D",
    "knowledge": "平面向量模长、数量积与垂直条件判定",
-   "explanation": "• A项：|a| = √(12+12) = √2，|b| = 2，不相等；\n• B项：a · b = 1 imes 0 + 1 imes 2 = 2 e 3，错误；\n• C项：1 imes 2 - 1 imes 0 = 2 e 0，不平行；\n• D项：2a - b = 2(1,1) - (0,2) = (2,2) - (0,2) = (2,0)。\n计算数量积：(2a - b) · b = 2 imes 0 + 0 imes 2 = 0 ⇒ (2a - b) ⊥ b，正确。故选 D。",
+   "explanation": "• A项：|a| = √(12+12) = √2，|b| = 2，不相等；\n• B项：a · b = 1 × 0 + 1 × 2 = 2 e 3，错误；\n• C项：1 × 2 - 1 × 0 = 2 e 0，不平行；\n• D项：2a - b = 2(1,1) - (0,2) = (2,2) - (0,2) = (2,0)。\n计算数量积：(2a - b) · b = 2 × 0 + 0 × 2 = 0 ⇒ (2a - b) ⊥ b，正确。故选 D。",
    "score": 4,
    "topic": "vector"
   },
@@ -174,14 +174,20 @@
    "number": 8,
    "type": "choice",
    "stem": "如图1，几何体正视图和侧视图都是矩形（宽2高1），俯视图是正方形（边长2），体积为 ()",
-   "options": [],
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
    "optionLabels": [],
    "answer": "C",
    "answerText": "C",
    "knowledge": "三视图还原几何体（长方体）与体积计算",
-   "explanation": "由三视图可知该几何体是一个长方体，底面为边长 2 的正方形，高为 1。\n长方体体积公式：V = a · b · h = 2 imes 2 imes 1 = 4。故选 C。\n正(主)视图\n2\n1\n侧(左)视图\n俯视图",
+   "explanation": "由三视图可知该几何体是一个长方体，底面为边长 2 的正方形，高为 1。\n长方体体积公式：V = a · b · h = 2 × 2 × 1 = 4。故选 C。\n正(主)视图\n2\n1\n侧(左)视图\n俯视图",
    "score": 4,
-   "topic": "geometry"
+   "topic": "geometry",
+   "fig": "data/img/math/fig-2018-q8.png"
   },
   {
    "number": 9,
@@ -210,14 +216,20 @@
    "number": 10,
    "type": "choice",
    "stem": "如图2，O 是平行四边形 ABCD 对角线交点，则下列等式正确的是 (   )",
-   "options": [],
+   "options": [
+    "DA＋DC＝DO",
+    "DA－DC＝AC",
+    "AO＋OB＋BC＝AC",
+    "OA－OB＋AD＝DB"
+   ],
    "optionLabels": [],
    "answer": "C",
    "answerText": "C",
    "knowledge": "平面向量加减法则的多边形连续加法",
    "explanation": "根据向量首尾相连相加法则：\nAO⃗ + OB⃗ = AB⃗，接着 AB⃗ + BC⃗ = AC⃗。\n即 AO⃗ + OB⃗ + BC⃗ = AC⃗ 恒成立，选项 C 正确。故选 C。",
    "score": 4,
-   "topic": "vector"
+   "topic": "vector",
+   "fig": "data/img/math/fig-2018-q10.png"
   },
   {
    "number": 11,
@@ -238,7 +250,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "余弦定理求解钝角公式",
-   "explanation": "由余弦定理：\ncos C = a2 + b2 - c2\n2ab\n= (\\sqrt{3})2 + 22 - (\\sqrt{13})2\n2 imes √3 imes 2\n= 3 + 4 - 13\n4√3\n= -6\n4√3 = -√3\n2\n因为 C ∈ (0, π)，所以 C = 5π\n6 （或 150°）。故选 B。",
+   "explanation": "由余弦定理：\ncos C = a2 + b2 - c2\n2ab\n= (\\sqrt{3})2 + 22 - (\\sqrt{13})2\n2 × √3 × 2\n= 3 + 4 - 13\n4√3\n= -6\n4√3 = -√3\n2\n因为 C ∈ (0, π)，所以 C = 5π\n6 （或 150°）。故选 B。",
    "score": 4,
    "topic": "trig"
   },
@@ -261,7 +273,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "二倍角正弦公式化简 f(x) = 2 sin 2x",
-   "explanation": "利用倍角公式 2 sin x cos x = sin 2x 变形：\nf(x) = 2 imes (2 sin x cos x) = 2 sin 2x。\n• 最大值为 **2**；\n• 最小正周期 T = 2π\n2 = π。故选 B。\nA\nD\nC\nB\nO",
+   "explanation": "利用倍角公式 2 sin x cos x = sin 2x 变形：\nf(x) = 2 × (2 sin x cos x) = 2 sin 2x。\n• 最大值为 **2**；\n• 最小正周期 T = 2π\n2 = π。故选 B。\nA\nD\nC\nB\nO",
    "score": 4,
    "topic": "trig"
   },
@@ -284,7 +296,7 @@
    "answer": "B",
    "answerText": "B",
    "knowledge": "椭圆定义 |PF1| + |PF2| = 2a",
-   "explanation": "已知焦点在 x 轴，b2 = 4 ⇒ b = 2。\n焦距 2c = 4√3 ⇒ c = 2√3。\n由 a2 = b2 + c2 = 4 + (2√3)2 = 4 + 12 = 16 ⇒ a = 4。\n根据椭圆第一定义，椭圆上任意一点到两焦点距离和为 2a = 2 imes 4 = 8。故选 B。",
+   "explanation": "已知焦点在 x 轴，b2 = 4 ⇒ b = 2。\n焦距 2c = 4√3 ⇒ c = 2√3。\n由 a2 = b2 + c2 = 4 + (2√3)2 = 4 + 12 = 16 ⇒ a = 4。\n根据椭圆第一定义，椭圆上任意一点到两焦点距离和为 2a = 2 × 4 = 8。故选 B。",
    "score": 4,
    "topic": "analytic"
   },
@@ -356,7 +368,7 @@
    "answer": "",
    "answerText": "8",
    "knowledge": "等比数列通项公式",
-   "explanation": "公比 q = a_2\na_1 = 2。\n第四项 a_4 = a_1 q3 = 1 imes 23 = 8。",
+   "explanation": "公比 q = a_2\na_1 = 2。\n第四项 a_4 = a_1 q3 = 1 × 23 = 8。",
    "score": 4,
    "topic": "sequence"
   },

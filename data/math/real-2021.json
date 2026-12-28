@@ -266,14 +266,20 @@
    "number": 12,
    "type": "choice",
    "stem": "图1为 6 位学生成绩的茎叶图，则这 6 名学生的平均成绩为 (   )",
-   "options": [],
+   "options": [
+    "87",
+    "86",
+    "85.5",
+    "85"
+   ],
    "optionLabels": [],
    "answer": "A",
    "answerText": "A",
    "knowledge": "茎叶图读数与算术平均数计算",
    "explanation": "从茎叶图中还原 6 名学生的成绩分别为：76, 85, 85, 86, 93, 97。\n求和：S = 76 + 85 + 85 + 86 + 93 + 97 = 522。\n平均成绩：x̄ = 522\n6  = 87。故选 A。",
    "score": 6,
-   "topic": "probstat"
+   "topic": "probstat",
+   "fig": "data/img/math/fig-2021-q12.png"
   },
   {
    "number": 13,
