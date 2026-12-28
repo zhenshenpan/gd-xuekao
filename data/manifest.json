@@ -1,0 +1,555 @@
+{
+ "subjects": [
+  {
+   "id": "math",
+   "name": "数学",
+   "color": "#0a84ff"
+  },
+  {
+   "id": "english",
+   "name": "英语",
+   "color": "#8e5bf2"
+  },
+  {
+   "id": "chinese",
+   "name": "语文",
+   "color": "#ff9500"
+  }
+ ],
+ "papers": [
+  {
+   "id": "math-real-2017",
+   "subject": "math",
+   "year": 2017,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2017年 广东学考数学真题",
+   "shortTitle": "2017年真题",
+   "duration": 90,
+   "totalScore": 100,
+   "qCount": 21,
+   "file": "data/math/real-2017.json"
+  },
+  {
+   "id": "math-real-2018",
+   "subject": "math",
+   "year": 2018,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2018年 广东学考数学真题",
+   "shortTitle": "2018年真题",
+   "duration": 90,
+   "totalScore": 100,
+   "qCount": 21,
+   "file": "data/math/real-2018.json"
+  },
+  {
+   "id": "math-real-2019",
+   "subject": "math",
+   "year": 2019,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2019年 广东学考数学真题",
+   "shortTitle": "2019年真题",
+   "duration": 90,
+   "totalScore": 100,
+   "qCount": 21,
+   "file": "data/math/real-2019.json"
+  },
+  {
+   "id": "math-real-2020",
+   "subject": "math",
+   "year": 2020,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2020年 广东学考数学真题",
+   "shortTitle": "2020年真题",
+   "duration": 90,
+   "totalScore": 100,
+   "qCount": 21,
+   "file": "data/math/real-2020.json"
+  },
+  {
+   "id": "math-real-2021",
+   "subject": "math",
+   "year": 2021,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2021年 广东学考数学真题",
+   "shortTitle": "2021年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2021.json"
+  },
+  {
+   "id": "math-real-2022",
+   "subject": "math",
+   "year": 2022,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2022年 广东学考数学真题",
+   "shortTitle": "2022年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2022.json"
+  },
+  {
+   "id": "math-real-2023",
+   "subject": "math",
+   "year": 2023,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2023年 广东学考数学真题",
+   "shortTitle": "2023年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2023.json"
+  },
+  {
+   "id": "math-real-2024",
+   "subject": "math",
+   "year": 2024,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2024年 广东学考数学真题",
+   "shortTitle": "2024年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2024.json"
+  },
+  {
+   "id": "math-real-2025",
+   "subject": "math",
+   "year": 2025,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2025年 广东学考数学真题",
+   "shortTitle": "2025年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2025.json"
+  },
+  {
+   "id": "math-real-2026",
+   "subject": "math",
+   "year": 2026,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2026年 广东学考数学真题",
+   "shortTitle": "2026年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 22,
+   "file": "data/math/real-2026.json"
+  },
+  {
+   "id": "english-real-2017",
+   "subject": "english",
+   "year": 2017,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2017年 广东学考英语真题",
+   "shortTitle": "2017年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2017.json"
+  },
+  {
+   "id": "english-real-2018",
+   "subject": "english",
+   "year": 2018,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2018年 广东学考英语真题",
+   "shortTitle": "2018年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2018.json"
+  },
+  {
+   "id": "english-real-2019",
+   "subject": "english",
+   "year": 2019,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2019年 广东学考英语真题",
+   "shortTitle": "2019年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2019.json"
+  },
+  {
+   "id": "english-real-2020",
+   "subject": "english",
+   "year": 2020,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2020年 广东学考英语真题",
+   "shortTitle": "2020年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2020.json"
+  },
+  {
+   "id": "english-real-2021",
+   "subject": "english",
+   "year": 2021,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2021年 广东学考英语真题",
+   "shortTitle": "2021年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2021.json"
+  },
+  {
+   "id": "english-real-2022",
+   "subject": "english",
+   "year": 2022,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2022年 广东学考英语真题",
+   "shortTitle": "2022年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2022.json"
+  },
+  {
+   "id": "english-real-2023",
+   "subject": "english",
+   "year": 2023,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2023年 广东学考英语真题",
+   "shortTitle": "2023年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2023.json"
+  },
+  {
+   "id": "english-real-2024",
+   "subject": "english",
+   "year": 2024,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2024年 广东学考英语真题",
+   "shortTitle": "2024年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2024.json"
+  },
+  {
+   "id": "english-real-2025",
+   "subject": "english",
+   "year": 2025,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2025年 广东学考英语真题",
+   "shortTitle": "2025年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2025.json"
+  },
+  {
+   "id": "english-real-2026",
+   "subject": "english",
+   "year": 2026,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2026年 广东学考英语真题",
+   "shortTitle": "2026年真题",
+   "duration": 90,
+   "totalScore": 150,
+   "qCount": 46,
+   "file": "data/english/real-2026.json"
+  },
+  {
+   "id": "chinese-real-2017",
+   "subject": "chinese",
+   "year": 2017,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2017年 广东学考语文真题",
+   "shortTitle": "2017年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 24,
+   "file": "data/chinese/real-2017.json"
+  },
+  {
+   "id": "chinese-real-2018",
+   "subject": "chinese",
+   "year": 2018,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2018年 广东学考语文真题",
+   "shortTitle": "2018年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 24,
+   "file": "data/chinese/real-2018.json"
+  },
+  {
+   "id": "chinese-real-2019",
+   "subject": "chinese",
+   "year": 2019,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2019年 广东学考语文真题",
+   "shortTitle": "2019年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2019.json"
+  },
+  {
+   "id": "chinese-real-2020",
+   "subject": "chinese",
+   "year": 2020,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2020年 广东学考语文真题",
+   "shortTitle": "2020年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2020.json"
+  },
+  {
+   "id": "chinese-real-2021",
+   "subject": "chinese",
+   "year": 2021,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2021年 广东学考语文真题",
+   "shortTitle": "2021年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2021.json"
+  },
+  {
+   "id": "chinese-real-2022",
+   "subject": "chinese",
+   "year": 2022,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2022年 广东学考语文真题",
+   "shortTitle": "2022年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2022.json"
+  },
+  {
+   "id": "chinese-real-2023",
+   "subject": "chinese",
+   "year": 2023,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2023年 广东学考语文真题",
+   "shortTitle": "2023年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2023.json"
+  },
+  {
+   "id": "chinese-real-2024",
+   "subject": "chinese",
+   "year": 2024,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2024年 广东学考语文真题",
+   "shortTitle": "2024年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2024.json"
+  },
+  {
+   "id": "chinese-real-2025",
+   "subject": "chinese",
+   "year": 2025,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2025年 广东学考语文真题",
+   "shortTitle": "2025年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 24,
+   "file": "data/chinese/real-2025.json"
+  },
+  {
+   "id": "chinese-real-2026",
+   "subject": "chinese",
+   "year": 2026,
+   "kind": "real",
+   "setName": "",
+   "set": 0,
+   "title": "2026年 广东学考语文真题",
+   "shortTitle": "2026年真题",
+   "duration": 120,
+   "totalScore": 150,
+   "qCount": 23,
+   "file": "data/chinese/real-2026.json"
+  }
+ ],
+ "topics": {
+  "math": [
+   {
+    "id": "sets",
+    "name": "集合与常用逻辑用语",
+    "count": 17
+   },
+   {
+    "id": "complex",
+    "name": "复数",
+    "count": 8
+   },
+   {
+    "id": "inequality",
+    "name": "不等式",
+    "count": 19
+   },
+   {
+    "id": "function",
+    "name": "函数概念与基本初等函数",
+    "count": 69
+   },
+   {
+    "id": "trig",
+    "name": "三角函数与解三角形",
+    "count": 27
+   },
+   {
+    "id": "vector",
+    "name": "平面向量",
+    "count": 16
+   },
+   {
+    "id": "sequence",
+    "name": "数列",
+    "count": 13
+   },
+   {
+    "id": "probstat",
+    "name": "概率与统计",
+    "count": 20
+   },
+   {
+    "id": "geometry",
+    "name": "立体几何",
+    "count": 12
+   },
+   {
+    "id": "analytic",
+    "name": "解析几何（直线与圆）",
+    "count": 15
+   }
+  ],
+  "english": [
+   {
+    "id": "situation",
+    "name": "情景交际",
+    "count": 50
+   },
+   {
+    "id": "reading",
+    "name": "阅读理解",
+    "count": 150
+   },
+   {
+    "id": "cloze",
+    "name": "完形填空",
+    "count": 150
+   },
+   {
+    "id": "grammar",
+    "name": "语法填空",
+    "count": 100
+   },
+   {
+    "id": "writing",
+    "name": "书面表达",
+    "count": 10
+   }
+  ],
+  "chinese": [
+   {
+    "id": "basic",
+    "name": "语言文字运用",
+    "count": 110
+   },
+   {
+    "id": "classical",
+    "name": "文言文阅读",
+    "count": 42
+   },
+   {
+    "id": "poem",
+    "name": "古代诗歌鉴赏",
+    "count": 11
+   },
+   {
+    "id": "modern1",
+    "name": "现代文阅读（论述·实用类）",
+    "count": 30
+   },
+   {
+    "id": "modern2",
+    "name": "现代文阅读（文学类）",
+    "count": 30
+   },
+   {
+    "id": "writing",
+    "name": "写作",
+    "count": 10
+   }
+  ]
+ },
+ "builtAt": "2026-12-28 22:35"
+}
