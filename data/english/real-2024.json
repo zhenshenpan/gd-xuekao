@@ -1,0 +1,1046 @@
+{
+ "id": "english-real-2024",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2024,
+ "kind": "real",
+ "title": "2024年 广东学考英语真题",
+ "shortTitle": "2024年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "opportunity, or an event. Some people think that saying “ yes\" to everything comes with risks. Things are good at first but might go wrong later. But, for me, saying “ yes\" has brought chances rather than worries. Here is a good example to show the power of saying\" yes\"and its effect on my life. My boss once asked me to give a speech to a large group of people. I had never done public speaking before, but I knew that I could do it. So I said yes\" to him. I was under some stress, but saying \" yes\" pushed me to take on the challenge. In the end I did the speech just fine. My boss was so pleased that he trusted me with more important tasks since then. Looking back on my work experiences, I think about what would have happened if I had said “ no\" to some challenging tasks. Maybe I would never have made so much progress in my job. Saying “ yes\" has allowed me to move up at work, and I have grown from it. Saying “ yes\" to something that you might be uncomfortable with, like a task that is outside your comfort zone, can have positive results. Sometimes, you just need to give it a try. Actually, if you want to get anywhere in life, you can't be lazy and closed off. It's really that simple."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Have you ever drawn pictures on your notebooks when you are sitting in class? If so, your teacher might have told you to stop.Many people think doodling （胡写乱画）may stop you paying attention to what you are doing. But it might be just the opposite. One study shows that doodling may help you remember things you hear . In 2009 , researchers asked two groups of people to listen to a phone message. One group was encouraged to doodle, but the other was not. Neither group knew that they would be asked to remember information from the message. But the group that doodled remembered 29% more. Other people suggest other uses for doodling. Jesse Prinz, a professor who studies doodling, says it can help you think creatively. Walking away from a problem to draw might actually help you solve it. When you come back, you will have a fresh idea and get an answer more quickly. An author named Sunni Brown wrote a book on doodling. She argues that doodling is a tool that can help people think. She admits that people see doodling as doing nothing but she wants to change that. In fact, she owns a business that helps companies improve management effectiveness through doodling. Brown believes doodling is helpful because it includes more than one way of learning. You learn in four ways: seeing, hearing, reading and writing. The more ways you use, the better you learn. And when you doodle while listening to a lecture, you are using all four. You might think that being good at drawing is important for doodling. But if the point of doodling is to help you think, then it doesn't matter what the picture looks like. Even if you are not an artist, doodling can help you. So next time you need to focus, pick up a pen and doodle away."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Plant-based ice creams have become a good summer choice these days. 16-If you doubt it, you may go to a local store and count all the ice creams that do not use cows' milk. __17__ Actually, plant-based ice cream sales have a 300% increase since 2018. 18 _ One is that people care about their health. Plant-based ice creams contain less fat, so they are healthier. Environmental protection is also a reason. Since these ice creams are made from different kinds of plant milk, less water and energy are required in the production. People used to think that plant-based ice creams tasted less delicious and less creamy._ __19__ Thanks to recent technological innovations （创新）， plant-based ice creams of new flavors are introduced. They taste just like the creamy and smooth ice creams made from cows' milk. As you can tell, the quality is really there, and people are becoming more and more interested in the new flavors. With the growing popularity , the plant-based ice cream industry is making more money. Years ago, only a few companies produced plant-based ice creams. 20"
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "It was a sunny day. Kate was jumping rope in front of her house. She had all the time in the world to 21 her jumping. The jump rope was -22 to her. It was a birthday 23 from her grandma, who spent several nights _ 24 making it perfect. As Kate was jumping, a teenage boy _25_ to her from across the road. “Give me that, \" he shouted and -26 the jump rope from Kate's hands and ran away.-27 and angry, Kate ran after the boy, hoping to get it back. “What a -28 boy, \" thought Kate. She ran all the way to a park and finally 29 the boy. There, she saw a younger child _30 in the pond (池 塘 ). The boy threw an end of the jump rope to the child and pulled the child onto the bank. Kate walked up to them and asked if they needed any -31 . “All good. Thank you, \"said the boy. Handing the jump rope back to Kate, he _32_, “I'm sorry ifI frightened you just now, but I was in a 33. The rope was a big help. Back home , Kate told her grandma that the rope had helped 34 a child in the park. She smiled 35 as she thought of the part her jump rope had played."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Mr. Grey was a biology professor. He had a big _36 （collect) of extremely rare （罕见的）bones，37 always made him proud. Recently he managed 38 (get) a better job _39another university. Because Mr. Grey was very busy，40（he） wife made the arrangements for all their possessions (财物) to be taken to their new home. On a Monday morning, Mr. Grey was out. Three workers came, -441 (take) the things out of the house and loading them into a truck. One of them brought out 42large wooden box. He was just about to throw it into the truck when Mrs. Grey 43_ (run) out of her house and said, “Please carry that box very 44_ (careful)! That one has all of my husband's bones in it. \" The man was so 45 ( surprise) that he nearly dropped the box on his feet."
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Mike, thank you for driving me home. Have a nice day.",
+   "options": [
+    "That's right",
+    "I'm afraid not",
+    "You're welcome",
+    "That's a good idea"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "You're welcome",
+   "explanation": "Molly 老师考点剖析：本题考查对“致谢”的日常礼貌应答。对方表达感谢“thank you for driving me home”，标准礼\n貌回应为“You're welcome”（不客气）。\n【句意翻译】— 迈克，谢谢你开车送我回家。祝你过得愉快！ — 不客气。\n【干扰项拆解】A. That's right（对的/没错）；B. I'm afraid not（恐怕不行）；D. That's a good idea（好主意）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Let's go for a picnic on Sunday, Lily.",
+   "options": [
+    "cheers",
+    "go ahead",
+    "take it easy",
+    "what a pity"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "what a pity",
+   "explanation": "Molly 老师考点剖析：本题考查对“拒绝邀请”的遗憾表达。提议周日去野餐，对方表示要准备考试无法前往，表达遗憾\n用“What a pity!”（真遗憾/太可惜了）。\n【句意翻译】— 莉莉，我们周日去野餐吧。 — 我得为即将到来的考试做准备。 — 噢，真遗憾。\n【干扰项拆解】A. Cheers（干杯/谢谢）；B. Go ahead（做吧/请便）；C. Take it easy（放轻松）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Diana, your new skirt looks very nice on you.",
+   "options": [
+    "That's OK",
+    "Thank you",
+    "Don't mention it",
+    "I don't think so"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Thank you",
+   "explanation": "Molly 老师考点剖析：本题考查对“赞美/夸奖”的回应。在西方文化中，收到别人对衣着外观的赞美时，应大方回\n答“Thank you”（谢谢你）。\n【句意翻译】— 戴安娜，你的新裙子穿在你身上真好看。 — 谢谢你，我也非常喜欢它。\n【干扰项拆解】A. That's OK（没关系/不用谢）；C. Don't mention it（别客气）；D. I don't think so（我不这么认为）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Shall we go to Harbin for the summer holiday?",
+   "options": [
+    "Never mind",
+    "Not at all",
+    "Sounds great",
+    "The same to you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Sounds great",
+   "explanation": "Molly 老师考点剖析：本题考查对“提议”的赞同应答。“Shall we...?”用于提出建议，赞成该提议回答“Sounds\ngreat”（听起来棒极了）。\n【句意翻译】— 我们暑假去哈尔滨玩好吗？ — 听起来棒极了！\n【干扰项拆解】A. Never mind（没关系）；B. Not at all（一点也不/不客气）；D. The same to you（也祝你一样）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Mr. Green, could you please spare me a few minutes?",
+   "options": [
+    "Sure",
+    "Good job",
+    "Help yourself",
+    "Good luck"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Sure",
+   "explanation": "Molly 老师考点剖析：本题考查“同意抽时间”的肯定的回答。对方礼貌询问“能抽出几分钟时间吗？”，表示同意\n用“Sure”（当然可以）。\n【句意翻译】— 格林先生，您能抽出几分钟时间给我吗？ — 当然可以。\n【干扰项拆解】B. Good job（干得好）；C. Help yourself（请自便/请用）；D. Good luck（祝你好运）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why do some people think saying \"yes\" to everything is risky?",
+   "options": [
+    "They will lose chances.",
+    "They are lazy with work.",
+    "People may make more requests.",
+    "Things might go wrong later."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Things might go wrong later.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段第2-3句“...saying 'yes' to everything comes with risks. Things are good\nat first but might go wrong later.”\n【解析】有些人认为对所有事都说“Yes”有风险，是因为一开始可能顺利，但后续事情可能会出错（might go wrong\nlater）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The author succeeded in giving the speech because _______",
+   "options": [
+    "he pressed himself for the task",
+    "he admitted his stress",
+    "he was interested in the topic",
+    "he was trusted by his boss"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "he pressed himself for the task",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“...saying 'yes' pushed me to take on the challenge. In the end I did the\nspeech just fine.”\n【解析】作者虽然有压力，但说“Yes”促使/逼迫他（pushed/pressed himself）去迎难而上，最终顺利完成演讲。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What has saying \"yes\" brought to the author according to Paragraph 3?",
+   "options": [
+    "More regrets.",
+    "Personal growth.",
+    "Bigger worries.",
+    "Lifelong friendship"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Personal growth.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段末句“Saying 'yes' has allowed me to move up at work, and I have grown\nfrom it.”\n【解析】作者明确指出说“Yes”让他职场晋升并获得了个人成长（grown / Personal growth）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The underlined part in Paragraph 4 can be best replaced by _______",
+   "options": [
+    "pleasing",
+    "important",
+    "challenging",
+    "dangerous"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "challenging",
+   "explanation": "Molly 词义推断与线索剖析：【文本定位】第四段“Saying 'yes' to something that you might be uncomfortable with,\nlike a task that is outside your comfort zone...”\n【解析】走出舒适区（outside your comfort zone）的任务即具有挑战性的任务（challenging）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The author wrote the passage to _______",
+   "options": [
+    "inspire people to live a simple life",
+    "tell people about his work experiences",
+    "remind people of the risks of saying “ yes\"",
+    "encourage people to say “ yes\" to challenges"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "encourage people to say \"yes\" to challenges",
+   "explanation": "Molly 全文主旨归纳：作者结合自身克服公开演讲恐惧并获得晋升的经历，意在鼓励读者勇敢突破舒适区，对挑战\n说“Yes”（encourage people to say \"yes\" to challenges）。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\nopportunity\n/ˌɒpəˈtjuːnəti/\nn.\n机会，时机\npublic speaking\n/ˈpʌblɪk ˈspiːkɪŋ/\n短语\n公众演讲\ncomfort zone\n/ˈkʌmfət zəʊn/\n短语\n舒适区\nprogress\n/ˈprəʊɡres/\nn./v.\n进步；发展\nchallenge\n/ˈtʃælɪndʒ/\nn./v.\n挑战",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the last sentence in Paragraph 1 suggest?",
+   "options": [
+    "Drawing might be allowed in class.",
+    "Drawing is the first step to doodle",
+    "Doodling might help students focus.",
+    "Doodling is popular with students."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Doodling might help students focus.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“Many people think doodling may stop you paying attention... But it\nmight be just the opposite.”\n【解析】很多人以为涂鸦会分散注意力，但事实恰恰相反，即涂鸦其实有助于保持专注（help students focus）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The underlined word \"that\" in Paragraph 4 refers to the fact that _______",
+   "options": [
+    "doodling can help people think",
+    "Sunni Brown does business by doodling",
+    "people consider doodling as doing nothing",
+    "Sunni Brown wrote a book about doodling"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "people consider doodling as doing nothing",
+   "explanation": "Molly 逻辑与代词复指剖析：【文本定位】第四段“She admits that people see doodling as doing nothing but she\nwants to change that.”\n【解析】that 复指前文的既成观念，即“人们把涂鸦看作无所事事/不干正事”（people consider doodling as doing\nnothing）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to the last two paragraphs, doodling _______",
+   "options": [
+    "helps people become better learners",
+    "is useless in listening to a lecture",
+    "requires very good drawing skills",
+    "does not attract any artists"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "helps people become better learners",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段“The more ways you use, the better you learn. And when you doodle...\nyou are using all four.”\n【解析】涂鸦结合了看、听、读、写多种学习维度，能让人成为更好的学习者（become better learners）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The purpose of the passage is to _______",
+   "options": [
+    "do research by doodling",
+    "solve problems by doodling",
+    "help people learn how to doodle",
+    "introduce the benefits of doodling"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "introduce the benefits of doodling",
+   "explanation": "Molly 主旨大意剖析：文章从记忆力、创造力、多感官学习等维度科普了涂鸦的诸多科学益处（introduce the benefits of\ndoodling）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "In which section of a newspaper can we probably find this passage?",
+   "options": [
+    "Health.",
+    "Education.",
+    "Technology.",
+    "Economy."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Education.",
+   "explanation": "Molly 文章出处推断：全文围绕学习方法、课堂专注度、多感官教学展开，最可能出现在报纸的“教育（Education）”板\n块。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "But it's no longer the case.",
+    "The results might surprise you.",
+    "They are more popular now than ever before.",
+    "There are several reasons for the sharp growth.",
+    "Now more ice cream makers have entered the business."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "They are more popular now than ever before.",
+   "explanation": "Molly 逻辑衔接拆解：首句提到植物基冰淇淋成为夏日好选择；C项“它们现在比以往任何时候都更受欢迎”进一步递进，\n引出下文去超市数产品的建议。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "But it's no longer the case.",
+    "The results might surprise you.",
+    "They are more popular now than ever before.",
+    "There are several reasons for the sharp growth.",
+    "Now more ice cream makers have entered the business."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "The results might surprise you.",
+   "explanation": "Molly 逻辑衔接拆解：前句建议去超市数非牛奶冰淇淋的数量，B项“结果可能会让你大吃一惊”承接数数动作，后句列出\n销量增长300%的数据。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "But it's no longer the case.",
+    "The results might surprise you.",
+    "They are more popular now than ever before.",
+    "There are several reasons for the sharp growth.",
+    "Now more ice cream makers have entered the business."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "There are several reasons for the sharp growth.",
+   "explanation": "Molly 逻辑衔接拆解：后文连续列举健康原因（less fat）和环保原因（less water and energy），D项“爆发式增长背后\n有几个原因”完美充当段落主题句。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "But it's no longer the case.",
+    "The results might surprise you.",
+    "They are more popular now than ever before.",
+    "There are several reasons for the sharp growth.",
+    "Now more ice cream makers have entered the business."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "But it's no longer the case.",
+   "explanation": "Molly 逻辑衔接拆解：前句提到人们过去认为植物基冰淇淋口感不好；A项“但现在情况不再如此了”转折，引出下文技术\n革新带来的美味口感。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "But it's no longer the case.",
+    "The results might surprise you.",
+    "They are more popular now than ever before.",
+    "There are several reasons for the sharp growth.",
+    "Now more ice cream makers have entered the business."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Now more ice cream makers have entered the business.",
+   "explanation": "Molly 逻辑衔接拆解：前句对比“多年前只有几家公司生产”，E项“如今越来越多的冰淇淋制造商加入了这一行”形成今\n昔鲜明对比。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "show",
+    "enjoy",
+    "record",
+    "prepare"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "enjoy",
+   "explanation": "语境搭配：She had all the time in the world to enjoy her jumping.（有充足的时间享受跳\n绳）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "short",
+    "strong",
+    "special",
+    "strange"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "special",
+   "explanation": "情感线索：呼应后文跳绳是奶奶亲手做的生日礼物，因此很“特殊（special）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "gift",
+    "card",
+    "cake",
+    "party"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "gift",
+   "explanation": "线索复现：grandma 制作的 birthday gift（生日礼物）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "freely",
+    "quickly",
+    "anxiously",
+    "tirelessly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "tirelessly",
+   "explanation": "副词修饰：奶奶花了几个晚上“不知疲倦地（tirelessly）”打造完美跳绳。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "rode",
+    "drove",
+    "jumped",
+    "rushed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "rushed",
+   "explanation": "动作描写：少年从马路对面“冲了过来（rushed）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "stole",
+    "took",
+    "received",
+    "borrowed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "took",
+   "explanation": "动作描写：把跳绳从 Kate 手里“夺走/拿走（took）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Tired",
+    "Touched",
+    "Shocked",
+    "Excited"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Shocked",
+   "explanation": "心理描写：面对突如其来的抢夺，Kate 感到“震惊（Shocked）”和愤怒。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "lonely",
+    "helpless",
+    "careless",
+    "horrible"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "horrible",
+   "explanation": "心理描写：Kate 以为对方是“可怕/坏透了的（horrible）”孩子。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "caught up with",
+    "argued with",
+    "shouted at",
+    "got away from"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "caught up with",
+   "explanation": "固定短语：catch up with 意为“追上/赶上”那个少年。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "swimming",
+    "struggling",
+    "playing",
+    "rowing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "struggling",
+   "explanation": "动作描写：看到一个更小的孩子在池塘里“挣扎（struggling）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "help",
+    "time",
+    "money",
+    "advice"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "help",
+   "explanation": "语境表达：询问他们是否需要“帮助（help）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "warned",
+    "shouted",
+    "ordered",
+    "apologized'"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "apologized",
+   "explanation": "语境推断：归还跳绳并表达歉意（apologized）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "way",
+    "mess",
+    "hurry",
+    "minute"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "hurry",
+   "explanation": "固定短语：in a hurry 意为“急着救人/匆忙中”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "save",
+    "find",
+    "lead",
+    "train"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "save",
+   "explanation": "动词搭配：跳绳帮助“拯救了（save）”池塘里的孩子。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "bravely",
+    "proudly",
+    "curiously",
+    "nervously"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "proudly",
+   "explanation": "心理升华：想到跳绳发挥的作用，Kate“自豪地（proudly）”笑了。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "He had a big _______ (collect) of extremely rare bones...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "collection",
+   "explanation": "Molly 考点拆解：考查固定搭配与词性转换。a big collection of... 意为“大量……的收藏”，将动词 collect 转为名词\ncollection。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...rare bones, _______ always made him proud.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "Molly 考点拆解：考查非限制性定语从句。逗号后引导定语从句，指代前面的这件事，在从句中作主语，故用关系代词\nwhich。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Recently he managed _______ (get) a better job...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to get",
+   "explanation": "Molly 考点拆解：考查非谓语动词。manage to do sth. 为固定搭配，意为“设法/成功做成某事”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...a better job _______ another university.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "at",
+   "explanation": "Molly 考点拆解：考查介词。在某所大学工作习惯用介词 at（at another university）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "..._______ (he) wife made the arrangements...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "his",
+   "explanation": "Molly 考点拆解：考查代词。修饰名词 wife 需用形容词性物主代词 his（他的妻子）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Three workers came, _______ (take) the things out of the house and loading...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "taking",
+   "explanation": "Molly 考点拆解：考查非谓语动词。现在分词短语作伴随状语，与后文的 and loading 构成平行结构，故用 taking。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "One of them brought out _______ large wooden box.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "Molly 考点拆解：考查冠词。box 为可数名词单数，且 large 以辅音音素开头，表泛指用不定冠词 a。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...when Mrs. Grey _______ (run) out of her house...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "ran",
+   "explanation": "Molly 考点拆解：考查谓语动词时态。全篇为过去时叙事，be about to do... when...（正要做某事突然……）句型中，\nwhen 从句用一般过去时 ran。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "\"Please carry that box very _______ (careful)!\"",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "carefully",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 carry 需用副词，形容词 careful 转为副词 carefully（小心地）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "The man was so _______ (surprise) that...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "surprised",
+   "explanation": "Molly 考点拆解：考查词性转换/形容词。修饰人（The man）表示“感到惊讶的”用过去分词形式的形容词 surprised。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "46.假定你是李华。你的外国朋友Peter计划寒假来中国旅游，期间将在你所居住的城市游\n玩一天，希望你能给他当导游。请用英文给Peter写一封电子邮件。\n内容包括：（1）表示欢迎；\n（2）介绍游玩安排：品尝美食、参观博物馆、参加朋友聚会等；\n（3）期待他的到来。\n注意：1．词数90左右；\n2．开头和结尾已经给出，不计入词数；\n3．可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。\nDear Peter,\nYours,\nLi Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "Molly 写作三步拆解法：\n1. 审题与要点：应用文（电子邮件）。核心要点：① 热情表达欢迎；② 详细安排一日游（品尝美食、参观博物馆、参加朋\n友聚会）；③ 期待见面。\n2. 高分词汇与句型：delighted to be your tour guide（高兴成为你的导游）, mouth-watering local snacks（令人垂涎的\n当地小吃）, rich cultural heritage（丰富的文化遗产）, look forward to（期待）。\n3. 格式注意：严格保留 Dear Peter 和 Yours, Li Hua，正文段落首行缩进两格。\n🏆 Molly 独家满分示范范文\nDear Peter,\nI am thrilled to hear that you are planning to travel to China this winter vacation! It would be my great honor to be your\ntour guide for the day in my city.\nI have designed a wonderful one-day itinerary for us. In the morning, we will start with tasting some mouth-watering\nlocal foods. Then, we are going to visit the city museum to explore its rich history and culture. In the evening, I will take you\nto a lively party where you can meet my local friends and experience our hospitality.\n【亮点句型与高级替换】\n1. I am thrilled to hear that... （比普通的 happy 更有感染力）。\n2. ...taste some mouth-watering local foods... （mouth-watering 替换普通词汇 delicious）。\n3. ...where you can meet my local friends... （where 引导定语从句，提升句式丰富度\nI am eagerly looking forward to your arrival and having an unforgettable time together!\n）。\n📋 学考/春考评分细则逐项对照：\n内容要点（8分）\n表达欢迎、一日游三大行程安排（美食、博物馆、聚会）、表达期待，要点完整无遗漏。\n语法与词汇（10分）\n准确使用 mouth-watering, tour guide,定语从句（where），无语法逻辑错误。\n篇章结构（5分）\n格式规范，段落逻辑清晰（开篇欢迎-行程安排-表达期待），段落首行均缩进两格。\n卷面与字数（2分）\n正文词数约95字，卷面整洁。\nYours,\nLi Hua",
+   "title": "Peter 城市一日游导游邀请回信解析与高分范文",
+   "topic": "writing",
+   "score": 25
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
