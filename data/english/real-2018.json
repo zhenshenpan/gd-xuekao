@@ -1,0 +1,1036 @@
+{
+ "id": "english-real-2018",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2018,
+ "kind": "real",
+ "title": "2018年 广东学考英语真题",
+ "shortTitle": "2018年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "One morning a deer rushed into a courtyard where a little boy was playing. The deer hooked the boy's clothing with its antlers（角）.This scared the little boy so much that he let out a loud cry which brought his mother running out to see what was happening. She came out just in time and saw the deer running off towards the mountains with her little boy. The mother was so afraid !She ran after the deer as fast as she could, and not too far away, she found her son sitting on the grass safely. Seeing his mother,the little boy laughed and reached out his arms to her. His mother held him tight. She was so happy that she cried. She hurried back with her dear son. When she got home, she was amazed at what she saw. The huge tree behind her house had fallen down while she was out running after the deer. The whole house was destroyed under the tree's great weight. Then the mother remembered the day about a year before when a deer. fleeing from a hurter, had run into her house. She felt sorry for the frightened deer, so she covered it with some clothes and let it return to the forest. The deer seemed to understand that she had saved its life. When leaving, it kept bowing its head to her, as if it were thanking her for her kindness. She never imagined that the deer could remember her help. It somehow knew the tree was going to fall and kill her and her son, so it came back to save them.. When the mother remembered all this, she said, “Saving the life of another is the same as saving the life of your own.”"
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "People who live in Iceland are proud of their country and their origin. Complete independence from Denmark after World WarIIresulted in the country's fast development. They refuse to permit immigration（移民）though the country has a small population. Their attitude to foreigners is friendly but reserved（保守）. The Icelanders regard themselves as one big family. Most of them earn their living by farming and people' hopes are centered on the land and its soil. Typical for rural Iceland are the isolated valley harms against mountains. Cultivated grassland stretches out from the buildings. They mainly raise sheep and cattle. In spring, flocks of sheep are driven to mountain grassland and allowed to wander freely over the summer. When autumn puts its first mark on the mountains, the sheep are rounded up and driven down. As in all countries where winter and darkness take up most of the year, the center of life is the home. The houses of Iceland were once built of wood, but now cement （水泥）is used in towns and stones in the countryside. During the long winters the Icelanders rarely go out of the house. When they must go out, they put raincoats over their heavy woolen overcoats and furs to keep out the damp."
+  },
+  "readC": {
+   "id": "readC",
+   "label": "C",
+   "text": "Creativity is the process of taking an idea and applying it in real life, if we aren’t creative, we can't think outside the box and question what we can do. Asking questions is a good way of sparking creativity. First, we can ask learners questions that have more than one possible answer. In science: “How many ways can you find to empty a glass of water without touching it?” In any subject: “ What else would you like to know? “How do you know that is true?” Is there another way of doing this?” Second, we can encourage learners to invent their own questions. We can do this for a topic that students are familiar with in their study. Firstly, discuss what makes a good question. Secondly, create questions by grouping questions into different types—open, closed, or one that challenges the imagination. Finally, put those questions in order according to their importance. Our teachers encourage us to ask questions and not accept the standard answers without reasoning（推理）. Our school has some activities annually to inspire creativity in every student. Our teachers encourage us to be creative and think of solutions for real-world problems. On the whole, the freedom of being allowed to be ourselves is what brings out the best in our creativity."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "There was a clever man in a village. He knew a lot of things. Unfortunately he was 21 .He did not have a house, and he got his meals with great 22 .Even his clothes were very much worn out. So the man had to 23 for his meals. On seeing his old clothes, many people thought that he was 24 .Saying \"Go away,\" they 25 the door. Once he somehow 26 new clothes. Wearing those new clothes, he went to the very first house. The host said 27 , \"Sir, please come in and have some food in my house. ” 28 soup and sweet meals were served. Having prayed(祈祷) first, the man 29 a piece of meat and began to 30 his new clothes, saying, \"Eat, eat!” Seeing that, the host was 31 and was not able to understand. Then he asked, \" The clothes do not eat. Why do you 32 food to them?” The old man answered, \"Just because of my new 33 , you gave me food today, but yesterday you asked me to go away. I obtained food due to these clothes, so I am 34 to them. This is why I am feeding them. \"The host was a little 35 ."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "的词或使用括号中词语的正确形式填空。 Robots have been widely used in our daily life. They can be __36__ (see) in many factories today and have gone to such far places as __37__ moon. Some robots can\"see\"__38__ (clear), for they use TV cameras as their __39__ (eye). Many robots have computer brains. Now they have even come into __40__ (we) homes and work as __41__ (help) at home. Not only can they do simple jobs for us, such as __42__ (put) things into boxes, but also they can look __43__ babies. Unlike human beings __44__ need to sleep, robots can work 24 hours a day. In the future, with the aid of robots, our life will become much __45__ (easy ) than before。"
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—I’ ll go to Hangzhou for a holiday next month. —Great! .",
+   "options": [
+    "Have a good time",
+    "Best wishes",
+    "Glad to see you again",
+    "You are lucky"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Have a good time",
+   "explanation": "Molly 老师考点剖析：本题考查对“告知度假计划”的日常祝福表达。得知对方下个月要去杭州度假，标准礼貌祝愿\n为“Have a good time”（祝你玩得开心）。\n【句意翻译】— 我下个月要到杭州度假。 — 太棒了！祝你玩得开心！\n【干扰项拆解】B. Best wishes（致以最良好的祝愿，常用于书信结尾）；C. Glad to see you again（很高兴再次见到你）；D.\nYou are lucky（你真幸运）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—I'm sorry I can't give you a ride to the station. — .",
+   "options": [
+    "Not at all",
+    "Don't mention it",
+    "Thank you all the same",
+    "I understand"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Thank you all the same",
+   "explanation": "Molly 老师考点剖析：本题考查对方无法提供帮助时的礼貌回应。对方表示抱歉无法开车载你去车站，得体且有教养的回应\n是“Thank you all the same”（无论如何还是要谢谢你）。\n【句意翻译】— 很抱歉我不能顺路开车载你去车站。 — 无论如何还是要谢谢你。\n【干扰项拆解】A. Not at all（不用谢/一点也不）；B. Don't mention it（不客气）；D. I understand（我理解）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—I've got a bad cold. — . You’d better see a doctor.",
+   "options": [
+    "Never mind",
+    "Nothing serious",
+    "It doesn’t matter",
+    "I'm sorry to hear that"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "I'm sorry to hear that",
+   "explanation": "Molly 老师考点剖析：本题考查对“他人患病/不幸消息”的关切与同情表达。听到对方患了重感冒，应表达同情“I'm\nsorry to hear that”（听说这个消息我很难过/很遗憾），紧接着建议对方看医生。\n【句意翻译】— 我患了重感冒。 — 听到这消息真难过，你最好去看医生。\n【干扰项拆解】A. Never mind（没关系）；B. Nothing serious（不严重）；C. It doesn't matter（没关系/不要紧）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Let me introduce myself. I'm Robert from Oxford University. — .",
+   "options": [
+    "That’ OK",
+    "No problem",
+    "Nice to meet you",
+    "Go ahead"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Nice to meet you",
+   "explanation": "Molly 老师考点剖析：本题考查“初次见面自我介绍”的应答。对方自我介绍“我是来自牛津大学的罗伯特”，标准客套应\n答为“Nice to meet you”（很高兴认识你）。\n【句意翻译】— 我自我介绍一下，我是来自牛津大学的罗伯特。 — 很高兴认识你。\n【干扰项拆解】A. That's OK（没关系/不用谢）；B. No problem（没问题）；D. Go ahead（请便/说吧）。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Hello, may I speak to Tom? —Yes? .",
+   "options": [
+    "My name is Tom",
+    "This is Tom speaking",
+    "I'm Tom",
+    "Tom is me"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "This is Tom speaking",
+   "explanation": "Molly 老师考点剖析：本题考查“电话交际”标准用语。对方在电话中询问“请问我可以和 Tom 通话吗？”，接电话者如\n果是本人，标准表达为“This is Tom speaking”（我就是 Tom）。\n【句意翻译】— 你好，请问我可以找汤姆接电话吗？ — 我就是汤姆，请问有什么事？\n【干扰项拆解】A. My name is Tom; C. I'm Tom; D. Tom is me，均属于不符合英语电话交际习惯的直译表达。",
+   "topic": "situation",
+   "score": 2
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What made the mother run out of the house?",
+   "options": [
+    "The boy's crying.",
+    "The boy's running.",
+    "The deer's coming.",
+    "The deer's escaping."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "The boy's crying.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“...scared the little boy so much that he let out a loud cry which brought\nhis mother running out to see what was happening.”\n【解析】小男孩受到惊吓发出的尖叫哭喊声（The boy's crying）促使母亲跑出屋子查看。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The mother was frightened because .",
+   "options": [
+    "her son was injured",
+    "a deer went into her house",
+    "the deer was taking her son to the mountains",
+    "her son was running to the mountains with the deer"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "the deer was taking her son to the mountains",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段末句“...saw the deer running off towards the mountains with her little\nboy.”及第二段首句“The mother was so afraid!”\n【解析】母亲看到野鹿把自己的儿子带向大山（taking her son to the mountains），因此极度害怕。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What happened while the mother was running after he deer?",
+   "options": [
+    "The deer hurt her son.",
+    "The house disappeared",
+    "The house was destroyed",
+    "The huge tree was cut down"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "The house was destroyed",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“The huge tree behind her house had fallen down while she was out...\nThe whole house was destroyed...”\n【解析】细节理解题，当母亲追鹿时，屋后的大树倒塌砸毁了整座房子（The house was destroyed）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did the deer save their lives?",
+   "options": [
+    "They were close friends.",
+    "The mother once saved its life.",
+    "The deer once visited their house.",
+    "The mother drove away the hunter."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "The mother once saved its life.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段“...a deer, fleeing from a hunter... covered it with some clothes and let it\nreturn to the forest.”及第五段“...saved its life.”\n【解析】野鹿之所以救母子俩，是因为母亲一年前曾从猎人手中救过这只鹿的性命（The mother once saved its life）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the purpose of the passage?",
+   "options": [
+    "To protect animals.",
+    "To blame the hunter.",
+    "To praise the mother's bravery.",
+    "To encourage people to do good deeds."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "To encourage people to do good deeds.",
+   "explanation": "Molly 全文主旨归纳：【文本定位】尾段总结“Saving the life of another is the same as saving the life of your own.”\n【解析】文章通过鹿报恩救人的感人故事，旨在鼓励人们多行善事、积德行善（To encourage people to do good\ndeeds）。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\ncourtyard\n/ˈkɔːtjɑːd/\nn.\n庭院，院子\nantler\n/ˈæntlə(r)/\nn.\n鹿角\ndestroy\n/dɪˈstrɔɪ/\nv.\n破坏，毁坏\nflee\n/fliː/\nv.\n逃跑，逃逸（过去式 fled）\nkindness\n/ˈkaɪndnəs/\nn.\n仁慈，善意\n第一节 Passage B（冰岛的独特地理与生活方式）",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "what can we learn about the Icelanders from Paragraph 1?",
+   "options": [
+    "They like friendly foreigners.",
+    "They take pride in their own country.",
+    "They are satisfied with their large population.",
+    "They are proud of their original country, Denmark."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "They take pride in their own country.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段首句“People who live in Iceland are proud of their country and their\norigin.”\n【解析】同义替换题，be proud of 同义替换为 take pride in（以自己的国家为骄傲）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What do most Icelanders live on?",
+   "options": [
+    "Farming.",
+    "Sheep and cattle.",
+    "Cultivated grassland.",
+    "Plants near the mountains."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Farming.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“Most of them earn their living by farming and people's hopes are\ncentered on the land...”\n【解析】细节理解题，大多数冰岛人靠农业/农耕（Farming）谋生。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What can we learn from the last two paragraphs?",
+   "options": [
+    "Iceland is cold and damp.",
+    "The houses are built of wood nowadays.",
+    "The Icelanders like to live in the center of their houses.",
+    "Different kinds of animals can be seen on the mountains."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Iceland is cold and damp.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】尾段“...winter and darkness take up most of the year... put raincoats over their\nheavy woolen overcoats and furs to keep out the damp.”\n【解析】文中提到一年大部分时间是漫长黑暗的冬季，出行要穿毛皮大衣和雨衣以防潮防湿，说明冰岛气候寒冷潮湿（cold\nand damp）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "It can be inferred from the passage that the best time in Iceland is .",
+   "options": [
+    "winter and spring",
+    "summer and autumn",
+    "autumn and winter",
+    "spring and summer"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "spring and summer",
+   "explanation": "Molly 逻辑与推理剖析：【文本定位】第三段“In spring, flocks of sheep are driven... allowed to wander freely over\nthe summer.”与尾段“During the long winters... rarely go out...”.\n【解析】漫长的冬季寒冷阴暗无法出门，而春夏两季（spring and summer）万物复苏、羊群在山间自由漫步，是冰岛一\n年中最美好的时节。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the passage mainly about?",
+   "options": [
+    "The history of Iceland.",
+    "The rich life in Iceland.",
+    "The development of Iceland.",
+    "The special way of life in Iceland."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "The special way of life in Iceland.",
+   "explanation": "Molly 全文主旨归纳：文章全面介绍了冰岛的人口态度、农牧业生活、住房建筑演变以及应对漫长寒冬的生活方式，主题\n为“冰岛独特的的生活方式（The special way of life in Iceland）”。\n第一节 Passage C（提问教学法与学生创造力）",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What does the underlined word “sparking” mean in the second paragraph?",
+   "options": [
+    "questioning.",
+    "knowing.",
+    "causing.",
+    "learning."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "causing.",
+   "explanation": "Molly 词义推断与定位剖析：【文本定位】第二段“Asking questions is a good way of sparking creativity.”\n【解析】spark 原意为“点燃/引发”，在此指激发/产生（sparking = causing / inspiring）创造力。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The third paragraph is developed by .",
+   "options": [
+    "felling facts",
+    "showing evidence",
+    "expressing an opinion",
+    "giving some example"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "giving some examples",
+   "explanation": "Molly 段落展开方式剖析：【文本定位】第三段列举了具体问题如“How many ways can you find to empty a\nglass...?”、“What else...?”\n【解析】第三段通过列举具体的提问示例（giving some examples）来展开论述。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "How many way does the author mention in inventing questions?",
+   "options": [
+    "Two.",
+    "Three.",
+    "Four.",
+    "Five."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Three.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段“...invent their own questions... Firstly, discuss... Secondly, create\nquestions... Finally, put those questions in order...”\n【解析】细节理解题，文中通过 Firstly, Secondly, Finally 明确指出了设计问题的三个步骤/方法（Three）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "According to the last paragraph, the teachers encourage their students to .",
+   "options": [
+    "have some activities with their parents",
+    "take more opportunities to think carefully",
+    "think of solutions to problems in the real world",
+    "accept standard answers provided by their teachers"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "think of solutions to problems in the real world",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段“Our teachers encourage us to be creative and think of solutions for\nreal-world problems.”\n【解析】细节理解题，老师鼓励学生们为现实世界中的问题思考解决方案（think of solutions to problems in the real\nworld）。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What is the best title passage?",
+   "options": [
+    "Definition of Creativity.",
+    "Problems on Students’ Creativity",
+    "The Meaning of Creativity to Students.",
+    "Ways of Developing Students’ Creativity"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Ways of Developing Students' Creativity",
+   "explanation": "Molly 全文主旨归纳：全文围绕课堂中通过开放式提问、引导学生自主设计问题来培养创造力的方法展开，最佳标题为“培\n养学生创造力的方法”。",
+   "topic": "reading",
+   "score": 2
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ill",
+    "poor",
+    "careless",
+    "crazy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "poor",
+   "explanation": "B. poor\n线索复现：没有房子、衣服破旧，说明他很“贫穷（poor）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pleasure",
+    "patience",
+    "difficulty",
+    "courage"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "difficulty",
+   "explanation": "C. difficulty\n语境搭配：艰难地（with great difficulty）讨饭吃。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "prepare",
+    "apply",
+    "wait",
+    "beg"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "beg",
+   "explanation": "D. beg\n线索复现：因为贫穷，不得不去“乞讨（beg）”食物。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "mad",
+    "angry",
+    "old",
+    "weak"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "mad",
+   "explanation": "A. mad\n语境推断：看到破烂衣服，人们以为他是“疯子（mad）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pushed",
+    "kicked",
+    "shut",
+    "broke"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "shut",
+   "explanation": "C. shut\n动作描写：“关上/将……拒之门外（shut the door）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "got",
+    "washed",
+    "ordered",
+    "mended"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "got",
+   "explanation": "A. got\n动词搭配：“弄到了（got）”一套新衣服。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "impatiently",
+    "sadly",
+    "anxiously",
+    "politely"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "politely",
+   "explanation": "D. politely\n态度对比：穿上新衣后，主人非常“礼貌地（politely）”请他进屋。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Cold",
+    "Delicious",
+    "Boiling",
+    "Remaining"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Delicious",
+   "explanation": "B. Delicious\n形容词修饰：招待他吃“美味的（Delicious）”汤和甜食。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cooked",
+    "dropped",
+    "took",
+    "made"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "took",
+   "explanation": "C. took\n动作描写：“夹起/拿起（took）”一块肉喂给衣服。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cut",
+    "bring",
+    "hide",
+    "feed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "feed",
+   "explanation": "D. feed\n线索复现：呼应后文给新衣服“喂（feed）”食物。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "satisfied",
+    "surprised",
+    "disappointed",
+    "excited"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "surprised",
+   "explanation": "B. surprised\n心理描写：看到他给衣服喂肉，主人感到非常“惊讶（surprised）”。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "offer",
+    "lend",
+    "donate",
+    "send"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "offer",
+   "explanation": "A. offer\n动词辨析：为什么给衣服“提供/夹（offer）”食物？",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "idea",
+    "face",
+    "clothes",
+    "arrival"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "clothes",
+   "explanation": "C. clothes\n线索复现：正是因为这套新“衣服（clothes）”你今天才给我饭吃。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "grateful",
+    "used",
+    "friendly",
+    "devoted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "grateful",
+   "explanation": "A. grateful\n形容词辨析：能得到食物全靠衣服，所以我很“感激（grateful）”它们。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pleased",
+    "ashamed",
+    "afraid",
+    "serious"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "ashamed",
+   "explanation": "B. ashamed\n心理描写：听完老人的讽刺，以貌取人的主人感到有些“惭愧/羞愧（ashamed）”。\n📝 Molly 老师带你读全文（完形填空全文通译）：\n村子里有一个聪明人，他懂得很多事情。不幸的是他很贫穷。他没有房子，讨顿饭吃都非常艰难。甚至连他的衣服也破旧不堪。因\n此，这个男人不得不去乞讨食物。看到他破旧的衣服，很多人以为他是个疯子。说着“走开”，他们把门关上了。\n有一次，他不知怎么弄到了一套新衣服。穿上那套新衣服后，他去了第一家。主人礼貌地说：“先生，请进，到我家吃点东西\n吧。”主人端上了美味的汤和甜食。祈祷完后，这个男人夹起一块肉，开始喂他的新衣服，嘴里还念叨着：“吃吧，吃吧！”\n看到这情景，主人非常吃惊，百思不得其解。于是他问：“衣服又不会吃东西，你为什么要给它们喂食物呢？”老人回答道：“正\n因为我的新衣服，你今天才给我食物，而昨天你却叫我走开。我是因为这些衣服才得到食物的，所以我很感激它们。这就是我喂它们的\n原因。”主人听了感到有点惭愧。",
+   "topic": "cloze",
+   "score": 2
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "seen",
+   "explanation": "Molly 考点拆解：考查被动语态。can be 后接过去分词 seen，表示“被看见”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "Molly 考点拆解：考查冠词。月球（moon）为世界上独一无二的自然天体，前面必须加定冠词 the。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "clearly",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 see 需用副词，形容词 clear 转为副词 clearly（清晰地）。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "eyes",
+   "explanation": "Molly 考点拆解：考查名词复数。主语 they 为复数，对应的眼睛也用复数形式 eyes。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "our",
+   "explanation": "Molly 考点拆解：考查代词。修饰名词 homes 需用人称代词 we 的形容词性物主代词 our（我们的）。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "helpers / a helper",
+   "explanation": "Molly 考点拆解：考查词性转换与名词。work as... 意为“充当/作为……”，将动词 help 转为表示人的名词 helper（帮\n手/助手），复数形式为 helpers。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "putting",
+   "explanation": "Molly 考点拆解：考查非谓语动词。介词短语 such as 后接动名词，put 的动名词双写 t 加 ing 变为 putting。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "after",
+   "explanation": "Molly 考点拆解：考查固定短语。look after 意为“照看/照顾”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "who / that",
+   "explanation": "Molly 考点拆解：考查定语从句连接词。先行词为 human beings（人类），在限制性定语从句中作主语，用关系代词\nwho 或 that。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "easier",
+   "explanation": "Molly 考点拆解：考查形容词比较级。根据标志词 than 可知，easy 转为比较级 easier，much 修饰比较级表示“容易得\n多”。",
+   "topic": "grammar",
+   "score": 1.5
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假如你是李华，你和朋友Robert 来信说要来中国学汉语，想了解你校情况。你回信告知\n对方：你校建于1950 年，校园环境优美，有教学楼、图书馆、音乐舞蹈室、游泳池和运\n动场，而且你校的老师都很优秀，对学生很有耐心。\n内容要点：\n（1）听说Robert 要来你校学习，你很高兴；\n（2）简单介绍你校情况；\n（3）期待早日在中国见到Robert。\n注意：1. 词数80 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 开头和结尾已经给出，不算字数。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "46. 向朋友 Robert 介绍母校概情况回信解析与高分范文\nMolly 写作三步拆解法：\n1. 审题与要点：应用文（回信）。收件人为好友 Robert。三个核心要点：① 听说 Robert 要来中国学汉语并了解学校情\n况，感到非常高兴；② 介绍学校基本情况（建于1950年，环境优美；有教学楼、图书馆、音乐舞蹈室、游泳池和运动场；\n老师优秀且极具耐心）；③ 期待早日在中国见面。\n2. 高分词汇与表达：delighted to hear（高兴听到）, founded in 1950（建于1950年）, beautiful campus（优美的校\n园）, advanced facilities（先进的设施）, patient and encouraging（有耐心且善于鼓励的）。\n3. 格式规范：遵循标准书信格式，正文三个段落均首行缩进两格。\n🏆 Molly 独家满分示范范文（正文段落首行缩进两格）\nDear Robert,\nI am more than delighted to hear that you are coming to China to learn Chinese and would like to know about my school!\nFounded in 1950, our school boasts a beautiful campus with excellent environments. It is well-equipped with modern\nfacilities, including spacious teaching buildings, a large library, music and dance rooms, a swimming pool, and an open sports\nground. What's more, all of our teachers are extremely outstanding and patient with students.\n【亮点句型与高级替换】\n1. Founded in 1950, our school boasts a beautiful campus... （过去分词作状语 + boasts 替代普通有 has，句式极具高级感）。\n2. It is well-equipped with modern facilities, including... （well-equipped with 准确表达设施齐全）。\n3. ...showing you around our school! （地道表达“带你参观学校”\nI am eagerly looking forward to seeing you in China soon and showing you around our school!\n）。\n📋 学考/春考评分细则逐项对照：\n内容要点（5分）\n表达高兴情感、介绍学校建校时间/设施/师资情况、表达期待，所有要点精准覆盖。\n语法与词汇（6分）\n准确运用分词短语作状语（Founded in...）、boasts, well-equipped, show around 等高级表达。\n篇章结构（3分）\n逻辑清晰，过渡自然（开篇引出-详细介绍-结尾期待），段落首行均缩进两格。\n卷面与字数（1分）\n正文词数约85字，书写美观整洁。\nYours,\nLi Hua",
+   "title": "书面表达（15分）",
+   "topic": "writing",
+   "score": 15
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
