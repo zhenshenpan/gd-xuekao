@@ -1,0 +1,448 @@
+{
+ "id": "math-real-2020",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2020,
+ "kind": "real",
+ "title": "2020年 广东学考数学真题",
+ "shortTitle": "2020年真题",
+ "duration": 90,
+ "totalScore": 100,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "已知集合 M = {-1, 0, 1, 2}，N = {1, 2, 3}，则 M ∪ N = (   )",
+   "options": [
+    "M",
+    "N",
+    "{-1, 0, 1, 2, 3}",
+    "{1, 2}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "集合的并集运算",
+   "explanation": "根据并集的定义，M ∪ N 表示属于集合 M 或属于集合 N 的所有元素组成的集合。\n合并集合 M = {-1, 0, 1, 2} 与 N = {1, 2, 3}（并去除重复项）：\nM ∪ N = {-1, 0, 1, 2, 3}。故选 C。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "设 i 为虚数单位，则复数 (1 + i) i = (   )",
+   "options": [
+    "-1 + i",
+    "1 + i",
+    "-1 - i",
+    "1 - i"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "复数的乘法分配律与 i2 = -1",
+   "explanation": "根据虚数单位定义 i2 = -1，展开代数式：\n(1 + i) i = i + i2 = i + (-1) = -1 + i。故选 A。",
+   "score": 4,
+   "topic": "complex"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "7位评委打分：83, 91, 91, 94, 94, 95, 96，去掉最高分和最低分后，平均数为 (   )",
+   "options": [
+    "94",
+    "93",
+    "92",
+    "91"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "去掉极值后的算术平均数计算",
+   "explanation": "去掉最高分 96 和最低分 83，所剩 5 个数据为：91, 91, 94, 94, 95。\n求和：S = 91 + 91 + 94 + 94 + 95 = 465。\n平均数：x̄ = 465\n5 = 93。故选 B。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "直线 x - 2y - 1 = 0 的斜率是 (   )",
+   "options": [
+    "1/2",
+    "-1/2",
+    "2",
+    "-2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "直线的斜截式方程 y = kx + b",
+   "explanation": "将一般式方程化为斜截式方程：\n2y = x - 1 ⇒ y = 1\n2x - 1\n2 。\n自变量 x 前的系数即为斜率，得 k = 1\n2 。故选 A。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "下列函数为偶函数的是 (   )",
+   "options": [
+    "f(x) = x + 3",
+    "f(x) = x2 - 2",
+    "f(x) = x3",
+    "f(x) = 1/x"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "偶函数定义 f(-x) = f(x)",
+   "explanation": "• A选项：f(-x) = -x + 3 ≠ ±f(x)，非奇非偶；\n• B选项：f(-x) = (-x)2 - 2 = x2 - 2 = f(x)，满足偶函数定义；\n• C/D选项：f(-x) = -f(x)，均为奇函数。故选 B。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "若 sin α > 0 且 cos α < 0，则 α 是 (   )",
+   "options": [
+    "第一象限角",
+    "第二象限角",
+    "第三象限角",
+    "第四象限角"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "三角函数值在各象限的符号",
+   "explanation": "• 正弦 sin α > 0，角 α 的终边在第一或第二象限；\n• 余弦 cos α < 0，角 α 的终边在第二或第三象限。\n两者同时满足，则角 α 必为第二象限角。故选 B。",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "函数 f(x) = √(x2 - 4x) 的定义域是 (   )",
+   "options": [
+    "(0, 4)",
+    "[0, 4]",
+    "(-∞, 0) ∪ (4, +∞)",
+    "(-∞, 0] ∪ [4, +∞)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "二次根式与一元二次不等式的求解",
+   "explanation": "需使根号下被开方式大于等于 0：\nx2 - 4x ≥ 0 ⇔ x(x - 4) ≥ 0。\n方程两根为 0 和 4，开口向上，大于等于 0 取两边：\nx ≤ 0 或 x ≥ 4，即 (-∞, 0] ∪ [4, +∞)。故选 D。",
+   "score": 4,
+   "topic": "inequality"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "在等差数列 {an} 中，若 a5 = -15，a10 = -10，则 a20 = (   )",
+   "options": [
+    "-20",
+    "-5",
+    "0",
+    "5"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "等差数列性质 an = am + (n-m)d",
+   "explanation": "公差 d =\na10 - a5\n10 - 5\n= -10 - (-15)\n5\n= 5\n5 = 1。\n则 a20 = a10 + (20 - 10)d = -10 + 10 × 1 = 0。故选 C。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "已知分段函数 f(x)，若 f(1) = a，则 f(a) = (   )已知函数 f(x) = {(1/2)x,x ≤ 0 x - 2,x > 0",
+   "options": [
+    "2",
+    "1/2",
+    "-1/2",
+    "-3/2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "分段函数嵌套求值",
+   "explanation": "① 因为 x = 1 > 0，代入第二段解析式求 a = f(1)：\na = 1 - 2 = -1；\n② 因为 a = -1 ≤ 0，代入第一段解析式求 f(a) = f(-1)：\nf(-1) = (1\n2)-1 = 2。故选 A。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "设 x, y 满足约束条件 { y - 2 ≤ 0, x + y - 1 ≥ 0, x - y + 1 ≤ 0 }，则 z = x - 2y 的最小值为 (   )",
+   "options": [
+    "-2",
+    "-3",
+    "-5",
+    "-6"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "简单的线性规划问题（顶点代入法）",
+   "explanation": "解由三条边界直线两两联立求得可行域顶点坐标：\n• 联立 y = 2 与 x + y - 1 = 0 ⇒ A(-1, 2)；\n• 联立 y = 2 与 x - y + 1 = 0 ⇒ B(1, 2)；\n• 联立 x + y - 1 = 0 与 x - y + 1 = 0 ⇒ C(0, 1)。\n将顶点依次代入目标函数 z = x - 2y 计算：\n- 于 A(-1, 2)：z = -1 - 2(2) = -5；\n- 于 B(1, 2)：z = 1 - 2(2) = -3；\n- 于 C(0, 1)：z = 0 - 2(1) = -2。\n比较可知，最小值为 -5。故选 C。",
+   "score": 4,
+   "topic": "inequality"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "设 a = log2 3，b = log0.3 2，c = log3 2，则 (   )",
+   "options": [
+    "c < b < a",
+    "b < a < c",
+    "a < b < c",
+    "b < c < a"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "对数值与 0、1 的中间值比较大小",
+   "explanation": "• a = log2 3 > log2 2 = 1 ⇒ a > 1；\n• b = log0.3 2 < 0（真数大于1，底数小于1，值为负）；\n• c = log3 2 ∈ (0, 1)（log3 1 < log3 2 < log3 3）。\n综上所述：b < 0 < c < 1 < a ⇒ b < c < a。故选 D。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "直线 l: x + y - 2 = 0 被圆 C: x2 + y2 = 3 截得的弦长为 (   )",
+   "options": [
+    "2√2",
+    "2",
+    "√2",
+    "1"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "圆的弦长公式 L = 2√(R2 - d2)",
+   "explanation": "圆心为 (0, 0)，半径 R = √3。\n圆心到直线的距离：d = |0 + 0 - 2|\n√(12 + 12)\n= 2\n√2 = √2。\n由勾股定理，弦长 L = 2√(R2 - d2) = 2√[(√3)2 - (√2)2] = 2√(3 - 2) = 2。故选 B。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "stem": "已知命题 p: ∃ x0 ∈ [0, +∞), ln(1 + x0) = x0，则 ¬p 为 (   )",
+   "options": [
+    "∃ x0 ∈ [0, +∞), ln(1 + x0) = x0",
+    "∀ x ∈ [0, +∞), ln(1 + x) = x",
+    "∃ x0 ∈ [0, +∞), ln(1 + x0) ≠ x0",
+    "∀ x ∈ [0, +∞), ln(1 + x) ≠ x"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "特称命题（存在量词命题）的否定规律",
+   "explanation": "特称命题“∃ x0 ∈ M, p(x0)”的否定是全称命题“∀ x ∈ M, ¬p(x)”。\n变换步骤：① 存在量词“∃”换为全称量词“∀”；② 结论“ln(1 + x0) = x0”否定为“ln(1 + x) ≠ x”。\n故 ¬p 为：∀ x ∈ [0, +∞), ln(1 + x) ≠ x。故选 D。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "stem": "正方体棱长为 2，顶点都在同一球面上，则该球的表面积是 (   )",
+   "options": [
+    "3π",
+    "4π",
+    "8π",
+    "12π"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "正方体外接球表面积 S = 4πR2",
+   "explanation": "正方体体对角线长等于外接球直径 2R。\n体对角线 2R = √(22 + 22 + 22) = √12 = 2√3 ⇒ R = √3。\n代入球表面积公式：S = 4π R2 = 4π × (√3)2 = 12π。故选 D。",
+   "score": 4,
+   "topic": "geometry"
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "stem": "ΔABC 中，A = π/4，b = 4，面积为 2，则 a = (   )",
+   "options": [
+    "2√3",
+    "√10",
+    "2√2",
+    "√6"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "三角形面积公式与余弦定理",
+   "explanation": "① 由面积公式 S = 1\n2 bc sin A 得：\n2 = 1\n2 × 4 × c × sinπ\n4 ⇒ 2 = 2c × √2\n2 ⇒ c = √2。\n② 由余弦定理求 a：\na2 = b2 + c2 - 2bc cos A = 42 + (√2)2 - 2 × 4 × √2 × √2\n2\na2 = 16 + 2 - 8 = 10 ⇒ a = √10。故选 B。",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "设 a = (1, 3)，b = (-2, m)，若 b // a，则 m = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-6",
+   "knowledge": "平面向量平行的坐标条件 x1y2 - x2y1 = 0",
+   "explanation": "由 b // a ⇒ 1 × m - 3 × (-2) = 0 ⇒ m + 6 = 0 ⇒ m = -6。",
+   "score": 4,
+   "topic": "vector"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "等比数列 {an} 前 n 项和为 Sn，a1 = 1，S2 = 3，则 S3 = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "7",
+   "knowledge": "等比数列公比与前 n 项和求解",
+   "explanation": "① S2 = a1 + a2 = 1 + a1 q = 1 + q = 3 ⇒ q = 2；\n② 第 3 项 a3 = a1 q2 = 1 × 22 = 4；\n③ S3 = S2 + a3 = 3 + 4 = 7。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "4张卡片写有数字 1, 2, 3, 4，随机抽 2 张，数字之积为奇数的概率是 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "1/6",
+   "knowledge": "古典概型组合计算",
+   "explanation": "从 4 张卡片中任取 2 张总组合为 n = C4\n2 = 6 种。\n乘积为奇数要求两张卡片均为奇数（即在 {1, 3} 中取），只有 (1, 3) 1 种情况。\n故概率 P = 1\n6 。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 19,
+   "type": "fill",
+   "stem": "椭圆过 F2 作长轴垂线交椭圆于 A, B 两点，ΔAF1B 为等边三角形，离心率 e = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "√3 / 3",
+   "knowledge": "椭圆通径与几何特征求解离心率",
+   "explanation": "通径半长 AF2 = b2\na\n。\n在 RtΔAF1F2 中，因为 ΔAF1B 为等边三角形，所以 ∠AF1F2 = 30°。\n由正切函数：tan 30° =\nAF2\nF1F2\n= b2 / a\n2c\n= b2\n2ac\n= √3\n3 。\n将 b2 = a2 - c2 代入并两边同除以 a2：\n1 - e2\n2e\n= √3\n3 ⇒ 3e2 + 2√3 e - 3 = 0。\n解得 e = √3\n3 （负值舍去）。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "三角恒等变换与正弦型函数性质已知函数 f(x) = sin 2x。(1) 求函数 f(x) 的最小正周期和最大值；(2) 若 θ 满足 cos θ = 3 5 ，求 f(θ + π 4 ) 的值。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n对于函数 f(x) = sin 2x，其 ω = 2。[1分]\n最小正周期为：\nT = 2π\nω = 2π\n2 = π [3分]\n因为当 2x = π\n2 + 2kπ (k ∈ Z) 时，sin 2x 取得最大值，\n所以函数 f(x) 的最大值为 1。[6分]\n(2) 解：\n将 x = θ + π\n4 代入函数解析式并展开：\nf(θ + π\n4 ) = sin[2(θ + π\n4 ) ] = sin(2θ + π\n2 ) [8分]\n由诱导公式 sin(2θ + π\n2 ) = cos 2θ。[9分]\n利用倍角公式并代入已知条件 cos θ = 3\n5 ：\ncos 2θ = 2 cos2 θ - 1 = 2 × (3\n5 )2 - 1 [10分]\n= 2 × 9\n25 - 1 = 18\n25 - 1 = - 7\n25\n[12分]\n答：f(θ + π\n4 ) 的值为 **- 7\n25 **。",
+   "score": 12,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "立体几何：线面平行与线面垂直综合证明如图1，直三棱柱 ABC - A1B1C1 中，底面 ABC 是边长为 2 的等边三角形，点 D, E 分别为 BC, AB1 的中点。(1) 证明：DE // 平面 ACC1A1；(2) 若 BB1 = 1，证明：C1D ⊥ 平面 ADE。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 证明：\n取线段 AB 的中点为 O，连接 EO, DO。[1分]\n在 ΔABB1 中，因为 E, O 分别为 AB1, AB 的中点，\n由三角形中位线定理得 **EO // BB1**。\n因为直三棱柱中侧棱 BB1 // CC1，所以 **EO // CC1**。[3分]\n在底面 ΔABC 中，因为 O, D 分别为 AB, BC 的中点，\n由三角形中位线定理得 **DO // AC**。[4分]\n因为 EO ∩ DO = O，EO, DO ⊂ 平面 EOD；\n且 CC1 ∩ AC = C，CC1, AC ⊂ 平面 ACC1A1，\n根据面面平行判定定理，可得 **平面 EOD // 平面 ACC1A1**。[5分]\n又因为直线 DE ⊂ 平面 EOD，\n所以 **DE // 平面 ACC1A1**。[6分]\n(2) 证明：\n在底面等边 ΔABC 中，D 是 BC 的中点，所以 **AD ⊥ BC**。[7分]\n因为三棱柱为直三棱柱，侧棱 CC1 ⊥ 底面 ABC。\n又因为 AD ⊂ 平面 ABC，所以 **AD ⊥ CC1**。[8分]\n因为 BC ∩ CC1 = C，且 BC, CC1 ⊂ 平面 BCC1B1，\n所以 **AD ⊥ 平面 BCC1B1**。\n因为直线 C1D ⊂ 平面 BCC1B1，所以 **C1D ⊥ AD**。[9分]\n下面证明 C1D ⊥ DE（建立空间直角坐标系）：\n以点 D 为坐标原点，DA, DC 所在直线分别为 x 轴、y 轴，过点 D 作底面垂线为 z 轴：\n- 底面等边三角形高 AD = √(22 - 12) = √3 ⇒ A(√3, 0, 0)，C(0, 1, 0)，B(0, -1, 0)；\n- 高 BB1 = 1 ⇒ B1(0, -1, 1)，C1(0, 1, 1)；\n- E 为 AB1 的中点 ⇒ E(√3\n2 , -1\n2, 1\n2 )。[10分]\nA₁\nB₁\nC₁\nA\nB\nC\nD\nE\n向量 C1D⃗ = (0, -1, -1)，向量 DE⃗ = (√3\n2 , -1\n2, 1\n2 )。\n数量积：C1D⃗ · DE⃗ = 0 × √3\n2 + (-1) × (-1\n2 ) + (-1) × 1\n2 = 1\n2 - 1\n2 = 0。\n所以 **C1D ⊥ DE**。[11分]\n因为 AD ∩ DE = D，且 AD, DE ⊂ 平面 ADE，\n根据线面垂直判定定理，可得 **C1D ⊥ 平面 ADE**。[12分]",
+   "score": 12,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 2,
+  "complex": 1,
+  "probstat": 2,
+  "analytic": 3,
+  "function": 5,
+  "trig": 2,
+  "inequality": 2,
+  "sequence": 2,
+  "geometry": 1,
+  "vector": 1
+ }
+}
