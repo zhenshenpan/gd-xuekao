@@ -281,3 +281,22 @@ html[data-theme="dark"] .seg button.on{background:#3a3d45;color:#fff}
 .qfig { margin: 12px 0 4px; text-align: center; }
 .qfig img { max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
 [data-theme=dark] .qfig img { filter: brightness(.92); }
+
+/* ===== 图标兜底 / 侧栏底栏 / 错因备注 ===== */
+svg{width:1.1em;height:1.1em;flex:none;vertical-align:-.16em}
+.side-foot{flex-direction:row;align-items:center;justify-content:space-between;gap:6px;padding:10px 2px 4px}
+.theme-btn{flex-direction:row;padding:5px 8px;border-radius:999px;font-size:11.5px;gap:4px;white-space:nowrap;background:var(--line-2);flex:none}
+.theme-btn svg{width:13px;height:13px}
+.author-note{font-size:10.5px;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;letter-spacing:-.2px}
+.author-note b{font-weight:600;color:var(--text-2)}
+.exam-exit{font-weight:600;color:var(--text);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.exam-exit:hover{background:var(--line)}
+.note-box{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--orange-soft);border:1px solid rgba(255,149,0,.28)}
+.note-label{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--orange);margin-bottom:8px}
+.note-label .tiny{font-weight:500;color:var(--text-3)}
+.note-input{width:100%;min-height:58px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);resize:vertical;font-size:14px;outline:none;display:block}
+.note-input:focus{border-color:var(--orange)}
+.note-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.note-chips button{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--text-2)}
+.note-chips button:active{transform:scale(.96)}
+.note-snip{margin-top:4px;color:var(--orange);font-weight:500}

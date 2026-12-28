@@ -112,6 +112,43 @@
     touchDay(); prog.days[today()]++;
     saveProg();
   }
+  /* ---------------- 错因备注 ---------------- */
+  const NOTE_TIPS = ['概念记混', '计算失误', '审题不清', '公式没记住', '粗心看错选项'];
+  function noteBoxHTML(qid) {
+    const rec = prog.q[qid];
+    if (!rec || !(rec.wrongCount > 0)) return '';
+    return `<div class="note-box"><div class="note-label">📝 错因备注 <span class="tiny">为什么做错？写下来下次不再踩坑（自动保存）</span></div>
+      <textarea class="note-input" data-note="${esc(qid)}" rows="2" placeholder="例如：把复数虚部看反了 / 诱导公式记错…">${esc(rec.note || '')}</textarea>
+      <div class="note-chips">${NOTE_TIPS.map(t => `<button type="button" data-chip="${esc(t)}">＋${esc(t)}</button>`).join('')}</div></div>`;
+  }
+  function bindNoteBox(root) {
+    $$('.note-input', root).forEach(t => {
+      let timer; const rec = () => prog.q[t.dataset.note];
+      const save = () => { const r = rec(); if (r) { r.note = t.value.trim(); saveProg(); syncNoteSnip(t.dataset.note, r.note); } };
+      t.oninput = () => { clearTimeout(timer); timer = setTimeout(save, 350); };
+      t.onblur = () => { clearTimeout(timer); save(); };
+    });
+    $$('.note-chips button', root).forEach(b => b.onclick = () => {
+      const t = b.closest('.note-box').querySelector('.note-input'); if (!t) return;
+      const cur = t.value.trim(); const add = b.dataset.chip;
+      if (cur.includes(add)) return;
+      t.value = cur ? cur.replace(/[；;]\s*$/, '') + '；' + add : add;
+      t.dispatchEvent(new Event('input')); t.focus();
+    });
+  }
+  function noteSnipHTML(qid) { const r = prog.q[qid]; return r && r.note ? `<div class="tiny note-snip">📝 备注：${esc(r.note)}</div>` : ''; }
+  function syncNoteSnip(qid, val) {
+    const r = prog.q[qid]; if (!r) return;
+    const onResult = (location.hash || '').startsWith('#/result/');
+    $$('.review-item').forEach(el => {
+      const hit = el.dataset.qid === qid || (onResult && el.dataset.q && +el.dataset.q === r.num);
+      if (!hit) return;
+      const grow = el.querySelector('.grow'); if (!grow) return;
+      let sn = grow.querySelector('.note-snip');
+      if (val) { if (!sn) { sn = document.createElement('div'); sn.className = 'tiny note-snip'; grow.appendChild(sn); } sn.textContent = '📝 备注：' + val; }
+      else if (sn) sn.remove();
+    });
+  }
   function isDue(rec) { return rec && rec.wrongCount > 0 && !rec.mastered && rec.due && rec.due <= today(); }
   function dueList() { return Object.keys(prog.q).filter(qid => isDue(prog.q[qid])); }
   function wrongList() { return Object.keys(prog.q).filter(qid => { const r = prog.q[qid]; return r.wrongCount > 0 && !r.mastered; }); }
@@ -166,7 +203,7 @@
     const sb = $('#sidebar');
     sb.innerHTML = `<a class="brand" href="#/home"><div class="brand-logo">学</div><div><div class="brand-name">春季高考 · 学考</div><div class="brand-sub">广东学考刷题站</div></div></a>
       ${NAV.map(n => `<a class="nav-item ${active === n.id ? 'active' : ''}" href="${n.href}">${icon(n.icon)}<span>${n.name}</span></a>`).join('')}
-      <div class="side-foot"><button class="theme-btn" id="theme-cycle">${themeIcon()} <span>${themeLabel()}</span></button></div>`;
+      <div class="side-foot"><button class="theme-btn" id="theme-cycle" title="切换浅色 / 深色 / 跟随系统">${themeIcon()}<span>${themeLabel()}</span></button><span class="author-note">作者 <b>@顶呱呱顶呱顶</b></span></div>`;
     const themeBtn = $('#theme-cycle'); if (themeBtn) themeBtn.onclick = cycleTheme;
     $('#tabbar').innerHTML = TABS.map(n => {
       const act = active === n.id || (n.id === 'knowledge' && ['topics', 'formulas', 'guides'].includes(active));
@@ -405,7 +442,7 @@
     const saved = jload(examKey(pid), null);
     exam = { pid, answers: saved ? saved.answers || {} : {}, idx: saved ? Math.min(saved.idx || 0, p.questions.length - 1) : 0, startedAt: saved ? saved.startedAt : Date.now(), tick: null };
     const view = $('#view');
-    view.innerHTML = `<div class="exam-top"><button class="btn sm ghost" id="ex-exit">${icon('back')}</button>
+    view.innerHTML = `<div class="exam-top"><button class="btn sm exam-exit" id="ex-exit" title="退出考试（进度会保存）">${icon('back')}<span>退出</span></button>
         <div class="grow"><div class="tiny">${esc(p.shortTitle || p.title)} · 整卷模考</div><div class="row" style="gap:8px"><span class="timer" id="ex-timer">00:00</span><span class="tiny" id="ex-prog"></span></div></div>
         <button class="btn sm" id="ex-sheet">${icon('sheet')} 答题卡</button><button class="btn sm primary" id="ex-submit">交卷</button></div>
       <div id="ex-body"></div>`;
@@ -494,7 +531,7 @@
       else if (!has) { cls = 'skip'; }
       else if ((q.type === 'fill') ? checkFill(given, q) : given === q.answer) cls = 'ok'; else cls = 'bad';
       const evTxt = q.type === 'essay' ? `<span class="pill ${ev === 'ok' ? 'green' : ev === 'bad' ? 'red' : 'orange'}" style="margin-left:6px">${ev === 'ok' ? '自评 ✓' : ev === 'bad' ? '自评 ✗' : '待自评'}</span>` : '';
-      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}${evTxt}</div><div class="tiny">${esc((q.stem || '').slice(0, 46))}</div></div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
+      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}${evTxt}</div><div class="tiny">${esc((q.stem || '').slice(0, 46))}</div>${noteSnipHTML(q.qid)}</div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
     }).join('')}
     <div class="row mt16 wrap"><a class="btn primary" href="#/exam/${pid}">再做一次</a><a class="btn" href="#/paper/${pid}">返回试卷</a><a class="btn ghost" href="#/review">去复习错题</a></div>`;
   }
@@ -505,7 +542,8 @@
         const q = p.questions.find(x => x.number === +el.dataset.q); const given = pr.answers[q.number];
         const ev = (pr.essayEval || {})[q.number];
         const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: q.type === 'essay' ? true : true, correct: q.type === 'fill' ? checkFill(given, q) : (q.type === 'essay' ? ev === 'ok' : given === q.answer), mode: q.type === 'essay' ? 'result-eval' : 'review', selfDone: !!ev, collapsible: false };
-        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div><div class="modal-actions"><button class="btn primary" id="rm-close">关闭</button></div>`);
+        openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(q.qid)}<div class="modal-actions"><button class="btn primary" id="rm-close">关闭</button></div>`);
+        bindNoteBox($('#modal-root'));
         $('#rm-close').onclick = closeModal;
         if (q.type === 'essay') {
           const apply = ok => {
@@ -532,7 +570,7 @@
     const st = Object.assign(drill.state, { mode: 'drill', collapsible: true });
     const total = drill.list.length;
     const html = `
-      <div class="exam-top"><button class="btn sm ghost" id="dr-back">${icon('back')}</button>
+      <div class="exam-top"><button class="btn sm exam-exit" id="dr-back"><span>退出</span></button>
         <div class="grow"><div class="tiny">${esc(drill.title)}</div><div class="row" style="gap:8px"><b style="font-size:14px">${drill.idx + 1} / ${total}</b><span class="tiny">✓ ${drill.stats.right} · ✗ ${drill.stats.wrong}</span></div></div>
         <span class="pill">${esc(p.shortTitle || p.title)}</span></div>
       <div id="dr-body"></div>
@@ -552,6 +590,10 @@
         onSelfOk: () => { drill.state.correct = true; drill.state.selfDone = true; afterAnswer(true); },
         onSelfBad: () => { drill.state.correct = false; drill.state.selfDone = true; afterAnswer(false); }
       });
+      if (drill.state.revealed) {
+        const nb = document.createElement('div'); nb.innerHTML = noteBoxHTML(q.qid);
+        if (nb.innerHTML) { body.appendChild(nb); bindNoteBox(nb); }
+      }
     }
     function afterAnswer(ok) {
       if (!drill.state.recorded) {
@@ -654,7 +696,7 @@
     const dueSorted = due.sort((a, b) => (prog.q[a].due || '').localeCompare(prog.q[b].due || ''));
     const recRow = (qid, i) => {
       const r = prog.q[qid]; const s = subMap[r.sub] || {};
-      return `<div class="review-item" data-qid="${qid}"><span class="dot bad">${i + 1}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">${esc(r.pt || '')} · 第 ${r.num} 题</div><div class="tiny">${esc(r.sn || '')}…</div></div>
+      return `<div class="review-item" data-qid="${qid}"><span class="dot bad">${i + 1}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">${esc(r.pt || '')} · 第 ${r.num} 题</div><div class="tiny">${esc(r.sn || '')}…</div>${noteSnipHTML(qid)}</div>
         <div style="text-align:right"><div class="tiny">${isDue(r) ? '<span style="color:var(--red);font-weight:700">今日到期</span>' : '复习 ' + fmtDate(r.due)}</div><div class="tiny">错 ${r.wrongCount} 次 · 第${r.box || 1}轮</div></div></div>`;
     };
     return `
@@ -674,7 +716,8 @@
     $$('.review-item', $('#view')).forEach(el => el.onclick = async () => {
       const qid = el.dataset.qid; const r = prog.q[qid];
       const p = await getPaper(r.pid); const q = p.questions.find(x => x.number === r.num); if (!q) return;
-      openModal(`<div>${questionCardHTML(p, q, { chosen: '', given: '', revealed: true, correct: false, mode: 'review', collapsible: false }).replace('class="qcard"', 'class=""')}</div><div class="modal-actions"><button class="btn primary" id="rv-close">关闭</button></div>`);
+      openModal(`<div>${questionCardHTML(p, q, { chosen: '', given: '', revealed: true, correct: false, mode: 'review', collapsible: false }).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(qid)}<div class="modal-actions"><button class="btn primary" id="rv-close">关闭</button></div>`);
+      bindNoteBox($('#modal-root'));
       $('#rv-close').onclick = closeModal;
     });
     const startList = async ids => {
@@ -787,7 +830,8 @@
       <div class="kv"><span>学习数据</span><div class="row"><button class="btn sm" id="set-export">导出备份</button><button class="btn sm" id="set-import">导入备份</button><input type="file" id="set-file" accept="application/json" class="hidden"></div></div>
       <div class="kv"><span class="muted">清空全部学习数据</span><button class="btn sm danger" id="set-clear">清空</button></div>
     </div>
-    <div class="tiny mt16" style="text-align:center">广东春季高考 · 学考刷题站 · 纯本地运行 · 数据存于浏览器</div>`;
+    <div class="tiny mt16" style="text-align:center">广东春季高考 · 学考刷题站 · 纯本地运行 · 数据存于浏览器</div>
+    <div class="tiny mt8" style="text-align:center">作者 @顶呱呱顶呱顶</div>`;
   }
   function bindMeView() {
     $$('.seg button[data-theme]', $('#view')).forEach(b => b.onclick = () => { settings.theme = b.dataset.theme; saveSettings(); applyTheme(); render(); });
