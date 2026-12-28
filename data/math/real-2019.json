@@ -1,0 +1,427 @@
+{
+ "id": "math-real-2019",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2019,
+ "kind": "real",
+ "title": "2019年 广东学考数学真题",
+ "shortTitle": "2019年真题",
+ "duration": 90,
+ "totalScore": 100,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "已知集合 A = {0, 2, 4}，B = {-2, 0, 2}，则 A ∪ B = (   )",
+   "options": [
+    "{0, 2}",
+    "{-2, 4}",
+    "[0, 2]",
+    "{-2, 0, 2, 4}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "集合的并集运算",
+   "explanation": "根据并集的定义，A ∪ B 表示属于集合 A 或属于集合 B 的所有元素组成的集合。\n合并集合 A = {0, 2, 4} 与 B = {-2, 0, 2} 并去除重复元素得：\nA ∪ B = {-2, 0, 2, 4}。故选 D。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "设 i 为虚数单位，则复数 (3 + i) i = (   )",
+   "options": [
+    "1 + 3i",
+    "-1 + 3i",
+    "1 - 3i",
+    "-1 - 3i"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "复数代数形式的乘法运算",
+   "explanation": "利用乘法分配律与 i2 = -1 展开代数式：\n(3 + i) i = 3i + i2 = 3i + (-1) = -1 + 3i。故选 B。",
+   "score": 4,
+   "topic": "complex"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "函数 y = log3(x + 2) 的定义域为 (   )",
+   "options": [
+    "(-2, +∞)",
+    "(2, +∞)",
+    "[-2, +∞)",
+    "[2, +∞)"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "对数函数的真数大于零条件",
+   "explanation": "要使对数函数有意义，真数部分必须大于零：\nx + 2 > 0 ⇒ x > -2。\n用区间形式表示为 (-2, +∞)。故选 A。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "已知向量 a = (2, -2)，b = (2, -1)，则 |a + b| = (   )",
+   "options": [
+    "1",
+    "√5",
+    "5",
+    "25"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "平面向量坐标加法与模长计算",
+   "explanation": "① 先计算和向量坐标：a + b = (2 + 2, -2 + (-1)) = (4, -3)；\n② 再求向量的模长：|a + b| = √(42 + (-3)2) = √(16 + 9) = √25 = 5。故选 C。",
+   "score": 4,
+   "topic": "vector"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "直线 3x + 2y - 6 = 0 的斜率是 (   )",
+   "options": [
+    "3/2",
+    "-3/2",
+    "2/3",
+    "-2/3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "直线的斜截式方程 y = kx + b",
+   "explanation": "将直线方程化为斜截式：\n2y = -3x + 6 ⇒ y = -3\n2x + 3。\n自变量 x 的系数即为斜率，故 k = -3\n2 。故选 B。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "不等式 x2 - 9 < 0 的解集为 (   )",
+   "options": [
+    "{x | x < -3}",
+    "{x | x < 3}",
+    "{x | x < -3 或 x > 3}",
+    "{x | -3 < x < 3}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "一元二次不等式的因式分解与求解",
+   "explanation": "将左端因式分解：(x - 3)(x + 3) < 0。\n对应方程的根为 -3 和 3。\n抛物线开口向上，小于 0 取两根之间的区间，即 -3 < x < 3。\n解集为 {x | -3 < x < 3}。故选 D。",
+   "score": 4,
+   "topic": "inequality"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "已知 a > 0，则 a / 3√{a2} = (   )",
+   "options": [
+    "a1/2",
+    "a3/2",
+    "a2/3",
+    "a1/3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "分数指数幂与根式的运算法则",
+   "explanation": "将分母的根式化为分数指数幂：3√{a2} = a2/3。\n利用同底数幂除法法则（底数不变，指数相减）：\na\na2/3 = a1 - 2/3 = a1/3。故选 D。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "连续 6 天最低气温 9, 8, 7, 6, 5, 7，则平均数和方差分别为 (   )",
+   "options": [
+    "7 和 5/3",
+    "8 和 5/3",
+    "7 和 1",
+    "8 和 2/3"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "样本平均数与方差计算",
+   "explanation": "① 平均数：x̄ = 9 + 8 + 7 + 6 + 5 + 7\n6\n= 42\n6 = 7；\n② 方差：\ns2 = (9-7)2 + (8-7)2 + (7-7)2 + (6-7)2 + (5-7)2 + (7-7)2\n6\ns2 = 4 + 1 + 0 + 1 + 4 + 0\n6\n= 10\n6 = 5\n3\n故平均数为 7，方差为 5/3。故选 A。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "如图1，长方体中 AB = AD = 1，BD1 = 2，则 AA1 = (   )",
+   "options": [],
+   "optionLabels": [],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "长方体体对角线长公式 BD1",
+   "explanation": "2 = AB2 + AD2 + AA1\n2\n设长方体的高 AA_1 = h。\n由体对角线长公式得：\nBD_1^2 = AB^2 + AD^2 + AA_1^2 ⇒ 2^2 = 1^2 + 1^2 + h^2\n⇒ 4 = 2 + h^2 ⇒ h^2 = 2 ⇒ h = √2。故选 B。\nA\nB\nC\nD\nA₁\nB₁\nC₁\nD₁",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "命题 “∀ x ∈ ℝ, sin x + 1 ≥ 0” 的否定是 (   )",
+   "options": [
+    "∃ x0 ∈ ℝ, sin x0 + 1 < 0",
+    "∀ x ∈ ℝ, sin x + 1 < 0",
+    "∃ x0 ∈ ℝ, sin x0 + 1 ≥ 0",
+    "∀ x ∈ ℝ, sin x + 1 ≤ 0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "全称命题的否定表达",
+   "explanation": "全称命题的否定是特称命题。\n变换规则：① 将全称量词“∀”换为存在量词“∃”；② 将结论“sin x + 1 ≥ 0”否定为“sin x0 + 1 < 0”。\n故否定为：∃ x0 ∈ ℝ, sin x0 + 1 < 0。故选 A。",
+   "score": 4,
+   "topic": "sets"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "设 x, y 满足 { x - y + 3 ≥ 0, x + y - 1 ≤ 0, y ≥ 0 }，则 z = x - 2y 的最大值为 (   )",
+   "options": [
+    "-5",
+    "-3",
+    "1",
+    "4"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "线性规划问题的可行域顶点代入法",
+   "explanation": "求解约束条件形成的可行域三个顶点坐标：\n· 联立 y = 0 与 x - y + 3 = 0 ⇒ (-3, 0)；\n· 联立 y = 0 与 x + y - 1 = 0 ⇒ (1, 0)；\n· 联立 x - y + 3 = 0 与 x + y - 1 = 0 ⇒ (-1, 2)。\n将顶点代入目标函数 z = x - 2y：\n- 于 (-3, 0)：z = -3 - 0 = -3；\n- 于 (1, 0)：z = 1 - 0 = 1；\n- 于 (-1, 2)：z = -1 - 2(2) = -5。\n最大值为 1（在点 (1, 0) 处取得）。故选 C。",
+   "score": 4,
+   "topic": "inequality"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "圆 C 与 y 轴相切于点 (0, 5)，半径为 5，则圆 C 的标准方程是 (   )",
+   "options": [
+    "(x - 5)2 + (y - 5)2 = 25",
+    "(x + 5)2 + (y - 5)2 = 25",
+    "(x - 5)2 + (y - 5)2 = 5 或 (x + 5)2 + (y - 5)2 = 5",
+    "(x - 5)2 + (y - 5)2 = 25 或 (x + 5)2 + (y - 5)2 = 25"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "圆与坐标轴相切几何特征及标准方程的多解性",
+   "explanation": "因为圆 C 与 y 轴相切于点 (0, 5)，所以圆心的纵坐标为 5。\n又因为半径为 5，圆心可以在 y 轴左侧或右侧，故圆心坐标为 (5, 5) 或 (-5, 5)。\n因此圆的标准方程为：(x - 5)2 + (y - 5)2 = 25 或 (x + 5)2 + (y - 5)2 = 25。故选 D。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "stem": "在 ΔABC 中，AB⃗ = a，AC⃗ = b，BC⃗ = 4BD⃗，用 a, b 表示 AD⃗ = (   )",
+   "options": [],
+   "optionLabels": [],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "平面向量加减法则与向量基底分解",
+   "explanation": "由向量减法三角形法则得：BC⃗ = AC⃗ - AB⃗ = b - a。\n已知 BC⃗ = 4 BD⃗ ⇒ BD⃗ = 1\n4 BC⃗ = 1\n4 (b - a)。\n根据向量加法法则：\nAD⃗ = AB⃗ + BD⃗ = a + 1\n4(b - a) = 3\n4a + 1\n4b。故选 C。\nA\nB\nC\nD",
+   "score": 4,
+   "topic": "vector"
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "stem": "数列 {an} 通项 an = 2n - 6，设 bn = |an|，则 {bn} 的前 7 项和为 (   )",
+   "options": [
+    "14",
+    "24",
+    "26",
+    "28"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "含绝对值数列的前 n 项和求法",
+   "explanation": "计算原数列前 7 项的值：\na1 = -4, a2 = -2, a3 = 0, a4 = 2, a5 = 4, a6 = 6, a7 = 8。\n取绝对值后数列 bn 前 7 项为：\nb1 = 4, b2 = 2, b3 = 0, b4 = 2, b5 = 4, b6 = 6, b7 = 8。\n求和：S7 = 4 + 2 + 0 + 2 + 4 + 6 + 8 = 26。故选 C。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "stem": "椭圆 x2/a2 + y2/b2 = 1 长轴为 4，P 为下顶点，kPA1· kPA2= -1/2，离心率为 (   )",
+   "options": [
+    "√3 / 2",
+    "√2 / 2",
+    "1/2",
+    "1/4"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "椭圆几何性质与斜率乘积公式求解离心率",
+   "explanation": "长轴长 2a = 4 ⇒ a = 2。\n下顶点 P(0, -b)，左右顶点分别为 A_1(-a, 0) = (-2, 0)，A_2(a, 0) = (2, 0)。\n斜率公式：k_1 = k_{PA_1} = 0 - (-b)\n-2 - 0 = -b\n2 ，k_2 = k_{PA_2} = 0 - (-b)\n2 - 0 = b\n2 。\n根据已知：k_1 · k_2 = (-b\n2) · (b\n2) = -b2\n4\n= -1\n2 ⇒ b2 = 2。\n焦距平方 c2 = a2 - b2 = 4 - 2 = 2 ⇒ c = √2。\n故离心率 e = c\na = √2\n2 。故选 B。",
+   "score": 4,
+   "topic": "analytic"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "已知角 α 终边经过点 P(4, -3)，则 cos α = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "4/5",
+   "knowledge": "任意角余弦函数的坐标定义",
+   "explanation": "点 P(4, -3) 到原点距离 r = √(42 + (-3)2) = 5。\n由定义公式得：cos α = x\nr = 4\n5 。",
+   "score": 4,
+   "topic": "trig"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "在等比数列 {an} 中，a1 = 1，a2 = 2，则 a4 = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "8",
+   "knowledge": "等比数列公比与通项公式",
+   "explanation": "公比 q =\na2\na1\n= 2\n1 = 2。\n第四项 a_4 = a_1 q3 = 1 × 23 = 8。",
+   "score": 4,
+   "topic": "sequence"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "2个白球，3个黑球，从中任取两球，取出的两球颜色相同的概率是 ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "2/5",
+   "knowledge": "古典概型分类计数与组合数计算",
+   "explanation": "从 5 个球中任取 2 个球的总组合数：n = C5\n2 = 10 种。\n“颜色相同”分为两类：\n① 同为白球：C2\n2 = 1 种；② 同为黑球：C3\n2 = 3 种。\n符合条件的总数 m = 1 + 3 = 4 种。\n故所求概率为 P = 4\n10 = 2\n5 （或 0.4）。",
+   "score": 4,
+   "topic": "probstat"
+  },
+  {
+   "number": 19,
+   "type": "fill",
+   "stem": "奇函数 f(x) 当 x ≥ 0 时，f(x) = x2 - 4x，则当 x < 0 时，f(x) = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-x2 - 4x",
+   "knowledge": "利用奇函数性质求对称区间解析式",
+   "explanation": "设 x < 0，则 -x > 0。\n将 -x 代入 x ≥ 0 时的解析式得：\nf(-x) = (-x)2 - 4(-x) = x2 + 4x。\n因为 f(x) 是奇函数，满足 f(-x) = -f(x)，所以：\n-f(x) = x2 + 4x ⇒ f(x) = -x2 - 4x。",
+   "score": 4,
+   "topic": "function"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "正弦定理、余弦定理与三角形面积在 ΔABC 中，已知 cos A = 3 5 ，bc = 5。(1) 求 ΔABC 的面积；(2) 若 b + c = 6，求 a 的值。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n在 ΔABC 中，已知 cos A = 3\n5 ，利用同角平方关系：[1分]\nsin A = √(1 - cos2 A) = √[1 - (3\n5)2] = √(16\n25) = 4\n5\n[3分]\n根据三角形面积公式，代入 bc = 5：\nSΔABC = 1\n2 bc sin A = 1\n2 × 5 × 4\n5 = 2 [6分]\n(2) 解：\n将 b + c = 6 两边平方展开：[7分]\n(b + c)2 = b2 + c2 + 2bc ⇒ 62 = b2 + c2 + 2 × 5\nb2 + c2 = 36 - 10 = 26 [8分]\n根据余弦定理 a2 = b2 + c2 - 2bc cos A，代入已知数据：[9分]\na2 = 26 - 2 × 5 × 3\n5 = 26 - 6 = 20 [11分]\n解得 a = √20 = 2√5。\n答：边长 a 的值为 2√5。[12分]",
+   "score": 12,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "立体几何：线面垂直证明与四棱锥体积计算如图3，三棱锥 P - ABC 中，PA ⊥ PB，PB ⊥ PC，PC ⊥ PA，PA = PB = PC = 2，E 是 AC 的中点，点 F 在线段 PC 上。(1) 证明：PB ⊥ AC；(2) 若 PA // 平面 BEF，求四棱锥 B - APFE 的体积。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 证明：\n已知 PB ⊥ PA 且 PB ⊥ PC。[2分]\nP\nB\nA\nC\nE\nF\n因为 PA ∩ PC = P，且 PA, PC ⊂ 平面 PAC，\n根据线面垂直判定定理，可得 **PB ⊥ 平面 PAC**。[4分]\n又因为直线 AC ⊂ 平面 PAC，\n所以 **PB ⊥ AC**。[6分]\n(2) 解：\n因为 PA // 平面 BEF，直线 PA ⊂ 平面 PAC，平面 PAC ∩ 平面 BEF = EF，\n由线面平行的性质定理得 **EF // PA**。[7分]\n在 ΔPAC 中，已知 E 是 AC 的中点，且 EF // PA，\n所以点 F 是 PC 的中点，线段 EF 为 ΔPAC 的中位线。[8分]\n已知 PA ⊥ PC, PA = 2, PC = 2，则 SΔPAC = 1\n2 × 2 × 2 = 2。\n小三角形 ΔCEF 面积为 SΔCEF = 1\n4 SΔPAC = 1\n4 × 2 = 1\n2 。\n底面四边形 APFE 的面积为：\nSAPFE = SΔPAC - SΔCEF = 2 - 1\n2 = 3\n2\n[10分]\n由 (1) 知 PB ⊥ 平面 PAC，所以线段 PB 即为四棱锥 B - APFE 的高，h = PB = 2。[11分]\n因此，四棱锥 B - APFE 的体积为：\nV = 1\n3 × SAPFE × PB = 1\n3 × 3\n2 × 2 = 1 [12分]\n答：四棱锥 B - APFE 的体积为 1。",
+   "score": 12,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 2,
+  "complex": 1,
+  "function": 6,
+  "vector": 2,
+  "analytic": 3,
+  "inequality": 2,
+  "probstat": 2,
+  "sequence": 2,
+  "trig": 1
+ }
+}
