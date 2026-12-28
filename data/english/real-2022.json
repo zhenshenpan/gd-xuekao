@@ -1,0 +1,1036 @@
+{
+ "id": "english-real-2022",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2022,
+ "kind": "real",
+ "title": "2022年 广东学考英语真题",
+ "shortTitle": "2022年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "George Daniels lives in London. He is a watchmaker. His work continues the tradition of the English watchmakers of the 18th and 19th centuries. Today this tradition is almost dead. Daniels is the only man in the world who designs his own watches, makes all the pars himself, and then puts them together. A Daniels watch is the product of his hands alone. One of his watches, which is now in an American museum, took 3,500 hours to complete. He usually makes one watch a year. Each one is inscribed （刻）with “Daniels London\" and costs about $10,000. Of course, these are not ordinary watches—they are very beautiful and will last three centuries. George Daniels has always been attracted by clocks and watches. When he was five, he used to take his father's clock apart, and put it back together again. At school he used to repair his teachers' watches. He is now internationally famous and many people would like him to make watches for them. But most of them will be disappointed. He chooses his customers very carefully indeed. “It must be someone who understands the subject,” he says, “not someone who will leave the watch in the drawer and only show it to dinner guests.”"
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "What would life be like without commas（逗号）? It would be quite confusing. Take this simple sentence as an example: Let's eat Dad! Without a comma, Dad becomes the food. Add a comma, and Dad becomes a partner at dinner: Let's eat, Dad! The comma enables people to have a better understanding of the sentence. Here's another example: Tom said Sarah stole the cake. Here, Sarah is the thief. But add a pair of commas, and Tom becomes the thief: Tom, said Sarah, stole the cake. The examples above clearly show that people cannot do without commas in writing. Yet, the comma came from oral speeches. Long ago, most people could not read. They listened to the news or stories told by the people who gave speeches. The comma began as something to mark the resting place in a sentence. When reading, the speakers knew where to stop and take a breath. In writing, commas are like shining red lights on the road. They require that you wait a moment before continuing. And don't add a comma when you feel like it. There are rules that people shall not break. Learn them, and you won't be eating anyone or making wrong charges."
+  },
+  "readC": {
+   "id": "readC",
+   "label": "C",
+   "text": "In 2016, I suffered from Seasonal Affective Disorder (SAD), a form of depression （抑郁症）that is found to make people feel low in the UK between September and April. During that cold and wet period, I got comfort in books. Books have been used by many to reduce depression. I lose myself into them as thirstily as I usually get my morning coffee. Each Christmas, I have a habit of returning to the old favorite books that make up for my emptiness, such as Jane Eyre. Sometimes, to escape from the cold, I run back to the heat that I am used to, so I will read a lot of books set in Africa. It became important for me to find a way to escape my sadness in the world of books. And isn't that what art and literature is for? According to JJ Bola, the author of No Place to Call Home, “The world can get you so down that you think you're the only person going through what you're going through. But then you read and you realize that you are not alone; that if someone else has gone through it and survived, then maybe you can, too.” It is this survival that the reader looks for, that is, the understanding that the winter is not so long after all."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "The king of Kamera in Africa was a proud and cruel man. His men 21 him and immediately carried out his orders. But one day, when he was saying proudly that all men were his servants, a 22 old man called Boukabar criticized （批评）him, saying, “All men are 23 of one another.” “So I am your servant, am I?” said the king very 24 . “Then prove it. Force me to work for you before sunset, and I will 25 you a hundred cows. If you 26 , I will kill you.” “Very well,” said Boukabar. Being a very old man, he had to use a stick for 27 . Just as he took it up and was about to go out, a beggar came to the door. “Allow me,” said Boukabar, “to give this 28 man something to eat.” Taking some food in both hands, Boukabar tottered（蹒跚）past the king. His stick 29 from under his arm and got 30 on his clothes, and nearly tripped（绊倒）him up. He cried to the king, “Please pick up the stick, or I shall fall.” The king picked it up without thinking, and Boukabar then laughed 31 and said, “You see, all 32 men are servants of one another. I am serving the 33 , and you are serving me. But I do not want the 34 . Give them to the poor.” The king did so, and took Boukabar as his chief 35 ."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Normally, my two- year- old cat, Tiger, hates it when I use my tablet（平板电脑） because it takes my attention away from him. In July last year, I had 36 fall at home and was on the floor for six 37 (hour). During this time, I was 38 (able) to move and couldn't get to the phone to call for help. Tiger stayed by my side until he 39 （disappear) suddenly under my bed. \"What's he up to?” I wondered. 40 my surprise, he started to push something towards me. It was my tablet, 41 I didn't realize had fallen off the bed and onto the floor. Tiger 42 (probable) didn't know what it was, 43 he knew it would make me happy. Thanks to Tiger, I was able to contact a friend of 44 (I), who then called emergency services. It took me the next eight days in hospital 45 (recover). When I returned home, I bought Tiger a big fish to thank him."
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— That's a nice shirt! — . I just got it yesterday.",
+   "options": [
+    "That's all right",
+    "Don't mention it",
+    "You're welcome",
+    "Oh, thanks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Oh, thanks",
+   "explanation": "Molly 老师考点剖析：本题考查对“赞美与夸奖”的受赞应答。对方夸赞“衬衫真好看”，按英语习惯应大方接受并致谢\n（Oh, thanks）。\n【句意翻译】— 这件衬衫真好看！ — 噢，谢谢，我昨天刚买的。\n【干扰项拆解】A. That's all right（没关系/不用谢）；B. Don't mention it（别客气）；C. You're welcome（不用谢）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "一 ，Professor Smith. —Well, it's OK, but please come earlier next time.",
+   "options": [
+    "See you later",
+    "Sorry, I am late",
+    "Nice to see you",
+    "Nice talking to you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Sorry, I am late",
+   "explanation": "Molly 老师考点剖析：本题考查对“迟到致歉”的交际表达。根据教授的回答“没关系，但下次请早点来”可知，说话人是\n在为迟到道歉（Sorry, I am late）。\n【句意翻译】— 史密斯教授，抱歉我迟到了。 — 嗯，没关系，但下次请早点来。\n【干扰项拆解】A. See you later（再见）；C. Nice to see you（很高兴见到你）；D. Nice talking to you（和你聊天很愉\n快）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Good morning, sir. ？ —Yes. I booked a room last week. My name is Ron Johnson.",
+   "options": [
+    "Are you all right",
+    "Have you bought the book",
+    "Can I help you",
+    "Do you have a room"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Can I help you",
+   "explanation": "Molly 老师考点剖析：本题考查“酒店前台招待”服务用语。前台询问“需要什么帮助吗？（Can I help you）”，顾客回\n答“是的，我上周预订了房间”。\n【句意翻译】— 早上好，先生，请问有什么可以帮您？ — 是的，我上周预订了一个房间，我叫罗恩·约翰逊。\n【干扰项拆解】A. Are you all right（你还好吗？）；B. Have you bought the book（你买书了吗？）；D. Do you have a\nroom（你有房间吗？，这是顾客问前台的用语）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "一 ？ — My watch says eight.",
+   "options": [
+    "What time is it",
+    "What's the date today",
+    "How much is your watch",
+    "Could you help me"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "What time is it",
+   "explanation": "Molly 老师考点剖析：本题考查对“询问时间”的交际表达。答语“My watch says eight（我的表显示八点了）”是在回\n答时间，问句选择“What time is it”（几点了？）。\n【句意翻译】— 现在几点了？ — 我的手表显示八点。\n【干扰项拆解】B. What's the date today（今天几号？）；C. How much is your watch（你的手表多少钱？）；D. Could you\nhelp me（你能帮我吗？）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Could you spare me a few minutes, Mr. Green? I still have some questions. — .",
+   "options": [
+    "Good job",
+    "Come on",
+    "Go ahead",
+    "Help yourself"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Go ahead",
+   "explanation": "Molly 老师考点剖析：本题考查“允许对方提问/说话”的许可应答。对方询问能否抽出几分钟请教问题，回应“Go\nahead”（说吧/请问/问吧）。\n【句意翻译】— 格林先生，您能抽出几分钟时间给我吗？我还有一些问题。 — 问吧/说吧。\n【干扰项拆解】A. Good job（干得好）；B. Come on（加油/快点）；D. Help yourself（请自便/随便吃）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Who is George Daniels?",
+   "options": [
+    "One of the few who repaired watches in the old days.",
+    "The only man who collects old watches in the world.",
+    "One of the few remaining watch designers in the world.",
+    "The only man who designs and makes watches by himself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "The only man who designs and makes watches by himself.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段末句“Daniels is the only man in the world who designs his own\nwatches, makes all the parts himself, and then puts them together.”\n【解析】细节理解题，文中明确指出 Daniels 是世界上唯一独立设计、制作所有零部件并组装钟表的人。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "How long can a Daniels watch keep working?",
+   "options": [
+    "10,000 hours.",
+    "300 years.",
+    "200 years.",
+    "3,500 hours."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "300 years.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段末句“...they are very beautiful and will last three centuries.”\n【解析】同义替换题，three centuries（三个世纪）即 300 年（300 years）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Which of the following shows Daniels' early interest in watches?",
+   "options": [
+    "He played with his father's clock.",
+    "He taught people how to repair watches.",
+    "He made a watch for an American museum.",
+    "He made beautiful and long-lasting watches."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "He played with his father's clock.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“When he was five, he used to take his father's clock apart, and put it\nback together again.”\n【解析】细节理解题，他5岁时就会拆装父亲的钟表，体现了他早期对钟表的浓厚兴趣。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "George Daniels makes watches for those who _ .",
+   "options": [
+    "can afford his watches",
+    "may want to show them to others",
+    "appreciate his watches",
+    "enjoy his watch-making process"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "appreciate his watches",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段末句“'It must be someone who understands the subject,' he says, 'not\nsomeone who will leave the watch in the drawer...'”\n【解析】Daniels 挑选客户非常严格，必须是懂钟表、懂得欣赏/珍视其艺术价值的人（appreciate his watches）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What do we know about Daniels watches?",
+   "options": [
+    "Only a few people like them.",
+    "They are kept in a museum.",
+    "Only a few people can get them.",
+    "They have a history of over 200 years."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Only a few people can get them.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“He usually makes one watch a year.”及第四段“...most of them will be\ndisappointed.”\n【解析】由于他一年通常只做一块表且严格挑选客人，因此只有极少数人能买到他的表（Only a few people can get\nthem）。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\ntradition\n/trəˈdɪʃn/\nn.\n传统；惯例\ninscribe\n/ɪnˈskraɪb/\nv.\n雕刻；题写\ncentury\n/ˈsentʃəri/\nn.\n世纪；百年（复数 centuries）\ntake... apart\n/teɪk əˈpɑːt/\n短语\n拆卸，拆开\nappreciate\n/əˈpriːʃieɪt/\nv.\n欣赏；感激；领会\n第一节 Passage B（标点符号：逗号的重要性与语法规范）",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Without commas, life would be _.",
+   "options": [
+    "frightening",
+    "puzzling",
+    "relaxing",
+    "interesting"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "puzzling",
+   "explanation": "Molly 词义推断与定位剖析：【文本定位】第一段“What would life be like without commas? It would be quite\nconfusing.”\n【解析】同义替换题，confusing（令人困惑的）与 puzzling（令人百思不得其解的/困惑的）意思一致。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The author uses two examples in the passage to _.",
+   "options": [
+    "tell jokes to readers",
+    "show the importance of using commas",
+    "tell stories to readers",
+    "show the difficulty of using commas"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "show the importance of using commas",
+   "explanation": "Molly 例证目的剖析：【文本定位】第四段首句“The examples above clearly show that people cannot do without\ncommas in writing.”\n【解析】作者举了“Let's eat Dad!”与“Tom said Sarah stole the cake”两个例子，目的是证明逗号在写作中的重要性\n（show the importance of using commas）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Commas were first used to _.",
+   "options": [
+    "indicate a long sentence",
+    "rewrite an unclear sentence",
+    "continue a sentence",
+    "mark a break in a sentence"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "mark a break in a sentence",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段“The comma began as something to mark the resting place in a\nsentence. When reading, the speakers knew where to stop and take a breath.”\n【解析】逗号最初用于朗读演讲时标出停顿/换气的地方（mark a break / resting place in a sentence）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to the last paragraph, we use commas by following _.",
+   "options": [
+    "our feelings",
+    "our speeches",
+    "certain rules",
+    "some facts"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "certain rules",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段“And don't add a comma when you feel like it. There are rules that\npeople shall not break.”\n【解析】作者强调使用逗号不能凭感觉，必须遵循一定的语法规则（following certain rules）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the best title for the passage?",
+   "options": [
+    "Commas Make Sentences Clear",
+    "Commas Make English Interesting",
+    "Commas Make Writing Easy",
+    "Commas Make Speeches Surprising"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Commas Make Sentences Clear",
+   "explanation": "Molly 全文主旨归纳：【文本定位】第二段“The comma enables people to have a better understanding of the\nsentence.”及第五段“shining red lights”.\n【解析】文章核心论述逗号能消除歧义、让句子表达更清晰，最佳标题为“逗号让句子更清晰”。\n第一节 Passage C（阅读战胜季节性抑郁 SAD）",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What was the possible cause for the author's illness?",
+   "options": [
+    "His personality.",
+    "His poor health.",
+    "Sleeplessness.",
+    "Cold and wet seasons."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Cold and wet seasons.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“...suffered from Seasonal Affective Disorder (SAD)... found to make\npeople feel low in the UK between September and April. During that cold and wet period...”\n【解析】导致作者患上季节性情绪失调（SAD）的原因是每年9月至次年4月寒冷潮湿的季节（Cold and wet seasons）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The author likes reading old favorite books because they help him .",
+   "options": [
+    "kill time",
+    "keep warm",
+    "enjoy Christmas time",
+    "drive away emptiness"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "drive away emptiness",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“...returning to the old favorite books that make up for my emptiness,\nsuch as Jane Eyre.”\n【解析】同义替换题，make up for my emptiness（弥补空虚）即驱散空虚感（drive away emptiness）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "Which book may the author probably read when he feels cold?",
+   "options": [
+    "Jane Eyre.",
+    "Out of Africa.",
+    "Alice in Wonderland.",
+    "No Place to Call Home."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Out of Africa.",
+   "explanation": "Molly 逻辑与推理剖析：【文本定位】第二段末句“...to escape from the cold, I run back to the heat that I am used to,\nso I will read a lot of books set in Africa.”\n【解析】作者提到为了逃避寒冷会读以炎热的非洲为背景的书，四个选项中以非洲为背景的书为《Out of Africa》（走出非\n洲）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "Through reading, the author .",
+   "options": [
+    "finds a way to escape his sadness",
+    "gets along better with others",
+    "learns more about other cultures",
+    "becomes more interested in literature"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "finds a way to escape his sadness",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段首句“It became important for me to find a way to escape my sadness in\nthe world of books.”\n【解析】细节理解题，作者通过在书籍的世界中阅读，找到了逃避/化解悲伤的方法（finds a way to escape his\nsadness）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "What is the best title for the passage?",
+   "options": [
+    "Reading Reduces Depression",
+    "Reading Keeps You Warm",
+    "How to Escape Loneliness",
+    "How to Survive Winters"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Reading Reduces Depression",
+   "explanation": "Molly 全文主旨归纳：【文本定位】第二段首句“Books have been used by many to reduce depression.”\n【解析】全文围绕作者利用阅读疗愈季节性抑郁症（SAD）展开，最佳标题为“阅读减轻抑郁”。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "liked",
+    "feared",
+    "avoided",
+    "doubted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "feared",
+   "explanation": "B. feared\n动词辨析：国王残暴（cruel），手下人因此“害怕（feared）”他。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "wise",
+    "common",
+    "strict",
+    "polite"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "wise",
+   "explanation": "A. wise\n形容词辨析：老人公开指出了国王逻辑的漏洞，是一位“睿智的（wise）”老人。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "rulers",
+    "servants",
+    "workers",
+    "students"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "servants",
+   "explanation": "B. servants\n线索复现：呼应国王说的“all men were his servants”以及老人的反驳“servants of one\nanother”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "happily",
+    "hurriedly",
+    "angrily",
+    "hopefully"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "angrily",
+   "explanation": "C. angrily\n副词修饰：被老头公开反驳，残暴的国王非常“愤怒地（angrily）”回应。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "find",
+    "give",
+    "show",
+    "lend"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "give",
+   "explanation": "B. give\n动词搭配：给/赏赐（give you a hundred cows）一百头牛。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "argue",
+    "finish",
+    "fail",
+    "agree"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "fail",
+   "explanation": "C. fail\n动词辨析：如果做不到/失败了（fail），就杀了他。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "walking",
+    "fighting",
+    "talking",
+    "climbing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "walking",
+   "explanation": "A. walking\n语境搭配：老头年纪很大，需要拐杖来辅助“走路（walking）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "funny",
+    "clever",
+    "brave",
+    "poor"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "poor",
+   "explanation": "D. poor\n形容词修饰：给门口这个“可怜的/贫穷的（poor）”乞丐一点吃的。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "jumped",
+    "rose",
+    "fell",
+    "appeared"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "fell",
+   "explanation": "C. fell\n动作描写：拐杖从他的腋下“掉落（fell）”了下来。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "broken",
+    "hurt",
+    "taken",
+    "caught"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "caught",
+   "explanation": "D. caught\n固定搭配：get caught on... 挂在/卡在衣服上。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "merrily",
+    "bitterly",
+    "secretly",
+    "openly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "merrily",
+   "explanation": "A. merrily\n副词修饰：成功计谋得逞后，老人“愉快地（merrily）”笑了起来。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "rich",
+    "foolish",
+    "old",
+    "good"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "good",
+   "explanation": "D. good\n形容词辨析：所有“善良的（good）”人都是互相服务的。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "waiter",
+    "beggar",
+    "king",
+    "soldier"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "beggar",
+   "explanation": "B. beggar\n线索复现：我刚才在服务“乞丐（beggar）”，而你在服务我。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "sticks",
+    "money",
+    "cows",
+    "food"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "cows",
+   "explanation": "C. cows\n线索复现：呼应上文国王承诺赌注的“hundred cows”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "advisor",
+    "king",
+    "cook",
+    "designer"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "advisor",
+   "explanation": "A. advisor\n名词辨析：国王服输，聘请老人作为他的首席“顾问（advisor）”。\n📝 Molly 老师带你读全文（完形填空全文通译）：\n非洲卡梅拉国的国王是个既骄傲又残暴的人。他的手下都很害怕他，会立即执行他的命令。但是有一天，当他骄傲地声称所有人都\n是他的仆人时，一位名叫布卡巴的睿智老人批评了他，说：“所有人都是彼此的仆人。”\n“这么说我是你的仆人了，对吧？”国王非常愤怒地说。“那就证明给我看。如果在日落之前你能迫使我为你干活，我就给你一百\n头牛。如果你失败了，我就杀了你。”\n“非常好，”布卡巴说。\n因为是一位高龄老人，他必须拄着拐杖走路。正当他拿起拐杖准备出门时，一个乞丐来到了门前。\n“请允许我，”布卡巴说，“给这个可怜的人一点吃的东西。”\n布卡巴双手拿着食物，从国王面前蹒跚走过。他的拐杖从腋下滑落掉地上，挂在了他的衣服上，差点把他绊倒。他向国王喊\n道：“请帮我捡一下拐杖，不然我要摔倒了。”\n国王想都没想就把拐杖捡了起来，布卡巴随后愉快地笑了起来，说道：“你看，所有善良的人都是彼此的仆人。我在服务乞丐，而\n你在服务我。但我不需要那些牛，把它们分给穷人吧。”\n国王照做了，并聘请布卡巴作为他的首席顾问。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "Molly 考点拆解：考查固定搭配与冠词。have a fall 意为“摔了一跤”，fall 在此为可数名词单数。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "hours",
+   "explanation": "Molly 考点拆解：考查名词复数。数词 six 后接可数名词复数形式 hours。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "unable",
+   "explanation": "Molly 考点拆解：考查派生词与逻辑否定。摔倒后躺在地上，表达“无法（unable）”移动，be unable to do sth.。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "disappeared",
+   "explanation": "Molly 考点拆解：考查谓语动词时态。全篇为一般过去时叙事，until 引导的时间状语从句谓语动词用过去式\ndisappeared。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "To",
+   "explanation": "Molly 考点拆解：考查介词/固定短语。To one's surprise 意为“令某人吃惊的是”，句首注意大写 T。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "Molly 考点拆解：考查非限制性定语从句。逗号后指代先行词 my tablet，在非限制性定语从句中作主语，用关系代词\nwhich（I didn't realize 为插入语）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "probably",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 didn't know 需用副词，形容词 probable 转为副词 probably（大概/可能）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "but / yet",
+   "explanation": "Molly 考点拆解：考查并列连词。前句“不知道这是什么”，后句“知道这能让我开心”，两句之间为转折关系，填 but 或\nyet。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "mine",
+   "explanation": "Molly 考点拆解：考查双重所有格。a friend of mine 意为“我的一个朋友”，of 后需接名词性物主代词 mine。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to recover",
+   "explanation": "Molly 考点拆解：考查固定句型与非谓语动词。It takes sb. time to do sth. 句型中，用动词不定式 to recover 作真正的主\n语。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华。你和外国朋友Robert 约定下周一去参加晚会。但你得了流感，\n医生建议你休息一段时间，因此不能赴约。请给Robert 写一封电子邮件。\n内容包括：(1) 告知不能赴约；\n(2) 说明不能赴约的原因；\n（3) 希望下次再约。\n注意：1. 词数90 左右；\n2. 开头和结尾已经给出，不计入词数；\n3. 可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。\nDear Robert,\nYours,\nLi Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "46. 因流感无法赴约晚会的致歉信解析与高分范文\nMolly 写作三步拆解法：\n1. 审题与结构：体裁为致歉信（电子邮件）。收件人为外国朋友 Robert。三个核心要点：① 告知下周一无法赴约参加晚\n会；② 说明原因（得了流感，医生建议休息）；③ 诚挚表达歉意并希望下次再约。\n2. 高分词汇与表达：catch the flu / come down with the flu（患上流感）, keep our appointment（赴约）, advise me\nto rest（建议我休息）, reschedule our night out（重新约定我们的聚会）。\n3. 格式规范：严格保留 Dear Robert 和 Yours, Li Hua，正文三个段落均首行缩进两格。\n🏆 Molly 独家满分示范范文\nDear Robert,\nUnluckily, I have caught a severe flu recently and have a high fever. The doctor strongly advised me to stay in bed and\nI am writing to express my deepest apologies that I won't be able to keep our appointment to attend the party with you\nnext Monday.\nrest for a few days to recover. Therefore, I am afraid I cannot go out with you as planned.\n【亮点句型与高级替换】\n1. I am writing to express my deepest apologies that... （比简单的 I am sorry 更加正式规范）。\n2. ...keep our appointment... （地道搭配“赴约/履行约定”）。\n3. ...reschedule our gathering as soon as I get fully recovered... （高级动词 reschedule 替换普通的 meet next time\nI am truly sorry for any inconvenience this may cause. I really hope we can reschedule our gathering as soon as I get fully\nrecovered. Wish you a wonderful time at the party!\nYours,\nLi Hua\n）。\n📋 学考/春考评分细则逐项对照：\n内容要点（8分）\n告知不能赴约、说明流感生病原因、希望下次再约，三个要点完整无缺。\n语法与词汇（10分）\n准确使用 express apologies, keep our appointment, advise sb. to do, reschedule 等高级词\n汇与地道表达。\n篇章结构（5分）\n标准致歉信结构，开篇道歉-解释原因-表达补救与祝愿，段落首行均缩进两格。\n卷面与字数（2分）\n正文词数约98字，格式规范，整洁清爽。",
+   "title": "书面表达（25分）",
+   "topic": "writing",
+   "score": 25
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
