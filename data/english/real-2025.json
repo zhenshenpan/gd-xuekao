@@ -1,0 +1,1046 @@
+{
+ "id": "english-real-2025",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2025,
+ "kind": "real",
+ "title": "2025年 广东学考英语真题",
+ "shortTitle": "2025年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Do you know why different animals or insects (昆虫) have their special colors? Colors are used mainly for protecting themselves. Some birds like eating locusts (蝗虫) , but they cannot easily catch them. Why? It is because locusts change their colors together with the change of the colors of crops (庄稼). When crops are green, locusts look green. But when the harvest time comes, locusts change to the same brown color as crops have. Some other insects with different colors from plants are easily found and eaten by others. So they have to hide themselves in the day and appear only at night. If you study the animal life, you'll find the main use of coloring is to protect themselves. Bears, lions -1- and other animals cannot be easily seen by hunters (猎人). This is because they have the colors much like the trees. A kind of fish in the sea can send out a kind of very black liquid (液体) when it faces danger. While the liquid is around, its enemies (敌人) can't find it. And it runs away at once. So it has lived for.millions of years though it is not strong at all."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "I worked as a journalist and I was lucky to have an interview with Ezra Pryme, the famous English eccentric (怪人). I say “lucky\", because Ezra Pryme doesn't have much time for humans and he almost has no visitors. He is very rich and he has a very big country house with a large garden. He has got a large family, but he never sees any of his children or his grandchildren. “I haven't got any time for them,\" he says. He has the largest collection of Art Deco objects in the world, but he is the only one who ever sees them. I knocked at the door of the house at exactly 3 p.m.. Ezra's servant opened the door for me. I was led through a large hall where all sorts of paintings are on the walls and then into a library. I waited for a while and at last a very short man appeared. As soon as he saw me, he held out his hand. Not expecting this, I hesitated for a moment. \"You can shake hands,\"' he said. \"I don't have any diseases!\" “\"Mind the steps!\" he cried, leading me down some steps. “I don't say that to all my visitors, you know!\""
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Have you ever set a goal for yourself, like getting fit, making honor roll, or being picked for a team? Like lots of people, maybe you started out doing great, but then lost some of that drive and had trouble getting motivated again. __16__ It all comes down to good planning, realistic expectations, and a stick-to-it attitude. Here's what you need to do: First, know your goal. Start by writing down your major goal. For example, \"I want to make honor roll, or \"I want to get fit enough to make the cross-country team,' or even, \"I want to play in the Olympics\" are all major goals because they're the final thing the goal setter wants to see happen.  17._ That's how people get things done. You just have to remember that the bigger the goal, the more work it takes to get there. Make it specific. It's easier to plan for and master a specific goal than an unclear one. __18__ That's pretty unclear. Make it specific by defining what you want to achieve, why you want to get fit, and by when. This helps you make a plan to reach your goal. 19_ People often abandon their goals because their expectations are unreasonable. Part of staying motivated is being realistic about what you can achieve within the time-frame you've planned. Competing on the Olympic ski team is a workable goal if you are 15 and already a star skier. But if you're 18 and only just taking your first lesson, time isn't exactly on your side. Break it down. Making any change takes self-discipline. You need to pay constant attention so you don't is in August, that's a realistic time-frame to prepare. Start by planning to run 2 miles and work up gradually to the distance you need."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "My husband hasn't stopped laughing about the thing that happened to me. It's 21 now but it wasn't at that time. Last Friday, after doing all the family shopping in town, I wanted a rest before catching the train, so I bought a 22 and some chocolate and went to the station coffee shop - that cheap, self-service place with long 23_ to sit at. I put my heavy bag down on the floor, put the newspaper and chocolate on the table to 24 _ a place, and went to get a cup of coffee. When I came back with the coffee, there was someone in the next seat. It was one of those _ 25_ young - 3 - men, with dark glasses and torn clothes, and hair colored bright 26 at the front. Not so unusual thesQdays. What did 27 me was that he started to eat my chocolate! Naturally, I was annoyed. However, to avoid trouble -- then really I was rather uneasy about him -- I just looked down at the front page of the newspaper, tasted my coffee, and took a bit of chocolate. The boy looked at me _ 28_. Then he took another piece of my chocolate. I could hardly_ 29_ it. Stif I didn't want to start an argument. When he took a 30 piece, I felt more_31 than annoyed. I thought, “Well, I shall have the last piece.\" And I got it. The boy gave a strange look, and then stood up. As he left, he shouted out, “\"This woman's mad!\" Everyone32 at me. That really made me feel silly, but it was 33 when I finished my coffee and got ready to leave. My face went red - as red as his hair when I 34I'd made a mistake. It wasn't my chocolate. There was mine, _ 35 _, just under my newspaper."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Being a journalist is a cool thing, but do you know how to achieve your dream? 36(become) a journalist, the first step is to receive education. Most journalists have, at least, a bachelor's degree in English, communication or journalism. Education is 37 necessary stepping stone to learn about journalism and to help you get your first job with a newspaper, magazine, or other forms of media. Also some schools38 (assist) you when you search for journalism jobs. While you are receiving your education, 39_ is a good idea to get as much hands-on experience as you can. This means 40(work) on your school's newspaper or radio station and taking at least one internship during your years at school. Internships can be _ 41_ (value) experience and here are some useful suggestions. Leave a good42(impress) on others. Learn from experienced colleagues. Communicate 43 _ (effect) with other people. Write clearly and concisely. Be always prepared for the unexpected news As you are completing your education and hands-on experience, you should be able to determine 45 becoming a journalist is the career path you want to take ahead of time."
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— I missed the football practice yesterday. What did you do?",
+   "options": [
+    "Take care",
+    "No problem",
+    "Sounds good",
+    "Nothing new"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Nothing new",
+   "explanation": "Molly 老师考点剖析：本题考查日常交际中的“问候与近况交流”。对方询问“你昨天做啥了？”，回答“Nothing\nnew”（没什么新新鲜事/老样子），接着补充“我们只是做了一些常规训练（regular training）”，完全契合句意逻辑。\n【句意翻译】— 我昨天错过了足球训练。你们做什么了？ — 没什么新鲜事，我们只是做了一些常规训练。\n【干扰项拆解】A. Take care（保重）；B. No problem（没问题/不客气）；C. Sounds good（听起来不错）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— You didn't take a bite of the pizza. Are you all right?",
+   "options": [
+    "I'm fine",
+    "I'm done",
+    "I'm with you",
+    "I'm afraid not"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "I'm fine",
+   "explanation": "Molly 老师考点剖析：本题考查对“关切询问”的应答。对方问“你一口披萨都没吃，你还好吗？”，应答“I'm\nfine”（我很好/没事），后句转折“我只是太饱了”，表达自然顺畅。\n【句意翻译】— 你一口披萨都没吃，你没事吧？ — 我没事，我只是太饱了。\n【干扰项拆解】B. I'm done（我吃好了/我搞定了）；C. I'm with you（我赞同你/我和你在一起）；D. I'm afraid not（恐怕不\n行）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Guess what? My favorite actor sat next to me at the concert.",
+   "options": [
+    "Hope so",
+    "Of course",
+    "With pleasure",
+    "No at all"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Of course",
+   "explanation": "Molly 老师考点剖析：本题考查对“惊喜消息”的顺应回应。“Guess what?...”（猜猜看！我最喜欢的演员在音乐会上坐\n在我旁边），回应“Of course!”（那是自然/当然了！），紧接着补充“你一定超级兴奋”，符合朋友间热烈共鸣的交际\n语境。\n【句意翻译】— 你猜怎么着？我最喜欢的演员在音乐会上就坐在我旁边！ — 那是自然！你当时一定非常兴奋！\n【干扰项拆解】A. Hope so（希望如此）；C. With pleasure（十分乐意）；D. Not at all（一点也不/不用谢）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— I'm flying to Beijing tomorrow.",
+   "options": [
+    "Hold on",
+    "Fly safe",
+    "With pleasure",
+    "Not at all"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Fly safe",
+   "explanation": "Molly 老师考点剖析：本题考查对“出行/乘机”的道别祝福。得知对方明天要坐飞机去北京，祝福“Fly safe”（飞行平\n安/一路平安），并叮咬“落地后告诉我”，符合生活常识。\n【句意翻译】— 我明天飞去北京。 — 祝你飞行平安！落地后请告诉我一声。\n【干扰项拆解】A. Hold on（稍等/不挂断电话）；C. With pleasure（乐意效劳）；D. Not at all（不用谢）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— I'm nervous about the coming talent show.",
+   "options": [
+    "It depends.",
+    "It makes sense",
+    "Don't worry",
+    "Don't mention it"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Don't worry",
+   "explanation": "Molly 老师考点剖析：本题考查“安慰与鼓励”交际用语。对方表示对即将到来的才艺表演很紧张，安慰对方“Don't\nworry”（别担心），后句给出现实依据“你已经练习很多了”。\n【句意翻译】— 我对即将到来的才艺表演感到很紧张。 — 别担心，你已经练习得很充分了。\n【干扰项拆解】A. It depends（视情况而定）；B. It makes sense（有道理/合乎情理）；D. Don't mention it（不客气/别客\n气）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why do different animals or insects have their special colors?",
+   "options": [
+    "Because they want to protect themselves.",
+    "Because they want to attract enemies.",
+    "Because they like changing colors.",
+    "Because they like different colors."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Because they want to protect themselves.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段末句“Colors are used mainly for protecting themselves.”\n【解析】文章首段直接点明主题：不同动物或昆虫拥有特殊颜色的主要目的是为了保护自己（protect themselves）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "When crops are green, locusts look _______",
+   "options": [
+    "red",
+    "brown",
+    "green",
+    "black"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "green",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段第3句“When crops are green, locusts look green.”\n【解析】细节理解题，文章明确指出当庄稼是绿色的时候，蝗虫看起来也是绿色的。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What do insects with different colors from plants do to protect themselves?",
+   "options": [
+    "They appear in the day and hide at night.",
+    "They hide in the day and appear at night.",
+    "They hide themselves day and night.",
+    "They move quietly."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "They hide in the day and appear at night.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“So they have to hide themselves in the day and appear only at night.”\n【解析】那些颜色与植物不同的昆虫容易被捕食，因此它们选择白昼隐藏、夜间活动（hide in the day and appear at\nnight）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why has the fish lived for millions of years?",
+   "options": [
+    "Because it is strong.",
+    "Because it has the same color as the sea.",
+    "Because it can change its color when in danger.",
+    "Because it can send out a kind of liquid and run away when in danger."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Because it can send out a kind of liquid and run away when in danger.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段“A kind of fish in the sea can send out a kind of very black liquid... While\nthe liquid is around, its enemies can't find it. And it runs away at once. So it has lived for millions of years...”\n【解析】这种鱼能在遇到危险时喷出黑色液体遮挡敌人视线并迅速逃跑，因而存活了数百万年。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we learn from the passage?",
+   "options": [
+    "Some birds can easily catch locusts.",
+    "When the harvest time comes, locusts change to the same brown color.",
+    "Bears and lions can be easily seen by hunters.",
+    "While the black liquid is around, enemies can find the fish."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "When the harvest time comes, locusts change to the same brown color.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段末句“But when the harvest time comes, locusts change to the same\nbrown color as crops have.”\n【解析】选项B与原文完全相符，即丰收时节庄稼变黄/棕，蝗虫也变为相同的棕色。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\nprotect\n/prəˈtekt/\nv.\n保护，防护\nlocust\n/ˈləʊkəst/\nn.\n蝗虫\ncrop\n/krɒp/\nn.\n庄稼；农作物\nharvest\n/ˈhɑːvɪst/\nn./v.\n收获；丰收时节\nliquid\n/ˈlɪkwɪd/\nn.\n液体",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The underlined word \"hesitated\" probably means _______",
+   "options": [
+    "introduced oneself",
+    "held out one's hand",
+    "showed uncertainty",
+    "showed dislikes"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "showed uncertainty",
+   "explanation": "Molly 词义推断与线索剖析：【文本定位】第二段“...a very short man appeared. As soon as he saw me, he held out\nhis hand. Not expecting this, I hesitated for a moment.”\n【解析】作者没料到对方会突然伸出手，因此迟疑/犹豫了一下（hesitated = showed uncertainty 表现出犹疑/不确定）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The writer was allowed to have the interview _______",
+   "options": [
+    "because he was not a human being",
+    "because he was a lucky journalist",
+    "but we don't know the reason",
+    "since the eccentric likes journalists"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "but we don't know the reason",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“I say 'lucky', because Ezra Pryme doesn't have much time for humans\nand he almost has no visitors.”\n【解析】文章仅提到作者有幸能够采访到这位几乎不接待访客的怪人，但并未说明 Ezra Pryme 为何同意接受采访，故选\nC。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Ezra Pryme is called eccentric for the following reasons EXCEPT _______",
+   "options": [
+    "he never sees any of his children",
+    "he has no time for humans",
+    "he has seldom had visitors",
+    "he decided to see the journalist"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "he decided to see the journalist",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段提到他称自己没时间陪人类（B）、从不见子孙（A）、几乎没有访客（C）。\n这些都是他被称为“怪人（eccentric）”的原因。而决定见记者（D）并不是他被称为怪人的原因。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "From the passage we may infer _______",
+   "options": [
+    "Ezra Pryme lives far away from people",
+    "Ezra Pryme keeps himself away from other people",
+    "the writer hesitated because he thought Ezra Pryme had some disease",
+    "the short man really has some illness"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Ezra Pryme keeps himself away from other people.",
+   "explanation": "Molly 推断理解剖析：【文本定位】第一段“...doesn't have much time for humans... never sees any of his children...\nthe only one who ever sees them.”\n【解析】从他独居大宅、不与子孙往来、藏品仅供自己观赏等细节，可推断出 Ezra Pryme 一直使自己与他人保持距离\n（keeps himself away from other people）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following most reflects the character of Ezra Pryme?",
+   "options": [
+    "He asked the servant to open the door for the guest.",
+    "The guest waited for a while before he appeared.",
+    "Nobody but he sees his collection.",
+    "He asked the guest to mind the steps."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Nobody but he sees his collection.",
+   "explanation": "Molly 性格特征归纳：【文本定位】第一段末句“He has the largest collection of Art Deco objects in the world, but he\nis the only one who ever sees them.”\n【解析】拥有世界最大的艺术藏品却绝不展示给任何人，最能体现他怪异、孤僻、自娱自乐的“怪人”性格。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Make it realistic.",
+    "It's OK to dream big.",
+    "One way to make this easier is to break a big goal into small steps.",
+    "Let's say your goal is to get fit.",
+    "So how do you stay motivated and on track with your goal?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "So how do you stay motivated and on track with your goal?",
+   "explanation": "Molly 逻辑衔接拆解：上文提到人们设定目标后常常失去动力、难以重新打起精神；后文“It all comes down to good\nplanning... Here's what you need to do:”，E选项抛出疑问“那么你该如何保持动力并紧跟目标呢？”，形成完美问答衔\n接。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Make it realistic.",
+    "It's OK to dream big.",
+    "One way to make this easier is to break a big goal into small steps.",
+    "Let's say your goal is to get fit.",
+    "So how do you stay motivated and on track with your goal?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "It's OK to dream big.",
+   "explanation": "Molly 逻辑衔接拆解：前文举例大目标如“想参加奥运会”，并指出大目标是人们最终想看到的成果；B选项“有远大梦想\n是没问题的”承接上文，后文再强调目标越大越需要付出努力。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Make it realistic.",
+    "It's OK to dream big.",
+    "One way to make this easier is to break a big goal into small steps.",
+    "Let's say your goal is to get fit.",
+    "So how do you stay motivated and on track with your goal?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "Let's say your goal is to get fit.",
+   "explanation": "Molly 逻辑衔接拆解：前句提到制定明确目标更容易，后句指出“That's pretty unclear（那相当模糊）”。D选项“假设\n你的目标是变得健康”给出了一个模糊目标的例子，与下文形成呼应。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Make it realistic.",
+    "It's OK to dream big.",
+    "One way to make this easier is to break a big goal into small steps.",
+    "Let's say your goal is to get fit.",
+    "So how do you stay motivated and on track with your goal?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Make it realistic.",
+   "explanation": "Molly 逻辑衔接拆解：后文阐述人们放弃目标往往是因为期望不切实际（expectations are unreasonable），并强调要理\n性看待（being realistic）。A项“让目标切合实际”作为段落小标题总领本段。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Make it realistic.",
+    "It's OK to dream big.",
+    "One way to make this easier is to break a big goal into small steps.",
+    "Let's say your goal is to get fit.",
+    "So how do you stay motivated and on track with your goal?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "One way to make this easier is to break a big goal into small steps.",
+   "explanation": "Molly 逻辑衔接拆解：本段小标题为“Break it down（分解目标）”，C选项“让这变得更容易的一个方法是将大目标分解\n为小步骤”与小标题和下文跑马拉松从2英里开始的例子完全一致。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "serious",
+    "wonderful",
+    "funny",
+    "exciting"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "funny",
+   "explanation": "语境对比：It's funny now but it wasn't at that time.（现在回想起来很好笑，但当时可不\n是）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cake",
+    "newspaper",
+    "magazine",
+    "bag"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "newspaper",
+   "explanation": "线索复现：呼应后文“put the newspaper and chocolate on the table”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "chairs",
+    "tables",
+    "benches",
+    "windows"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "benches",
+   "explanation": "词义搭配：咖啡厅里带有长凳/长椅（long benches to sit at）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "order",
+    "find",
+    "keep",
+    "take"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "keep",
+   "explanation": "固定搭配：keep a place 意为“占座/占个位置”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "wild-looked",
+    "wild-looking",
+    "good-looked",
+    "good-looking"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "wild-looking",
+   "explanation": "复合形容词：wild-looking 意为“长相狂野的/野性的”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "red",
+    "black",
+    "brown",
+    "white"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "red",
+   "explanation": "线索复现：呼应文章后半句“My face went red as red as his hair”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "interest",
+    "surprise",
+    "frighten",
+    "hurt"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "surprise",
+   "explanation": "心理描写：What did surprise me...（真正让我惊讶的是他吃我的巧克力）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "eagerly",
+    "really",
+    "closely",
+    "shyly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "closely",
+   "explanation": "动作描写：男孩仔细地/紧盯着（closely）看着作者。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "believe",
+    "bear",
+    "notice",
+    "stop"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "bear",
+   "explanation": "固定表达：could hardly bear it（简直无法忍受）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "last",
+    "big",
+    "single",
+    "third"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "third",
+   "explanation": "逻辑递进：前文拿了一块，又拿了一块，当他拿第三块（third piece）时。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "angry",
+    "angrily",
+    "happy",
+    "pleased"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "angry",
+   "explanation": "心理递进：此时感到比恼火更加“愤怒（angry）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "agreed",
+    "promised",
+    "stared",
+    "followed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "stared",
+   "explanation": "固定搭配：stared at me（大家全都盯着我看）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "better",
+    "worse",
+    "later",
+    "easier"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "worse",
+   "explanation": "语境递进：但当喝完咖啡准备离开时，情况变得更加糟糕（worse）。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "wondered",
+    "realized",
+    "decided",
+    "recognized"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "realized",
+   "explanation": "心理描写：当作者“意识到了（realized）”自己犯了错时，脸变得像男孩头发一样红。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "tasted",
+    "split",
+    "tied",
+    "unopened"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "unopened",
+   "explanation": "事实还原：作者自己的巧克力原封不动地（unopened）躺在报纸下面。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "_______ (become) a journalist, the first step is to receive education.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "To become",
+   "explanation": "Molly 考点拆解：考查非谓语动词。动词不定式短语在句首作目的状语（为了成为一名记者），注意首字母大写。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Education is _______ necessary stepping stone...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "Molly 考点拆解：考查冠词。stepping stone（垫脚石/一块敲门砖）为可数名词单数，且 necessary 以辅音音素开头，故\n用不定冠词 a。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Also some schools _______ (assist) you when you search for journalism jobs.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "assist / will assist",
+   "explanation": "Molly 考点拆解：考查谓语动词时态。主语 some schools 为复数，陈述客观事实可用一般现在时（assist），或表达将来\n可能发生的帮助用一般将来时（will assist）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "..._______ is a good idea to get as much hands-on experience as you can.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "it",
+   "explanation": "Molly 考点拆解：考查形式主语。真正的主语是后置的动词不定式短语 to get as much..., 句首必须用代词 it 作形式主语\n（It is a good idea to do sth.）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "This means _______ (work) on your school's newspaper...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "working",
+   "explanation": "Molly 考点拆解：考查非谓语动词。mean doing sth. 意为“意味着做某事”（主语通常为抽象事物）；而 mean to do\nsth. 意为“打算做某事”。此处指积累实践经验意味着在校园报社工作，故用 working。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Internships can be _______ (value) experience...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "valuable",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰名词 experience 需用形容词，名词 value 转化为形容词 valuable（有价值的）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Leave a good _______ (impress) on others.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "impression",
+   "explanation": "Molly 考点拆解：考查固定短语与词性转换。leave a good impression on sb. 意为“给某人留下好印象”，将动词\nimpress 转为名词 impression。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Communicate _______ (effect) with other people.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "effectively",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 communicate 需用副词，形容词 effective 转为副词 effectively（有效地）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...the ability to find a good story quickly is important _______ well.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "as",
+   "explanation": "Molly 考点拆解：考查固定短语。as well 意为“也/同样”，常用于句末。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...determine _______ becoming a journalist is the career path you want...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "whether / if",
+   "explanation": "Molly 考点拆解：考查宾语从句连接词。determine 后接宾语从句，表达“确定成为记者是否（whether/if）是你想走的发\n展道路”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "46.假定你是李华，上周六你去当地图书馆做志愿者，并把这件事情分享给你在英国的朋友\nPeter，请写一封信给他。内容包括三点：\n（1）工作时间：从早上10点到下午3点；\n（2）工作内容：整理图书，给读者提供帮助；\n（3）收获，有成就感。\n注意\n（1）词数90左右；\n（2）开头和结尾已经给出，不计人词数；\n（3）可以适当增加细节，以使行文连贯。\nDear Peter,\nYours sincerely,\nLi Hua\n-5-",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "Molly 写作三步拆解法：\n1. 审题与结构：体裁为应用文（书信）。收件人为 Peter。需包含三个核心要点：① 工作时间（早上10点至下午3点）；②\n工作内容（整理图书、帮助读者）；③ 个人收获（感到有成就感）。\n2. 高分词汇储备：volunteer experience（志愿者经历）, organize books（整理图书）, offer assistance to（给……提供\n帮助）, gain a strong sense of achievement（获得强烈的成就感）。\n3. 格式注意：严格保留 Dear Peter 与 Yours sincerely, Li Hua 的书信首尾格式，正文各段首行缩进两格。\n🏆 Molly 独家满分示范范文\nDear Peter,\nI am write to share a meaningful volunteer experience I had last Saturday at our local library.\nMy service lasted from 10:00 a.m. to 3:00 p.m.. During those hours, I was mainly responsible for organizing books and\nreturning them to their proper shelves. In addition, I offered assistance to readers who had trouble finding the books they\nneeded.\n【亮点句型与高级替换】\n1. My service lasted from 10:00 a.m. to 3:00 p.m.. （使用 last 动词地道表达持续时间）。\n2. ...was mainly responsible for organizing books... （be responsible for 结构比简单的 I organized 更具规范书面语色彩）。\n3. ...gained a strong sense of achievement...\nThough I felt a bit tired afterwards, I gained a strong sense of achievement from helping others. It was truly a rewarding\nday for me. What did you do last weekend?\nYours sincerely,\nLi Hua\n（精准表达“获得强烈的成就感”）。\n📋 学考/春考评分细则逐项对照：\n内容要点（8分）\n涵盖工作时间（10am-3pm）、工作内容（整理图书/帮助读者）、收获（成就感），要点齐\n全。\n语法与词汇（10分）\n准确使用 be responsible for, offer assistance to, sense of achievement 等高级词汇与短语。\n篇章结构（5分）\n遵循标准书信格式，正文三段式结构，逻辑连贯，段落均缩进两格。\n卷面与字数（2分）\n正文词数约95字，符合要求，书写工整。",
+   "title": "图书馆志愿者经验分享信解析与高分范文",
+   "topic": "writing",
+   "score": 25
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
