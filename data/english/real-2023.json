@@ -1,0 +1,1046 @@
+{
+ "id": "english-real-2023",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2023,
+ "kind": "real",
+ "title": "2023年 广东学考英语真题",
+ "shortTitle": "2023年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "A new interactive ( tr.jfj) map shows which parts of the world havc bcen hit hardest by climate change. The map. called ClimateEX, allows users to sce how global warming ( 全球 变暖爱 inilucnces temperature and rainfall across the Earth. The map shows, in the UK arcas of eastern Scotland have been imnost influenced by climate change. In the Us, the west coast has seen a rise in temperature and loss of raintall. The map also shows that over the next 50 yeurs parts of Wales and northeast England will see big changes to their climate. Developcc by u scicntist at the University of Cincinnati, the map uses So years of public climatc data fromn so.ooo international weather stations around the Larth. It shows not only how the climatc has changed. but also what will possibly happen by the year 2070. According to the map, over the next 5 ycars Central America will be subject to terrible heat and rainfall. Papua New Guinca, southeastern China the west coast ofthe US. Greenland and the Arctic arc also casily intluenced. most importantly for sca level changc. ClimateX can also help users search for places where climate change may lead to cxtremc phenomena (现象） in the future.The user simply touches the place where storms are frequent at present on the map und then ClimateEX will show all the places where storms are likely to happen in 50 years."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Anger is u naturaul feeling that everyone cxperiences in life. Some researchers believe the first sound a baby nakes when born could be a sign of anger. Anger may be the first feeling we have and respond to. It's in many cases a perfectly healthy feeling. Anger can cause pcople to make very positive changes in their lives. Sometimes we have to be angry at injusticc (公 il), at wrong doings, or cven at nature, before we can do what needs to be done to correct wrongs or make things beter. But of course, that is not how we usually think of anger. Most people think of anger as a feeling we must keep under control. Children are sometimes sent to their rooms or punished for expressing anger in an uncontrolled way. Parents tell a child to control himself when the child shows unger. We may be angry with friends or at work. but we know it is not right to show it. Very early in life, wc lcarn that anger is soinething that must be controlled. We learn this for a good rcason. Uncontrolled anger can lead to fights, car accidents, bad relationships with others. unacceptable social behavior, und many other problens. However. many cxpcrts say that if one suppresses his anger, he may suffer scrious mcntal and physical health problems. So what can we do to understand and calm this feeling? One solution is to talk about it with someone we trust. for example. a good friend. We can also try to walk away from a situation that causes anger+ ask a doctor for advice. or just cxcrcise more in our daily life. And of course we may have many other methods. Whatever solution we choose, as long as we ere trying to fini the solution to the problem. we have alrcady taken thc first step in the right direction."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "City life is cool; but is country life cooler? The answer is yes. As cities grow ever bigyer. lots of pcople would like to leave their city and live in the countryside. __16__ Cities like Liverpcol and Glasgow have lost about 3o% of thcir population in 30 years. But Britain's population is still growing. I7 They are moving to the countryside. The English countryside lias a classic image. People imagine that life in the countryside is slow and calm: that people have more space and most houses have gardens: that therc are no traffic jams, no pollution+ nd no crinmc.     __18__ Since more people in Britain want to live in the countryside. it is causing problems in some rural arezrs. People live in the countryside and work in the city. 19_ Of course they don't use buses (they are too slow) or trains (they don't stop in the countryside): they use cars. Little villages now have traffic problens in the morning, just like big cities! What's morc. although many people live in the countryside, they want to use supermarkets and good fast roads... But they do not want to see the crowds to and from such supermarkets or hear the noise of the roads. 2o There is not cnough to do. Tlere are not enough activitics or cxcitements."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "One day, a small boy nancd Johny was walking to school. Suddcnly he heard a 2l- in the tall grass along the side of the road. He 22- to sec what it was. He pushed thc grass apart and there he saw a grcen froy23 hin.And to his great24_, the froy bcgan to speak.It asked Johnny fora 25 so that it could turn back into a beautiful princess （公 3. After 26- for a while, Johnny put the frog into his pockct and continuced to go to his .-27. He thought that he couldn't do anything with a princess but a talking frog was so _28 Whcn hc arrivec at school, he showed his new29. to his friends. Johnny tol them 30that thc froy could talk. But no matter how hard thc boys tried+ the frogjust wouldn't 31. After all the other boys lefi, Johruny asked the frog why it had 32_ that way. The frog explained that it 33 wanted to be turned back into princess by a kiss. Then Johnny had to kiss the frog, buit to his anger. 34 happencd. \"I did as you said, but you're still a frog, \" Johnny said. The frog, having made fun of Johnny. -35 loud, jumped out of his hands und went away."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "When you go to rcstaurants in different parts of the world. it's inmportant to know thc tright and wrong things -36- cdo). For example, in some parts of the world, it's OK to make a lot of noise in a restaurant. In fact, if a restaurant there isn't --37_ (noise) and lively. you may think there's something wrong with it. In sone other parts of the world, however, restaurants are quiet places. If a table is too loud, other pcople in the restaurant might.38_(strong )complain to the owner of thc rcstaurant. How to pay the bill isalso different from country-.39- country.In somecountrics, onepcrson usually.-_4opay)foreverybody.In other countries, 41 friends eat together, they usually share the bill. This -42-(call) \"going Dutch\". Also, they usually leave a tip for the waiter.They tip between 15% nd 20% of the bill, depending on 43 good thc service is. Different countries have different -44 (custom). whcn you travel to another country, please tollow what 45 (it)peopledo."
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Thanks for giving me a ride to school.",
+   "options": [
+    "Youl arc welconuc",
+    "That's a good idea",
+    "Don't worry",
+    "Youl are so nice"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "You are welcome",
+   "explanation": "Molly 老师考点剖析：本题考查日常交际中的“致谢与应答”。对方表达感谢“Thanks for giving me a ride...”（谢谢你\n搭我一程去学校），标准礼貌应答为“You are welcome”（不客气/不用谢）。\n【句意翻译】— 谢谢你顺路开车送我上学。 — 不客气。\n【干扰项拆解】B. That's a good idea（好主意）；C. Don't worry（别担心）；D. You are so nice（你人真好）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— _______",
+   "options": [
+    "What's the datc tolay",
+    "How much is your watch",
+    "what time is it now",
+    "How many watches do you have"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "What time is it now",
+   "explanation": "Molly 老师考点剖析：本题考查对“询问时间”的交际表达。根据回答“My watch reads nine（我的表显示九点了）”可\n知，问句应为询问具体时间的“What time is it now”（现在几点了？）。\n【句意翻译】— 现在几点了？ — 我的手表显示九点。\n【干扰项拆解】A. What's the date today（今天几号？）；B. How much is your watch（你的手表多少钱？）；D. How\nmany watches do you have（你有多少块手表？）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Would you like to come to our party tonight?",
+   "options": [
+    "I'm sorry",
+    "I'd love to",
+    "That's all right",
+    "Come on"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "I'd love to",
+   "explanation": "Molly 老师考点剖析：本题考查对“邀请”的接受表达。对方用“Would you like to...?”发出邀请，接受邀请并表达乐意\n前往的标准口语用语为“I'd love to”（我很乐意去）。\n【句意翻译】— 今晚你想来参加我们的派对吗？ — 我非常乐意。 — 太好了。\n【干扰项拆解】A. I'm sorry（对不起）；C. That's all right（没关系）；D. Come on（快点/算了吧）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— What do you think of the movie?",
+   "options": [
+    "it's grcat",
+    "it's possible",
+    "it's terrible",
+    "it's ordinary"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "it's great",
+   "explanation": "Molly 老师考点剖析：本题考查对“电影评价”的观点表达。前句明确提到“I like it”（我很喜欢），因此对电影的评价必\n须是积极正面的，“it's great”（它非常棒）符合逻辑。\n【句意翻译】— 你觉得这部电影怎么样？ — 我很喜欢，我觉得它棒极了。\n【干扰项拆解】B. it's possible（这是可能的）；C. it's terrible（太糟糕了）；D. it's ordinary（平淡无奇）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "— Sorry I was not able to help.",
+   "options": [
+    "It just depends",
+    "It's my plcasure",
+    "Not in the least",
+    "Thank you all the same"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Thank you all the same",
+   "explanation": "Molly 老师考点剖析：本题考查对方未成功提供帮助时的礼貌回应。对方表示抱歉没能帮上忙（was not able to help），\n得体且有修养的回应是“Thank you all the same”（无论如何还是谢谢你）。\n【句意翻译】— 抱歉我没能帮上忙。 — 无论如何还是要谢谢你。\n【干扰项拆解】A. It just depends（视情况而定）；B. It's my pleasure（不客气/我的荣幸）；C. Not in the least（一点也\n不）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "A rise in temperature and loss of rainfall have happened in _______",
+   "options": [
+    "the US",
+    "Chin",
+    "Papua New Guinca",
+    "the UK"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "the US",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段第2句“In the US, the west coast has seen a rise in temperature and loss\nof rainfall.”\n【解析】细节理解题，地图显示在美国（the US）西海岸出现了气温上升和降雨减少的现象。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The map tells the climate change in the future by _______",
+   "options": [
+    "sclting up wcaher sations",
+    "recording rainfall",
+    "mcasuring the scu levels",
+    "using past clinate data"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "using past climate data",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段第1句“...uses 50 years of public climate data from 50,000 international\nweather stations...”及第2句“...shows not only how... but also what will possibly happen by the year 2070.”\n【解析】地图是通过利用过去50年的气候数据（using past climate data）来预测未来的气候变化。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The underlined phrase \"be subject to\" in Paragraph 4 is closest in meaning to _______",
+   "options": [
+    "cause",
+    "suffer",
+    "avoid",
+    "change"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "suffer",
+   "explanation": "Molly 词义推断与线索剖析：【文本定位】第四段“...Central America will be subject to terrible heat and rainfall.”\n【解析】短语 be subject to 意为“遭受/受到……的深刻影响”，与 suffer（遭受/承受）意思最为接近。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the last paragraph, the map can _______",
+   "options": [
+    "rcluce the inhucnccs of climatc change",
+    "change the climates of different countrics",
+    "slow whcre cxtrenmc climates wil happen",
+    "suggest how people cdeal with climate change"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "show where extreme climates will happen",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第五段末句“...ClimateX will show all the places where storms are likely to\nhappen in 50 years.”\n【解析】地图的功能在于能向用户展示未来极端天气/极端气候可能发生的区域（show where extreme climates will\nhappen）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the best title for the passage?",
+   "options": [
+    "Incrcasing Rainfall",
+    "An Amazing Map",
+    "AMap ofthc World",
+    "Changeable Climatc"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "An Amazing Map",
+   "explanation": "Molly 全文主旨归纳：全文围绕一款能预测全球气候变化的交互式地图 ClimateX 的功能、数据来源和应用展开，最佳标题\n为“一张令人惊叹的地图（An Amazing Map）”。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\ninteractive\n/ˌɪntərˈæktɪv/\nadj.\n交互式的；相互作用的\nrainfall\n/ˈreɪnfɔːl/\nn.\n降雨量\nbe subject to\n/bi səbˈdʒekt tu/\n短语\n遭受；容易受到……影响\nphenomenon\n/fəˈnɒmɪnən/\nn.\n现象（复数为 phenomena）\nfrequent\n/ˈfriːkwənt/\nadj.\n频繁的；常见的",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to Paragraph 1, anger can _______",
+   "options": [
+    "lcad to justice",
+    "keep us hcalthy",
+    "help us tell right from wrong",
+    "help us make things better"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "help us make things better",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段第5-6句“Anger can cause people to make very positive changes...\nbefore we can do what needs to be done to correct wrongs or make things better.”\n【解析】第一段指出愤怒有时能促使人们纠正错误或把事情改善得更好（help us make things better）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does Paragraph 2 mainly tell us?",
+   "options": [
+    "We are taught to control anger.",
+    "Anger appears early in life.",
+    "We shouldin't get ungry at work.",
+    "Angry children should be punishcd."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "We are taught to control anger.",
+   "explanation": "Molly 段落主旨剖析：【文本定位】第二段“...keep under control. Children are sometimes sent to their rooms...\nParents tell a child to control himself... learn that anger is something that must be controlled.”\n【解析】第二段通过父母教育孩子的例子，主要讲述人们从小就被教育要控制愤怒（We are taught to control anger）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The underlined word \"suppresses\" in Paragraph 3 is closest in meaning to _______",
+   "options": [
+    "holds in",
+    "takes in",
+    "expresses",
+    "understands"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "holds in",
+   "explanation": "Molly 词义推断与线索剖析：【文本定位】第三段“...if one suppresses his anger, he may suffer serious mental and\nphysical health problems.”\n【解析】结合上下文，过于“压抑/憋着”怒火（suppresses = holds in）会导致严重的个人身心健康问题。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following can help deal with anger?",
+   "options": [
+    "Excellent physical health.",
+    "A talk with a close friend.",
+    "Some exereiscs given by teachers.",
+    "A good relationship with othcrs."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "A talk with a close friend.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段第1句“One solution is to talk about it with someone we trust, for\nexample, a good friend.”\n【解析】细节理解题，文中明确提出的解决愤怒的方法之一就是与信任的好朋友倾诉交流（A talk with a close friend）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the author think of anger?",
+   "options": [
+    "Anger shown by children is unacceptabie.",
+    "Angcr leads to deadly mcntal and physicaf illnesses.",
+    "Anger can be a healthy teeling and nced be treated properly.",
+    "Anger builds up relationships with our friends or workmates."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Anger can be a healthy feeling and need be treated properly.",
+   "explanation": "Molly 作者态度归纳：作者在第一段提到“Anger is in many cases a perfectly healthy feeling”，同时在尾段提出应对和\n化解愤怒的科学建议，说明作者认为愤怒可以是健康的情感，但需要妥善处理（need be treated properly）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Whcre are the pcople going?",
+    "In some places. this is true: but in others it is not.",
+    "So they travel long disluncus cuch day lo go to work.",
+    "Ihc population of British cities has bcen falling for ycars.",
+    "Besides. lots of young pcoplc say that life in the countryside is boring"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "The population of British cities has been falling for years.",
+   "explanation": "Molly 逻辑衔接拆解：前文提到很多人想离开城市搬去乡村；D项“英国城市的资源与人口多年来一直在下降”承接上文，\n且与后文“利物浦和格拉斯哥30年间流失了30%人口”形成因果与数据支撑。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Whcre are the pcople going?",
+    "In some places. this is true: but in others it is not.",
+    "So they travel long disluncus cuch day lo go to work.",
+    "Ihc population of British cities has bcen falling for ycars.",
+    "Besides. lots of young pcoplc say that life in the countryside is boring"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Where are the people going?",
+   "explanation": "Molly 逻辑衔接拆解：前句提到英国总体人口仍在增长，A项抛出疑问“那么人们都去哪儿了呢？”，后句“They are\nmoving to the countryside（他们搬去了乡村）”形成完美问答答复。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Whcre are the pcople going?",
+    "In some places. this is true: but in others it is not.",
+    "So they travel long disluncus cuch day lo go to work.",
+    "Ihc population of British cities has bcen falling for ycars.",
+    "Besides. lots of young pcoplc say that life in the countryside is boring"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "In some places, this is true but in others it is not.",
+   "explanation": "Molly 逻辑衔接拆解：前文描述了人们对乡村生活美好从容的理想想象；B项“在某些地方确实如此，但在其他地方却并非\n如此”进行转折，引出下文乡村带来的现实交通和设施问题。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Whcre are the pcople going?",
+    "In some places. this is true: but in others it is not.",
+    "So they travel long disluncus cuch day lo go to work.",
+    "Ihc population of British cities has bcen falling for ycars.",
+    "Besides. lots of young pcoplc say that life in the countryside is boring"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "So they travel long distances each day to go to work.",
+   "explanation": "Molly 逻辑衔接拆解：前句说明人们住在乡村但在城市工作；C项“因此他们每天长途跋涉去上班”是自然引出的结果，后\n文补充他们驾驶私家车导致拥堵。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Whcre are the pcople going?",
+    "In some places. this is true: but in others it is not.",
+    "So they travel long disluncus cuch day lo go to work.",
+    "Ihc population of British cities has bcen falling for ycars.",
+    "Besides. lots of young pcoplc say that life in the countryside is boring"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Besides, lots of young people say that life in the countryside is boring.",
+   "explanation": "Molly 逻辑衔接拆解：后文提到“没有足够的事可做，缺乏活动和刺激”，E项“此外，许多年轻人都说乡村生活非常无\n聊”完美总领后文的缺乏娱乐现象。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "secrct",
+    "sound",
+    "song",
+    "speech"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "sound",
+   "explanation": "语境搭配：hear a sound 意为听到草丛里传来“声音”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pretended",
+    "agreed",
+    "stopped",
+    "expected"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "stopped",
+   "explanation": "动作描写：Johnny 停下脚步（stopped）去看发生了什么。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "lookingat",
+    "marching to",
+    "shouting at",
+    "flying to"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "looking at",
+   "explanation": "动作描写：看到一只绿色的青蛙正在“看着（looking at）”他。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "anxiety",
+    "disappointment",
+    "relief",
+    "surprise"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "surprise",
+   "explanation": "固定搭配：to one's great surprise 意为“令他大为吃惊的是”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "hug",
+    "kiss",
+    "smile",
+    "touch"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "kiss",
+   "explanation": "逻辑复现：呼应后文青蛙索要“亲吻（kiss）”以变回公主。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "sleeping",
+    "scarching",
+    "hesitating",
+    "feeding"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "hesitating",
+   "explanation": "心理描写：Johnny“犹豫（hesitating）”了一会儿后把青蛙放口袋里。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "school",
+    "house",
+    "friend's",
+    "teacher's"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "school",
+   "explanation": "线索复现：首句提到 walking to school，故继续去“学校（school）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "boring",
+    "horriblc",
+    "lucky",
+    "umazing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "amazing",
+   "explanation": "心理描写：比起公主，会说话的青蛙显得太“神奇/好玩了（amazing）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "classmate",
+    "pel",
+    "brother",
+    "insect"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "pet",
+   "explanation": "名词指代：把青蛙作为他的新“宠物（pet）”展示给朋友看。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "slowly",
+    "doubt fully",
+    "safly",
+    "excitedly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "excitedly",
+   "explanation": "副词修饰：Johnny“兴奋地（excitedly）”告诉大家青蛙会说话。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "jump",
+    "play",
+    "talk",
+    "cry"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "talk",
+   "explanation": "线索复现：无论小伙伴怎么试，青蛙就是不肯“说话（talk）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "thought",
+    "behwed",
+    "lied",
+    "moved"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "behaved",
+   "explanation": "动词辨析：询问青蛙为什么刚才要那样“表现/举止（behaved）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "just",
+    "even",
+    "already",
+    "almost"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "just",
+   "explanation": "副词辨析：青蛙解释它“只是（just）”想通过亲吻变回公主。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "nothing",
+    "cverything",
+    "something",
+    ". anything"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "nothing",
+   "explanation": "事实转折：Johnny 亲了青蛙，但令他生气的“什么也没发生（nothing happened）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "answered",
+    "shouted",
+    "coughed",
+    "laughed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "laughed",
+   "explanation": "动作升华：捉弄了 Johnny 的青蛙大声“嘲笑（laughed）”后跳走了。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...important to know the right and wrong things _______ (do).",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to do",
+   "explanation": "Molly 考点拆解：考查非谓语动词。动词不定式短语 to do 作后置定语，修饰名词 things（要做的正确和错误的事）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "In fact, if a restaurant there isn't _______ (noise) and lively...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "noisy",
+   "explanation": "Molly 考点拆解：考查词性转换。与并列形容词 lively 保持一致，系动词 is 后需用形容词 noisy（热闹的/喧闹的）作表语。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...other people in the restaurant might _______ (strong) complain...",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "strongly",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 complain 需用副词，形容词 strong 转为副词 strongly（强烈地）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "How to pay the bill is also different from country _______ country.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "Molly 考点拆解：考查介词/固定短语。from country to country 意为“因国家而异/国与国之间不同”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "In some countries, one person usually _______ (pay) for everybody.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "pays",
+   "explanation": "Molly 考点拆解：考查谓语动词时态与主谓一致。描述一般事实用一般现在时，主语 one person 为单数，动词填 pays。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "In other countries, _______ friends eat together, they usually share the bill.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "when / if",
+   "explanation": "Molly 考点拆解：考查状语从句连接词。表达“当（when）朋友聚餐时”或“如果（if）朋友一起吃饭”，引导时间或条\n件状语从句。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "This _______ (call) \"going Dutch\".",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "is called",
+   "explanation": "Molly 考点拆解：考查被动语态。主语 This 与 call 之间为被动关系（这被称为“AA制”），陈述现状用一般现在时的被动\n语态 is called。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...depending on _______ good the service is.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "how",
+   "explanation": "Molly 考点拆解：考查宾语从句连接词。depending on 后接宾语从句，“how + 形容词（good）”表达“服务有多\n好”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "Different countries have different _______ (custom).",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "customs",
+   "explanation": "Molly 考点拆解：考查名词复数。different 后接可数名词复数，custom 的复数形式为 customs（风俗/习惯）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "...please follow what _______ (it) people do.",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "its",
+   "explanation": "Molly 考点拆解：考查代词。修饰名词 people 需用人称代词 it 的形容词性物主代词 its（它的/当地的）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "46.假定你是李华。请给外教David写封邮件，邀请他参加在学校操场举办的“英谱之\n夜”新动活动时间为下周止晚六点到八点\n内容包括：（1）时间和地点：\n（2）活动内容：演唱歌曲、朗诵诗歌和表演话剧：\n（3）希望对方能参川\n注意：1．词数90在：\n2．开头利结尾己经给出，不计入词数：\n3，可以适当增加纠节，并将开头和结尾抄与在管题卡上，以使行文连赞\nDeauDavid.\nYolJ's,\nLiHuel",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "Molly 写作三步拆解法：\n1. 审题与结构：应用文（邀请信邮件）。收件人为外教 David。三个核心要点：① 时间与地点（下周五晚6:00-8:00，学校\n操场）；② 活动内容（演唱歌曲、朗诵诗歌、表演话剧）；③ 诚挚表达邀请与期待。\n2. 高分词汇储备：English Night（英语之夜）, school playground（学校操场）, recite poems（朗诵诗歌）, perform\nshort plays（表演短剧/话剧）, presence（出席/光临）。\n3. 格式规范：严格按照 Dear David 开头，Yours, Li Hua 结尾，正文三个段落均首行缩进两格。\n🏆 Molly 独家满分示范范文\nDear David,\nI am writing on behalf of our school to sincerely invite you to attend our upcoming \"English Night\" activity.\nThe event is scheduled to take place on the school playground next Friday, from 6:00 p.m. to 8:00 p.m.. During the event,\nstudents will present a series of wonderful performances, including singing popular English songs, reciting classic poems, and\nperforming engaging short plays.\n【亮点句型与高级替换】\n1. I am writing on behalf of our school to... （用 on behalf of 代表学校发出邀请，展现正式与礼貌）。\n2. The event is scheduled to take place... （is scheduled to 比简单的 will be 更加规范地道）。\n3. We would be deeply honored by your presence. （用 presence 代替 come，\nWe would be deeply honored by your presence. We eagerly look forward to enjoying this memorable evening with you!\nYours,\nLi Hua\n极大丰富书面表达的典雅感）。\n📋 学考/春考评分细则逐项对照：\n内容要点（8分）\n涵盖时间地点（下周五6-8点操场）、三大活动内容（歌曲、诗歌、话剧）、表达诚挚邀请，要\n点齐全。\n语法与词汇（10分）\n准确运用 on behalf of, is scheduled to, recite poems, honor by your presence 等高级词汇与\n地道表达。\n篇章结构（5分）\n标准邮件结构，开篇点明目的-介绍细节-表达期待，段落逻辑清晰，正文首行均缩进两格。\n卷面与字数（2分）\n正文词数约95字，卷面工整规范。",
+   "title": "“英语之夜（English Night）”外教邀请信解析与高分范文",
+   "topic": "writing",
+   "score": 25
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
