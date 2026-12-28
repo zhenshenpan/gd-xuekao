@@ -1,0 +1,1036 @@
+{
+ "id": "english-real-2021",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2021,
+ "kind": "real",
+ "title": "2021年 广东学考英语真题",
+ "shortTitle": "2021年真题",
+ "duration": 90,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "One Saturday, Mary and l were playing with a ball and suddenly the ball went into a big man’s house. We went to his house and asked him if he could let us in to get our ball. He said, “No.” We felt helpless. Then I had an idea. There was a water tank（水箱）behind the man’s house. I looked at it and told Mary that we could climb onto the water tank and jump over the wall. Mary agreed, but we were both wearing skirts. So we decided to get our ball the next day. The next morning Mary and I went to the water tank very early. We were both wearing shorts. Mary first climbed down into the man's house by herself and I followed her. We looked for the ball and found it under a bed. Along with the ball were some gold bars! Ina rush, we climbed back with the ball. When we reached Mary’s house, the TV was on. It was news time. We couldn’t believe our ears when we heard that 20 gold bars were stolen from a gold shop. They showed a picture of the gold bars which were exactly the same as the ones we had seen under the big man’s bed. We rushed to tell Mary’s mother about the gold bars and she called the police immediately. The police came at once and caught the man. They found the gold bars in his house. Several days later a police officer came and said, “Thank you children for helping us catch the thief. Here is the reward for you.” We opened the gift box and were greatly surprised. There were some detective（侦探的） storybooks."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "In many families today, both the mother and the father have jobs outside the home. This can make it difficult to take care of the children. To help, some companies are changing the work rules. These companies are trying to be more family-friendly. What are companies doing to become family-friendly? Many companies are allowing their employees（雇员）to work flexible（灵活的）hours. With flexible hours, people can work full time, but they don’t have to work to a nine-to-five schedule. Some employees choose to come early and leave early. Some employees choose to work ten hours one day and six hours the next. Most companies sat that flexible hours increase productivity. In the United States, about one-third of full-time employees have flexible works schedules. Family-friendly companies also allow two employees to share one job. Each employee does half the job and gets half the salary. In the United States, 27% of the companies offer some kind of job sharing. Many family-friendly companies also give paid leave to both parents when a baby is born. In many countries, employers have to give female workers time off before and after the birth of a child. In the United States, for example, female employees get 12 weeks of unpaid time off. New mothers can stay at home, but they don’t get their salary. In some countries, employers have to give all workers paid leave for the birth of their child. In Finland, for example, both male and female employees get paid leave. Women get 105 days of paid leave and men get 42. The way people work is changing. For many people, that is a good thing."
+  },
+  "readC": {
+   "id": "readC",
+   "label": "C",
+   "text": "Modern inventions have greatly increased people’s love of speed. Motor cars cover a hundred miles in a little more than one hour, aircraft cross the world within a day, while computers operate at lightning speed. Indeed, this love of speed seems never-ending. Every year we produce motor cars which go even faster and each new computer is said to save precious seconds in handling tasks. All this save time, but at a price. When we lose or gain half a day in speeding across the world in a airplane, our bodies tell us so. We get the uncomfortable feeling known as jet lag（时差 反应）: our bodies feel that they have been left behind in another time zone. Again, spending too much time in front of computers results in eye pain or finger pain. Mobile phones also have their dangers, according to some scientists. Too much use may do harm to our brains, a bad result we do not like to think about. What do we do with the time we have saved then? Certainly not relax. We are so used to constant（连续不断的）activities that we find it difficult to sit and do nothing or even just one thing at a time. Perhaps the days are long gone when we might listen quietly to a story on the radio, letting imagination take us into another world. Modern inventions have brought us great benefits, but at the same time, we have lost a lot of fun as human beings. There was a time when some people’s lives were devoted simply to the farming of the land or the care of cattle. Their lives went on at a much slower speed, and in a familiar pattern. We might admire a way of life like this, yet such a lifestyle will be just a dream for us nowadays. Modern technology has changed everything."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Once there was a small boy named Bob. He came from a ___21___ family, struggling with life every day. One day, he was crossing the forest carrying some ___22___. He saw an old man who was very ___23___. Bob wanted to give the old man some food, but he did not have any. So he ___24___ walking. A few minutes later, he saw a deer who was very thirsty. He was eager to ___25___ him, but he did not have water. So he went on his way ahead. Then he saw a man who wanted to make a ___26___ to keep warm, but he did not have wood. Bob ___27___ some wood to him. In return, he gave Bob some food and water. Then Bob went back to help the old man and the deer, who were very ___28___. One day Bob fell down from the ___29___. He couldn’t move because he was ___30___ but no one was there to help him ___31___, the old man whom he had helped before saw him. He quickly came and pulled him up the hill. Bob had many ___32___ on his legs. The deer whom Bob had helped saw them and ___33___ to the forest and brought some herbs（草药）. Soon Bob ___34___. All of them were very ___35___ that they could help each other."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Peter lived in a village. He was always upset and treated others ___36___ (bad). He enjoyed himself by making other ___37___ (villager) unhappy. So the whole village avoided ___38___ (he) as much as they could. On the day when he turned eighty, ___39___ unusual thing happened. Everyone ___40___ (hear) the words “Peter looks happy today. Instead of ___41___ (say) something bad, he smiles to everyone he meets.” When the whole village got together, Peter ___42___ (ask) why. He answered, “I’d been running after ‘my happiness’ ___43___ eighty years, but it was ___44___ (use). And then I decided to live without it and just enjoy life. That’s the reason ___45___ I’m happy now.”"
+  }
+ },
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—Haven’t seen you for ages. ________? —Pretty good. Everything goes well.",
+   "options": [
+    "What are you doing",
+    "How old are you",
+    "What’s wrong",
+    "How’s it going"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "How's it going",
+   "explanation": "Molly 老师考点剖析：本题考查日常见面问候语。前句“好久没见你了”，根据答语“Pretty good. Everything goes well\n（挺好的，一切顺利）”可知，问句应为询问近况的“How's it going?”（近来可好/近况如何？）。\n【句意翻译】— 好久没见你了，最近怎么样？ — 挺好的，一切顺利。\n【干扰项拆解】A. What are you doing（你在做什么？）；B. How old are you（你多大了？）；C. What's wrong（怎么了/有\n什么不对劲？）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—So kind of you to drive me home. —________.",
+   "options": [
+    "You are right",
+    "Never mind",
+    "My pleasure",
+    "Of course"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "My pleasure",
+   "explanation": "Molly 老师考点剖析：本题考查对“致谢”的礼貌应答。对方称赞“你开车送我回家真是太好了”，礼貌回答用“My\npleasure”（别客气/我的荣幸）。\n【句意翻译】— 你开车送我回家真是太好了。 — 乐意效劳/别客气。\n【干扰项拆解】A. You are right（你说得对）；B. Never mind（没关系/别放在心上）；D. Of course（当然）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—________? —I am from New York City but I live in Washington D.C. now.",
+   "options": [
+    "Where are you from",
+    "Where have you been",
+    "What is your address",
+    "What are you doing here"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Where are you from",
+   "explanation": "Molly 老师考点剖析：本题考查“询问籍贯/来自何处”的交际用语。答语“I am from New York City...（我来自纽约\n市……）”直接回答了籍贯来源，故问句为“Where are you from?”（你来自哪里？）。\n【句意翻译】— 你来自哪里？ — 我来自纽约市，但现在住在华盛顿特区。\n【干扰项拆解】B. Where have you been（你去哪儿了？）；C. What is your address（你的地址是什么？）；D. What are\nyou doing here（你在这里做什么？）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—I really love your new dress, Mary. —________.",
+   "options": [
+    "don’t mention it",
+    "That’s all right",
+    "No, I don’t think so",
+    "Thank you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Thank you",
+   "explanation": "Molly 老师考点剖析：本题考查对“赞美服装”的受赞应答。对方夸赞“我很喜欢你的新连衣裙”，西方文化中应大方表达\n感谢（Thank you）。\n【句意翻译】— 玛丽，我真的很喜欢你的新连衣裙。 — 谢谢你。\n【干扰项拆解】A. don't mention it（别客气/不用谢）；B. That's all right（没关系）；C. No, I don't think so（不，我不这么\n认为）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "section": "情景交际",
+   "stem": "—________? —Hold on, please.",
+   "options": [
+    "Excuse me, are you John",
+    "May I speak to John, please",
+    "Are you at home, John",
+    "Where are you, John"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "May I speak to John, please",
+   "explanation": "Molly 老师考点剖析：本题考查“电话交际”常用语。答语“Hold on, please”（请稍等/请别挂断）是典型的接电话用\n语，因此问句应为请求找人接电话的“May I speak to John, please?”（请问我可以和约翰通话吗？）。\n【句意翻译】— 请问我可以找约翰接电话吗？ — 请稍等，别挂断。\n【干扰项拆解】A. Excuse me, are you John（打扰一下，你是约翰吗？）；C. Are you at home, John（约翰，你在家吗？）；\nD. Where are you, John（约翰，你在哪儿？）。",
+   "topic": "situation",
+   "score": 3
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we learn about the big man from Paragraph 1?",
+   "options": [
+    "He was unhappy.",
+    "He was crazy.",
+    "He was unfriendly.",
+    "He was rich."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "He was unfriendly.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“We went to his house and asked him if he could let us in to get our\nball. He said, 'No.' We felt helpless.”\n【解析】高个男子拒绝让小女孩们进屋拿球，表现得非常不友好（unfriendly）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did the girls decide not to climb onto the water tank that Saturday?",
+   "options": [
+    "Because they got no permission.",
+    "Because they were afraid of the big man.",
+    "Because they didn’t know bow to climb onto it.",
+    "Because they didn’t wear suitable clothes."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Because they didn't wear suitable clothes.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段末句“Mary agreed, but we were both wearing skirts. So we decided to\nget our ball the next day.”\n【解析】她们周六没有爬水箱是因为穿着裙子不方便（didn't wear suitable clothes），第二天穿了短裤（shorts）才去\n爬。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Which of the following is true according to Paragraph 2?",
+   "options": [
+    "Mary was followed by the man.",
+    "Mary went to the water tank alone.",
+    "Both of the girls got into the house.",
+    "The girls ran on with the gold bars."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Both of the girls got into the house.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“Mary first climbed down into the man's house by herself and I\nfollowed her.”\n【解析】细节理解题，“I followed her”说明两个女孩都进入了高个男子的房子里（Both of the girls got into the\nhouse）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "How did the girls know that the gold bars were stolen from a gold shop?",
+   "options": [
+    "By watching the TV news.",
+    "By questioning the man.",
+    "By asking Mary’s mother.",
+    "By calling the police."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "By watching the TV news.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“It was news time. We couldn't believe our ears when we heard that 20\ngold bars were stolen from a gold shop.”\n【解析】女孩们是通过看电视新闻（watching the TV news）得知金店有20根金条被盗的消息的。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the best title for the passage",
+   "options": [
+    "Two Honest Girls",
+    "A Ball and Gold Bars",
+    "Skirts and Shorts",
+    "A Stupid Thief"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "A Ball and Gold Bars",
+   "explanation": "Molly 全文主旨归纳：故事围绕女孩们捡“球（A Ball）”意外发现藏在床下的“金条（Gold Bars）”并协助警察抓捕小\n偷展开，最佳标题为“足球与金条”。\n💡 Molly 老师整理：Passage A 考纲高频词汇\n单词/短语\n音标\n词性\n中文释义\nhelpless\n/ˈhelpləs/\nadj.\n无助的；无能为力的\npermission\n/pəˈmɪʃn/\nn.\n允许，许可\nin a rush\n/ɪn ə rʌʃ/\n短语\n匆忙地，赶快\nimmediately\n/ɪˈmiːdiətli/\nadv.\n立即，马上\ndetective\n/dɪˈtektɪv/\nn./adj.\n侦探；侦探的\n第一节 Passage B（家庭友好型企业与弹性工作制）",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Some companies make some changes in their work rules to ________.",
+   "options": [
+    "allow parents to work at home",
+    "give parents more time to relax",
+    "provide parents with more job opportunities",
+    "enable parents to take care of their children"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "enable parents to take care of their children",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段“In many families... both... have jobs... make it difficult to take care of\nthe children. To help, some companies are changing the work rules.”\n【解析】公司改变工作规则是为了让父母能更好地照顾孩子（enable parents to take care of their children）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to Paragraph 2, employees in family-friendly companies ________.",
+   "options": [
+    "can arrange their work time themselves",
+    "can work with their babies around",
+    "must work from nine to five",
+    "must share jobs with others"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "can arrange their work time themselves",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段“...allowing employees to work flexible hours... people can work full\ntime, but they don't have to work to a nine-to-five schedule.”\n【解析】弹性工作制（flexible hours）意味着员工可以自行安排工作时间（arrange their work time themselves）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following is true according to the passage?",
+   "options": [
+    "Employers become busier with flexible hours.",
+    "Employers have enough time to look after their children.",
+    "Employees can get job-sharing opportunities in some American companies.",
+    "Employees can have three months’ paid leave in some American companies."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Employees can get job-sharing opportunities in some American companies.",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第三段“In the United States, 27% of the companies offer some job sharing.”\n【解析】细节理解题，美国有27%的公司提供工作共享（job sharing）的机会。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "In some countries, paid leave is given to both parents when ________.",
+   "options": [
+    "they have physical problems",
+    "they have a new baby",
+    "they do a good job",
+    "they do extra work"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "they have a new baby",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段“Many family-friendly companies also give paid leave to both parents\nwhen a baby is born.”\n【解析】在某些国家，当新婴儿出生时（when a baby is born / have a new baby），父母双方都能获得带薪假期。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "This passage is mainly about ________.",
+   "options": [
+    "some companies’ family-friendly rules",
+    "ways of job sharing in some companies",
+    "job opportunities for female employees",
+    "companies’ work rules about getting leave"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "some companies' family-friendly rules",
+   "explanation": "Molly 全文主旨归纳：全文主要介绍了家庭友好型公司（family-friendly companies）所推行的弹性工时、岗位共享及带薪\n育儿假等规章制度。\n第一节 Passage C（现代科技带来的速度与反思）",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 16,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The underlined word lightning in Paragraph 1 is closet in meaning to ________.",
+   "options": [
+    "fast",
+    "unexpected",
+    "possible",
+    "exciting"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "fast",
+   "explanation": "Molly 词义推断与定位剖析：【文本定位】第一段“...computers operate at lightning speed. Indeed, this love of speed\nseems never-ending.”\n【解析】lightning speed 意为“闪电般的速度”，即非常快速（fast）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 17,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "According to Paragraph 2, we save time at the price of our ________.",
+   "options": [
+    "happiness",
+    "health",
+    "wealth",
+    "safety"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "health",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第二段提到“jet lag（时差反应）”、“eye pain or finger pain（眼睛和手指疼\n痛）”以及“do harm to our brains（损伤大脑）”，这些都是以牺牲健康（health）为代价。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 18,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "According to the passage, modern inventions make life ________.",
+   "options": [
+    "happier and more relaxing",
+    "faster and less enjoyable",
+    "simpler and less comfortable",
+    "slower and healthier"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "faster and less enjoyable",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第一段提到速度更快（faster），第四段提到“we have lost a lot of fun（失去了很\n多乐趣）”，因此生活变快了但乐趣减少了（faster and less enjoyable）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 19,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "The last paragraph suggests that ________.",
+   "options": [
+    "life in the future will be better",
+    "we should do more physical work",
+    "we cannot enjoy modern life",
+    "our life cannot be what it used to be"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "our life cannot be what it used to be",
+   "explanation": "Molly 逻辑与定位剖析：【文本定位】第四段末尾“We might admire a way of life like this, yet such a lifestyle will be\njust a dream for us nowadays. Modern technology has changed everything.”\n【解析】现代技术改变了一切，过去那种慢节奏的生活再也回不去了（our life cannot be what it used to be）。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 20,
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readC",
+   "stem": "Which section of the newspaper is the passage probably from?",
+   "options": [
+    "Business.",
+    "Education.",
+    "Life.",
+    "Sports."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Life.",
+   "explanation": "Molly 文章出处推断：文章探讨现代科技发明对人们日常生活速度、健康与生活乐趣的影响，最可能出现在报纸的“生活\n（Life）”板块。",
+   "topic": "reading",
+   "score": 3
+  },
+  {
+   "number": 21,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cheerful",
+    "traditional",
+    "poor",
+    "single"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "poor",
+   "explanation": "C. poor\n语境搭配：来自“贫困（poor）”家庭，每天生活都很艰难。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 22,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "wood",
+    "food",
+    "water",
+    "medicine"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "wood",
+   "explanation": "A. wood\n线索复现：呼应后文给想要生火的人送“木头（wood）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 23,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "thirsty",
+    "hungry",
+    "sad",
+    "angry"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "hungry",
+   "explanation": "B. hungry\n逻辑推断：看到一位非常“饥饿的（hungry）”老人，想给他食物。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 24,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "preferred",
+    "stopped",
+    "began",
+    "kept"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "kept",
+   "explanation": "D. kept\n固定短语：keep walking 意为“继续往前走”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 25,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "help",
+    "leave",
+    "cure",
+    "hug"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "help",
+   "explanation": "A. help\n语境表达：非常渴望去“帮助（help）”口渴的小鹿，但没有水。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 26,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cage",
+    "box",
+    "fire",
+    "flat"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "fire",
+   "explanation": "C. fire\n固定搭配：make a fire 意为“生火”取暖。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 27,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "threw",
+    "sold",
+    "lent",
+    "offered"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "offered",
+   "explanation": "D. offered\n动词搭配：Bob“主动提供（offered）”了一些木头给他。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 28,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "helpful",
+    "kind",
+    "brave",
+    "thankful"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "thankful",
+   "explanation": "D. thankful\n心理描写：得到食物和水的老人与小鹿非常“感激（thankful）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 29,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "hill",
+    "roof",
+    "bed",
+    "rope"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "hill",
+   "explanation": "A. hill\n线索复现：呼应后文从山上/山丘（hill）拉他上来。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 30,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "annoyed",
+    "injured",
+    "tired",
+    "frightened"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "injured",
+   "explanation": "B. injured\n线索复现：因为“受伤（injured）”无法移动，后文有腿上的 wounds。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 31,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Obviously",
+    "Gradually",
+    "Strangely",
+    "Fortunately"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Fortunately",
+   "explanation": "D. Fortunately\n副词修饰：“幸运的是（Fortunately）”，之前受过帮助的老人看到了他。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 32,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "insects",
+    "leaves",
+    "wounds",
+    "hairs"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "wounds",
+   "explanation": "C. wounds\n名词辨析：腿上有许多“伤口（wounds）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 33,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "climbed",
+    "dropped",
+    "flew",
+    "hurried"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "hurried",
+   "explanation": "D. hurried\n动作描写：小鹿“急忙（hurried）”跑进森林采草药。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 34,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "recovered",
+    "cried",
+    "slept",
+    "regretted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "recovered",
+   "explanation": "A. recovered\n动词恢复：敷了草药后，Bob 很快“康复了（recovered）”。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 35,
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "doubtful",
+    "happy",
+    "anxious",
+    "curious"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "happy",
+   "explanation": "B. happy\n情感升华：能互相帮助，大家都很“开心（happy）”。\n📝 Molly 老师带你读全文（完形填空全文通译）：\n从前有一个叫鲍勃的小男孩。他来自一个贫困的家庭，每天都在为生活而挣扎。一天，他搬着一些木头穿越森林。他看到一位非常\n饥饿的老人。鲍勃想给老人一些食物，但他自己一点也没有。于是他继续往前走。几分钟后，他看到一只非常口渴的小鹿。他很想帮助\n它，但他没有水。于是他继续往前走。\n接着，他看到一个人想要生火取暖，却没有木头。鲍勃主动给了他一些木头。作为回报，那个人给了鲍勃一些食物和水。随后鲍勃\n折返回去帮助那位老人和小鹿，他们都非常感激。一天，鲍勃从山丘上摔了下来。他因为受伤而无法动弹，但当时没有人能帮他。幸运\n的是，之前受过他帮助的老人看到了他。老人迅速赶过来，把他拉上了山丘。鲍勃腿上有许多伤口。鲍勃帮助过的小鹿看到了他们，急\n忙跑进森林拿来了一些草药。不久后鲍勃就康复了。大家都很开心能够互相帮助。",
+   "topic": "cloze",
+   "score": 3
+  },
+  {
+   "number": 36,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "badly",
+   "explanation": "Molly 考点拆解：考查词性转换。修饰动词 treated 需用副词，形容词 bad 转为副词 badly（恶劣地/坏地）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 37,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "villagers",
+   "explanation": "Molly 考点拆解：考查名词复数。other 后接可数名词复数，villager 的复数形式为 villagers（村民们）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 38,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "him",
+   "explanation": "Molly 考点拆解：考查代词。动词 avoided 后作宾语，人称代词 he 转为宾格 him。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 39,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "an",
+   "explanation": "Molly 考点拆解：考查冠词。thing 为可数名词单数，形容词 unusual 以元音音素开头，表示泛指用不定冠词 an。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 40,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "heard",
+   "explanation": "Molly 考点拆解：考查谓语动词时态。全篇为过去时叙事，动词 hear 用过去式 heard。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 41,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "saying",
+   "explanation": "Molly 考点拆解：考查非谓语动词。介词 of 后接动名词作宾语，故填 saying。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 42,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "was asked",
+   "explanation": "Molly 考点拆解：考查被动语态。主语 Peter 与 ask 之间为被动关系（彼得被问及原因），用一般过去时的被动语态 was\nasked。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 43,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "for",
+   "explanation": "Molly 考点拆解：考查介词。for + 时间段（eighty years）与过去完成进行时（had been running）搭配，表示“持续了\n八十年”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 44,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "useless",
+   "explanation": "Molly 考点拆解：考查派生词与逻辑否定。根据后句“我决定不再追求幸福，而是享受生活”可知，追求了八十年幸福\n是“毫无用处的（useless）”。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 45,
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "why",
+   "explanation": "Molly 考点拆解：考查定语从句连接词。先行词为 reason，在后面的定语从句中作原因状语，用关系副词 why（或 for\nwhich）。",
+   "topic": "grammar",
+   "score": 2
+  },
+  {
+   "number": 46,
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华。学校将在下周五下午2:30 在运动场举办“英语角”（English Corner）\n活动。届时，英语老师和同学们将会参加。请你写信邀请外教Robert 参加，并请他谈\n谈他的中学时光。\n内容要点：\n（1）写信目的；\n（2）活动时间、地点及主要内容；\n（3）期待对方回复。\n注意：1. 词数90 左右；\n2. 开头和结尼已经给出，不计入词数；\n3. 可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。\nDear Robert,\nYours,\nLi Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "46. 邀请外教 Robert 参加英语角及分享中学时光信件解析与高分范文\nMolly 写作三步拆解法：\n1. 审题与结构：应用文（邀请信邮件）。收件人为外教 Robert。三个核心要点：① 写信目的（邀请参加“英语角”）；②\n活动时间地点及内容（下周五下午2:30，运动场；老师同学参加，请 Robert 谈谈他的中学时光）；③ 期待回复。\n2. 高分词汇与表达：English Corner（英语角）, sports ground（运动场）, high school days（中学时光）, share\nmemories（分享回忆）, look forward to your reply（期待回复）。\n3. 格式规范：严格保留 Dear Robert 和 Yours, Li Hua，正文三个段落均首行缩进两格。\n🏆 Molly 独家满分示范范文\nDear Robert,\nI am writing to cordially invite you to participate in our upcoming \"English Corner\" activity, which is organized by our\nschool.\nThe activity is scheduled to be held on the sports ground at 2:30 p.m. next Friday. Both our English teachers and students\nwill attend the event. We would be extremely grateful if you could share some interesting stories and memories about your\nown high school days with us.\n【亮点句型与高级替换】\n1. I am writing to cordially invite you to... （用 cordially invite 表达极度礼貌与热情的邀请）。\n2. The activity is scheduled to be held... （使用被动表达 scheduled to be held 比一般的 will take place 更加地道规范）。\n3. ...share some interesting stories and memories about...\nWe are eagerly looking forward to your positive reply and hope you can join us for a delightful afternoon!\n（准确切中邀请外教分享中学时光的提干要求）。\n📋 学考/春考评分细则逐项对照：\n内容要点（8分）\n写作目的明确、时间地点内容表达清晰（下周五2:30操场/邀请分享中学时光）、表达期待回\n复，要点完整无缺。\n语法与词汇（10分）\n准确使用 cordially invite, is scheduled to be held, share memories 等高阶词汇与从句。\n篇章结构（5分）\n符合标准书信邮件结构，开篇邀请-活动详情-期待回复，段落首行均缩进两格。\n卷面与字数（2分）\n正文词数约96字，格式规范整洁。\nYours,\nLi Hua",
+   "title": "书面表达（25分）",
+   "topic": "writing",
+   "score": 25
+  }
+ ],
+ "totalScore": 150,
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}
