@@ -1,0 +1,450 @@
+{
+ "id": "math-real-2021",
+ "subject": "math",
+ "subjectName": "数学",
+ "year": 2021,
+ "kind": "real",
+ "title": "2021年 广东学考数学真题",
+ "shortTitle": "2021年真题",
+ "duration": 90,
+ "totalScore": 150,
+ "questions": [
+  {
+   "number": 1,
+   "type": "choice",
+   "stem": "设全集 U = {1, 2, 3, 4, 5}，A = {1, 2}，则  CUA = (   )",
+   "options": [
+    "{1, 2, 3, 4, 5}",
+    "{2, 3, 4, 5}",
+    "{3, 4, 5}",
+    "{3, 4}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "集合的补集运算",
+   "explanation": "根据补集的定义， C_U A 表示属于全集 U 但不属于集合 A 的所有元素组成的集合。\n在全集 U = {1, 2, 3, 4, 5} 中剔除 A = {1, 2} 中的元素后，剩下元素为 {3, 4, 5}。故选 C。",
+   "score": 6,
+   "topic": "sets"
+  },
+  {
+   "number": 2,
+   "type": "choice",
+   "stem": "已知 cos(π/2 - α) = 1/2，则 sin α 的值为 (   )",
+   "options": [
+    "1/2",
+    "-1/2",
+    "√3 / 2",
+    "-√3 / 2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "三角函数诱导公式",
+   "explanation": "由诱导公式“奇变偶不变，符号看象限”：cos(π/2 - α) = sin α。\n已知 cos(π/2 - α) = 1/2，直接得出 sin α = 1/2。故选 A。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 3,
+   "type": "choice",
+   "stem": "下列函数为偶函数的是 (   )",
+   "options": [
+    "f(x) = x + 1",
+    "f(x) = (1 + x2)/x2",
+    "f(x) = x3",
+    "f(x) = sin x"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "函数奇偶性的代数判定",
+   "explanation": "• A选项：f(-x) = -x + 1 ≠ ± f(x)，为非奇非偶函数；\n• B选项：定义域为 {x ∈ ℜ | x ≠ 0}（关于原点对称），f(-x) = 1 + (-x)2\n(-x)2\n= 1 + x2\nx2\n= f(x)，是偶函数；\n• C选项：f(-x) = (-x)3 = -x3 = -f(x)，是奇函数；\n• D选项：f(-x) = sin(-x) = -sin x = -f(x)，是奇函数。故选 B。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 4,
+   "type": "choice",
+   "stem": "已知 a = 0.23，b = 0.32，c = 0.33，则 a, b, c 的大小关系是 (   )",
+   "options": [
+    "a < c < b",
+    "b < a < c",
+    "c < a < b",
+    "a < b < c"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "幂次计算与实数大小比较",
+   "explanation": "分别计算数值：\n• a = 0.23 = 0.008；\n• b = 0.32 = 0.09；\n• c = 0.33 = 0.027。\n比较大小可得：0.008 < 0.027 < 0.09 ⇒ a < c < b。故选 A。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 5,
+   "type": "choice",
+   "stem": "经过点 A(-1, 6)，B(0, 2) 的直线方程是 (   )",
+   "options": [
+    "x - 4y - 2 = 0",
+    "4x - y - 2 = 0",
+    "x + 4y + 2 = 0",
+    "4x + y - 2 = 0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "直线的斜率公式与斜截式方程",
+   "explanation": "斜率 k = y_B - y_A\nx_B - x_A =  2 - 6\n0 - (-1) = -4。\n已知 y 轴截距点为 (0, 2)，故斜截式方程为：\ny = -4x + 2 ⇒ 4x + y - 2 = 0。故选 D。",
+   "score": 6,
+   "topic": "analytic"
+  },
+  {
+   "number": 6,
+   "type": "choice",
+   "stem": "同时抛掷两粒质地均匀的骰子，则向上的点数之和是 6 的概率为 (   )",
+   "options": [
+    "1/12",
+    "1/11",
+    "5/36",
+    "1/6"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "古典概型基本事件列举",
+   "explanation": "抛掷两粒骰子的样本空间基本事件总数为：n = 6 × 6 = 36 种。\n点数之和为 6 的组合有：(1,5), (2,4), (3,3), (4,2), (5,1)，共 m = 5 种。\n根据古典概型公式：P = m\nn  =  5\n36 。故选 C。",
+   "score": 6,
+   "topic": "probstat"
+  },
+  {
+   "number": 7,
+   "type": "choice",
+   "stem": "下列函数在其定义域内为减函数的是 (   )",
+   "options": [
+    "y = x3",
+    "y = (1/2)x + 1",
+    "y = log3 x",
+    "y = (1/3)x"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "常用初等函数的单调性",
+   "explanation": "• A选项：y = x3 在 ℜ 上单调递增；\n• B选项：斜率 k = 1/2 > 0，在 ℜ 上单调递增；\n• C选项：底数 3 > 1，在 (0, +∞) 上单调递增；\n• D选项：指数函数 y = (1\n3)x 底数 0 < 1/3 < 1，在 ℜ 上单调递减。故选 D。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 8,
+   "type": "choice",
+   "stem": "已知直线 a, b 与平面 α，则下列结论正确的是 (   )",
+   "options": [
+    "a // b",
+    "a 与 b 是异面直线",
+    "a ⊥ b",
+    "以上均有可能"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "空间两条直线的任意位置关系判断",
+   "explanation": "题目仅给出“已知直线 a, b 与平面 α”，没有任何关于线与面或线与线的附加限定约束。\n因此，空间中两条直线 a 与 b 可以平行、相交或异面，且夹角可以是任意角度，三种情况均有可能发生。故选 D。",
+   "score": 6,
+   "topic": "geometry"
+  },
+  {
+   "number": 9,
+   "type": "choice",
+   "stem": "不等式 4 - x2 ≤ 0 的解集为 (   )",
+   "options": [
+    "{x | -2 ≤ x ≤ 2}",
+    "{x | x ≤ -2 或 x ≥ 2}",
+    "{x | -4 ≤ x ≤ 4}",
+    "{x | x ≤ -4 或 x ≥ 4}"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "一元二次不等式的转化与求解",
+   "explanation": "不等式变形：4 - x2 ≤ 0 ⇔ x2 - 4 ≥ 0 ⇔ (x - 2)(x + 2) ≥ 0。\n方程两根为 -2 和 2。二次项系数为正，大于等于 0 取两边：\n解集为 {x | x ≤ -2 或 x ≥ 2}。故选 B。",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 10,
+   "type": "choice",
+   "stem": "下列计算正确的是 (   )",
+   "options": [
+    "52 × 5-2 = 0",
+    "(2/5)5/2 = 1",
+    "lg 2 + lg 5 = lg 7",
+    "log2 √[3]{8} = 1"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "D",
+   "knowledge": "指数与对数运算性质",
+   "explanation": "• A项：52 × 5-2 = 50 = 1 ≠ 0，错误；\n• B项：(2/5)5/2 ≠ 1，错误；\n• C项：lg 2 + lg 5 = lg(2 × 5) = lg 10 = 1 ≠ lg 7，错误；\n• D项：开立方 √[3]{8} = 2 ⇒ log_2 2 = 1，正确。故选 D。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 11,
+   "type": "choice",
+   "stem": "圆心在 (4, -3)，且与直线 4x - 3y = 0 相切的圆的方程为 (   )",
+   "options": [
+    "x2 + y2 + 8x + 6y = 0",
+    "x2 + y2 + 8x - 6y = 0",
+    "x2 + y2 - 8x + 6y = 0",
+    "x2 + y2 - 8x - 6y = 0"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "点到直线距离公式与圆的一般方程",
+   "explanation": "圆心 (4, -3) 到切线 4x - 3y = 0 的距离等于半径 r：\nr =  |4(4) - 3(-3)|\n√(42 + (-3)2)\n= |16 + 9|\n5\n= 5。\n圆的标准方程为：(x - 4)2 + (y + 3)2 = 52 = 25。\n展开化简：x2 - 8x + 16 + y2 + 6y + 9 = 25 ⇒ x2 + y2 - 8x + 6y = 0。故选 C。",
+   "score": 6,
+   "topic": "analytic"
+  },
+  {
+   "number": 12,
+   "type": "choice",
+   "stem": "图1为 6 位学生成绩的茎叶图，则这 6 名学生的平均成绩为 (   )",
+   "options": [],
+   "optionLabels": [],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "茎叶图读数与算术平均数计算",
+   "explanation": "从茎叶图中还原 6 名学生的成绩分别为：76, 85, 85, 86, 93, 97。\n求和：S = 76 + 85 + 85 + 86 + 93 + 97 = 522。\n平均成绩：x̄ = 522\n6  = 87。故选 A。",
+   "score": 6,
+   "topic": "probstat"
+  },
+  {
+   "number": 13,
+   "type": "choice",
+   "stem": "《巍巍七层塔》：7层塔共 381 盏灯，下一层是上一层 2 倍，则塔顶层灯数为 (   )",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "9"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "B",
+   "knowledge": "数学文化与等比数列前 n 项和公式",
+   "explanation": "设塔顶层（第一层）灯数为 a_1，公比 q = 2，项数 n = 7。\n由前 n 项和公式：S_7 = a_1(27 - 1)\n2 - 1\n= 127 a_1 = 381。\n解得：a_1 = 381\n127 = 3。故选 B。",
+   "score": 6,
+   "topic": "sequence"
+  },
+  {
+   "number": 14,
+   "type": "choice",
+   "stem": "得到 y = sin(x - π/3) 的图象，只需把 y = sin x 的图象上所有点 (   )",
+   "options": [
+    "向右平行移动 π/3 个单位长度",
+    "向左平行移动 π/3 个单位长度",
+    "向右平行移动 π/6 个单位长度",
+    "向左平行移动 π/6 个单位长度"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "A",
+   "knowledge": "正弦函数图像平移法则（左加右减）",
+   "explanation": "由 y = sin x 变为 y = sin(x - π\n3)，相当于用 x - π\n3 替换了原式中的 x。\n根据“左加右减”原则，减去 π\n3 表示将图象向右平行移动 π/3 个单位长度。故选 A。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 15,
+   "type": "choice",
+   "stem": "已知 a > 0, b > 0，a + b = 1，则 1/a + 2/b 的最小值是 (   )",
+   "options": [
+    "10/3",
+    "6",
+    "3 + 2√2",
+    "4√2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "C",
+   "knowledge": "基本不等式“乘1法”求分式和的最小值",
+   "explanation": "利用“乘1法”展开：\n1\na + 2\nb = (1\na + 2\nb)(a + b) = 1 + b\na + 2a\nb + 2 = 3 + (b\na + 2a\nb )\n因为 a, b > 0，由基本不等式：b\na + 2a\nb  ≥ 2√(b\na · 2a\nb ) = 2√2。\n所以最小值为 3 + 2√2。故选 C。\n7\n6\n8\n5 5 6\n9\n3 7",
+   "score": 6,
+   "topic": "inequality"
+  },
+  {
+   "number": 16,
+   "type": "fill",
+   "stem": "已知 a = (2, m)，b = (1, -2)，若 a 与 b 共线，则 m = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-4",
+   "knowledge": "平面向量共线（平行）坐标条件",
+   "explanation": "由向量平行坐标公式 x_1 y_2 - x_2 y_1 = 0：\n2 × (-2) - 1 × m = 0 ⇒ -4 - m = 0 ⇒ m = -4。",
+   "score": 6,
+   "topic": "vector"
+  },
+  {
+   "number": 17,
+   "type": "fill",
+   "stem": "已知 tan α = 2，则 tan(α + π/4) = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-3",
+   "knowledge": "两角和的正切公式应用",
+   "explanation": "代入两角和正切公式 tan(α + β) =  tanα + tanβ\n1 - tanα tanβ ：\ntan(α + π\n4) = tanα + 1\n1 - tanα  = 2 + 1\n1 - 2  =  3\n-1 = -3。",
+   "score": 6,
+   "topic": "trig"
+  },
+  {
+   "number": 18,
+   "type": "fill",
+   "stem": "等差数列 {an} 中，a3 = 6，a5 = a2 + 9，则 a6 = ______",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "15",
+   "knowledge": "等差数列公差与通项计算",
+   "explanation": "设公差为 d。由 a_5 - a_2 = 3d = 9 ⇒ d = 3。\n由通项递推：a_6 = a_3 + 3d = 6 + 3 × 3 = 15。",
+   "score": 6,
+   "topic": "sequence"
+  },
+  {
+   "number": 19,
+   "type": "fill",
+   "stem": "已知分段函数 f(x)，设 f(-2) = a，则 f(a) = ______已知函数 f(x) = {2x,x ≤ 0 log2 x, x > 0",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "-2",
+   "knowledge": "分段函数嵌套求值",
+   "explanation": "① 因为 -2 ≤ 0，代入第一段求 a = f(-2) = 2-2 = 1/4；\n② 因为 a = 1/4 > 0，代入第二段求 f(a) = f(1/4) = log2(1/4) = -2。",
+   "score": 6,
+   "topic": "function"
+  },
+  {
+   "number": 20,
+   "type": "essay",
+   "stem": "农业大棚利润计算应用题无公害蔬菜大棚：种植西红柿年利润 P = 4√(2x) + 8（万元），种植黄瓜年利润 Q = 1 4x + 12（万元），其中 x 为投入资金（万元）。现共筹集 20 万元，其中 8 万元投入西红柿，剩余资金投入黄瓜，求这两个大棚的年利润总和。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "解：\n① 确定两项目的投入资金：\n种植西红柿投入资金为 x_1 = 8 万元；[1分]\n种植黄瓜投入资金为 x_2 = 20 - 8 = 12 万元。[2分]\n② 分别计算各项年利润：\n西红柿大棚年利润：\nP = 4√(2 × 8) + 8 = 4√16 + 8 = 4 × 4 + 8 = 24 万元 [4分]\n黄瓜大棚年利润：\nQ = 1\n4 × 12 + 12 = 3 + 12 = 15 万元 [6分]\n③ 计算年利润总和：\nW = P + Q = 24 + 15 = 39 万元 [7分]\n答：这两个大棚的年利润总和为 39 万元。[8分]",
+   "score": 8,
+   "topic": "function"
+  },
+  {
+   "number": 21,
+   "type": "essay",
+   "stem": "解三角形与三角形面积计算如图2，在 ΔABC 中，∠A = 30°，D 是边 AB 上的点，CD = 5，CB = 7，DB = 3。(1) 求 ΔCBD 的面积；(2) 求边长 AC 的长。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n在 ΔCBD 中，已知三边 CD = 5, CB = 7, DB = 3。\n由余弦定理得：\ncos∠CDB = CD2 + DB2 - CB2\n2 · CD · DB\n= 52 + 32 - 72\n2 × 5 × 3\n= 25 + 9 - 49\n30\n= -15\n30 = -1\n2\n[3分]\n因为 ∠CDB ∈ (0°, 180°)，所以 ∠CDB = 120°。[4分]\n则 sin∠CDB = sin 120° = √3\n2 。[5分]\n因此，ΔCBD 的面积为：\nSΔCBD = 1\n2 × CD × DB × sin∠CDB = 1\n2 × 5 × 3 × √3\n2 = 15√3\n4\n[7分]\n(2) 解：\n因为点 A, D, B 在同一条直线上，所以：\n∠ADC = 180° - ∠CDB = 180° - 120° = 60° [9分]\n在 ΔADC 中，已知 ∠A = 30°，∠ADC = 60°，CD = 5。\n由正弦定理\nAC\nsin∠ADC =  CD\nsin A 得：[11分]\nAC = CD · sin 60°\nsin 30°\n= 5 × (√3 / 2)\n1/2\n= 5√3 [14分]\n答：边长 AC 的长为 5√3。",
+   "score": 14,
+   "topic": "function"
+  },
+  {
+   "number": 22,
+   "type": "essay",
+   "stem": "立体几何：三棱锥体积与线面平行证明如图3，在四棱锥 P - ABCD 中，底面 ABCD 是边长为 2 的菱形，PA = AC = 2，PA ⊥ 平面 ABC，E, F 分别为 PD, BC 的中点。(1) 求三棱锥 P - ABD 的体积；(2) 证明：EF // 平面 PAB。",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见解析",
+   "knowledge": "",
+   "explanation": "(1) 解：\n因为 PA ⊥ 平面 ABC，所以 PA 为三棱锥 P - ABD 的高，h = PA = 2。[2分]\nA\nB\nC\nD\nP\nA\nB\nC\nD\nE\nF\n在底面菱形 ABCD 中，边长 AB = BC = 2，对角线 AC = 2。\n在 ΔABC 中，AB = BC = AC = 2，故 ΔABC 为等边三角形，其面积为：\nSΔABC = √3\n4 × 22 = √3 [3分]\n根据菱形对角线平分面积性质：SΔABD = SΔABC = √3。[5分]\n因此，三棱锥 P - ABD 的体积为：\nVP - ABD = 1\n3 × SΔABD × PA = 1\n3 × √3 × 2 = 2√3\n3\n[7分]\n(2) 证明：\n取线段 AD 的中点为 G，连接 EG, FG。[8分]\n在 ΔPAD 中，因为 E, G 分别为 PD, AD 的中点，\n由三角形中位线定理得 **EG // PA**，且 EG = 1\n2 PA。[9分]\n在底面平行四边形 ABCD 中，因为 G, F 分别为 AD, BC 的中点，\n可得 AG // BF 且 AG = BF，故四边形 ABFG 为平行四边形，得 **FG // AB**。[11分]\n因为 EG ∩ FG = G，EG, FG ⊂ 平面 EFG；\n且 PA ∩ AB = A，PA, AB ⊂ 平面 PAB，\n所以根据面面平行判定定理，可得 **平面 EFG // 平面 PAB**。[13分]\n又因为直线 EF ⊂ 平面 EFG，\n所以 **EF // 平面 PAB**。[14分]",
+   "score": 14,
+   "topic": "function"
+  }
+ ],
+ "topicCounts": {
+  "sets": 1,
+  "trig": 3,
+  "function": 8,
+  "analytic": 2,
+  "probstat": 2,
+  "geometry": 1,
+  "inequality": 2,
+  "sequence": 2,
+  "vector": 1
+ }
+}
