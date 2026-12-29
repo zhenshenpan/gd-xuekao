@@ -1,0 +1,1038 @@
+{
+ "id": "english-mock-04",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真四",
+ "set": 4,
+ "title": "2027 英语·全真模拟卷（四）",
+ "shortTitle": "全真四",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Sara Kays, a 22-ycar-old girl, is a rising star on online video-sharing platforms. She not only uses Tik Tok to promote her music, but also posts songs to get feedback from her followers. \"It's been cool to engage with pc ople that way.\" said Kays, who has been using online platforms to realize her music dream.Now, she is famous on Tik Tok with abou l I.3 million followers. She re leas cd her song Re men ber Thar Nigh u? in November 2020.The post blew up, gc t ting almost th rec million views in a mall cr of days. Kays has loved singing since she was young.Ar ll, she got a guitar from her mother and then st a ried to sing while playing.Gradually, pc ople started asking her to play al restaurants and she also stared to post some live vid cos on You Tub c, gaining her more and more followers.Ar I7, Kays turned to songwriting to help her deal with the confusion in life and serve as an outlet for her thoughts and feelings. \"l feel very lucky to have the opportunity to release songs and that all these pc ople are listening to them online, said Kays.\"It's been amazing.\" Different from other content creators who update their content frequently Kays updates on a weekly basis and only posts videos about her songs and related stories, such as singing, playing the guitar or ukulele, shooting music videos. Her videos are always simple, and the recording process is pretty simple too: she edits the vocals and video in her room. Now, Kays has signed with a music company.In Kays'eyes, pc ople like her songs and vid cos because she writes about life experiences and emotions of the youth.\"I just sing and share my feelings about divorced parents, body image, loneliness and mental health,\" said Kays.\"I want more people to know they're not alone with the struggles in their lives.\""
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Many people know that nub b ish is a big problem on plan ct Earth.Whal many pc ople don't know is that junk has bc come a pro bl cm in outer spa cc too. According to BBC Nc ws, th crc arc more than 22,000pic ces of space junk floating around the earth.And these are j usl the things that we can sce from the surface of the car th by telescopes（望远镜).There are also millions of smaller pieces of junk that we can't sce. Obj cc ts, like bits of old space rock ct s or satellites, move around the plan ct at very high speeds, so fast that even a very small pic ce can break important satellites or become dangerous to astronauts.If the tiniest piece of junk crashed into a spaceship, it could damage the vehicle. To make things wor sc, when two obj cc ts in space crash, they break into many smaller pieces. For example, when a U. S. s at cl lite hit an old Russian rocket in 2009, it broke into more than 2, 000 pieces, increasing the amount of space junk. To reduce additional space junk, countries have agreed that all new space tools can only stay in space for25years at most Each tool must be built to fall safely into the earth's atmosphere afl er that time. In the upper parts of the atmosphere, it will bum up. Many scientists are also suggesting different ways to clean up space junk.In England scientists are testing a metal net thal can be fired into space junk. The net catches the junk and then pulls it into the carth's atmosphere to burm up. The Germans are building robots that can collect pic ces of space junk and bring them back to Earth to be safely destroyed. The problem is becoming more challenging because we're sending more objects into space to help people use their mobile phones and computers,\"says Marco Castro nuovo, an Italian space researcher. \"The time to act is now.The longer we leave the problem, the bigger it will become,\"he says."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Most dogs really love going for walks.16But you need to exhibit proper etiquette（礼节）when out in public To make the walks enjoyable and safe, you must maintain control of your dog at all times. Keep your dog close to you when you are around other dogs or people by keeping a short leash（拴狗链).Consider training your dog to stop and s it at crossings, especially in the city.17 Pan of being a responsible dog owner is leaving no trace (痕迹) that you were there. 18_Rather than leaving waste around the neighborhood or park, it's only considerate to others to carry waste bags with you so you can clean up. No one wants to step on it! 19If you notice potential distractions (like cats, birds, other dogs) before your dog, you may be able to minimize its rc action. You can have your dog sit and look at you while the distraction passes. Don'tassume（假设）other people or dogs want to meet your dog.Always ask before you allow your dog to greet others. Makc sure your dog is well-socialized and trained on how to properly meet other dogs and people, especially children.20 A. It's a good safety measure around traffic. B.That means you should always pick up after your dog. C. If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't. D. When out on your walk, pay attention to the environment around you. E. Walking a dog is a great way for the two of you to bond, exercise and relax."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Last semester, our school library announced a book repair volunteer program. I hesitated at first, feeling21 about my ability to make contributions.However, my teacher encouraged me to22_the challenge. The following week, I found myself23_ an old, worn-out copy of The Little Prince. Its cover was tom, and some pages were loose.I felt a bit24_, wondering if I could restore it.My classmate Lily noticed my25_and offered to help.She had experience with book repair and taught me the26techniques. We27several aft e moons arranging the pages, applying glue carefully, and strengthening the spine（书脊）.At times, the work was_28, but we kept going. Slowly, the book seemed to look_29_ again. Through this process, I not only acquired a new skill but also 30_ a deeper bond with Lily. On the day we returned the book to the library, the librarian smiled31_ and said, \"You've given this book a new life.\" Her words filled me with_32_. It was then that I realized that through effort and33_, we can overcome difficulties and achieve something meaningful. This experience taught me that helping others doesn't always require34skills.Some tim cs, it just requires willingness and35.Now, Iam always looking for opportunities to make a difference, no matter how small."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "What is the world's smallest country? You could decide to look al populations or the actual arcas of the countries 36(find)your answer.In this case, the answer is37_same c it her way: Vatican City. So, exactly how tiny is this country? Vatican City covers only0.2square miles in area,38is smaller than New York City's Central Park. Nevertheless, it has39(it) own post office, telephone system, radio station, banking system and even currency, the Vatican euro.About800 people live there. 40Vatican City is an independent country, it's still not recognized by the United Nations. Instead, Vatican City 4l（consider）a pc man ent（永久的）nonmember observer, which means it's welcome to sit in the UN's Gc ner al As em bly（联合国大会）and access most UN service and42（benefit），butitcan'lvotc.Andthat's just fine with Vatican City. U like Palestine, which has43(frequent)applied to become a full member of the UN, Vatican City has never doe so. ln fact, it's the only nation ever to decline UN membership. In addition, if it were to apply44 m cm ber ship, the UN might challenge the idca that it's a true country.According to the UN, the definition of a true country, referring to what a country needs to do when it works with others, includes the ability to promote peaceful development and assist with45（globe）sc curit y."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Whal a huge mess in the kitchen! It'lltake for c ver to clean. .Lucy and I will give a hand.",
+   "options": [
+    "Don't womy",
+    "Somy to in tcm up t",
+    "That's right",
+    "Sounds great"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Don't womy",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "My son got a full scholarship to his dream university! -Wow,.! What's he going to study?",
+   "options": [
+    "congratulations",
+    "go for it",
+    "whal a coincidence",
+    "all the best"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "congratulations",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Albert's birthday is on ncxt Saturday, and I'm planning a surprise party for him. .I'll bring some wine.",
+   "options": [
+    "Sounds like fun",
+    "It depends",
+    "Just a minute",
+    "You are welcome"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Sounds like fun",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Somy, Liz.I think I was a bit rude to you. , but don't do that again!",
+   "options": [
+    "Go ahead",
+    "Forget it",
+    "It depends",
+    "Im afraid so"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Forget it",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "You have to believe in yourself.No one else will, if you don'l. .Confidence is really important.",
+   "options": [
+    "Ir's not my cup of tea",
+    "That's not the point",
+    "I don't think so",
+    "I couldn't agree more"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "I couldn't agree more",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What does the underlined phrase“blew up\" in Paragraph2probably mean?",
+   "options": [
+    "Was almost ignored.",
+    "Was widely attacked.",
+    "Caused healed debate.",
+    "Became popular suddenly."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Became popular suddenly.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did Kays start to create music?",
+   "options": [
+    "She hoped to make money by writing songs.",
+    "She wanted to help parents with their difficulties.",
+    "She wanted to find a way to express her emotions.",
+    "She was requested by her followers to write songs for them."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "She wanted to find a way to express her emotions.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Whal can we infer about Sara Kays from the passage?",
+   "options": [
+    "She started songwriting just for fun.",
+    "She thinks her success is only due to luck.",
+    "She doesn't like interacting with her followers.",
+    "She wants to make people feel less alone in their struggles."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "She wants to make people feel less alone in their struggles.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Which of the following words best describe Kays?",
+   "options": [
+    "Talented and honest.",
+    "Creative and inspiring.",
+    "Kind and hardworking.",
+    "Responsible and fortunate."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Creative and inspiring.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What's the best title for the text?",
+   "options": [
+    "Music Videos Released on Tik Tok",
+    "The Popularity of Music on Tik Tok",
+    "A Girl Chasing H cr Dream on Tik Tok",
+    "Different Wu ys to Use Tik Tok Well"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "A Girl Chasing H cr Dream on Tik Tok",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the underlined word\"these\"in Paragraph 2 refer to?",
+   "options": [
+    "Telescopes.",
+    "Satellites.",
+    "Pic ces of space junk.",
+    "BBC news reports."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Pic ces of space junk.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why is space junk considered a problem?",
+   "options": [
+    "It bums up a fier it re-enters the atmosphere.",
+    "It often stops the view of telescopes on Earth.",
+    "It could force new space tools to travel at slower speeds.",
+    "It may crash into other space tools causing damage or death."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "It may crash into other space tools causing damage or death.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Countries want future space tools to be able to fall back into the earth's atmosphere so thal",
+   "options": [
+    "the tools can be rc used later",
+    "thetoolsdon'tbecome space junk",
+    "the earth's atmosphere can stay clean",
+    "the effects of space flight can be studied"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "thetoolsdon'tbecome space junk",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "How do the Germans plan to deal with space junk?",
+   "options": [
+    "Catch it with nets.",
+    "Use robots to collect it.",
+    "Bum it in the earth's atmosphere.",
+    "Send it further away from the earth."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Use robots to collect it.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "In which section of the newspaper would you probably read this article?",
+   "options": [
+    "Environment.",
+    "Local News.",
+    "Education.",
+    "Fashion."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Environment.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "It's a good safety measure around traffic.",
+    "That means you should always pick up after your dog.",
+    "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+    "When out on your walk, pay attention to the environment around you.",
+    "Walking a dog is a great way for the two of you to bond, exercise and relax."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Walking a dog is a great way for the two of you to bond, exercise and relax.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "It's a good safety measure around traffic.",
+    "That means you should always pick up after your dog.",
+    "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+    "When out on your walk, pay attention to the environment around you.",
+    "Walking a dog is a great way for the two of you to bond, exercise and relax."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "It's a good safety measure around traffic.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "It's a good safety measure around traffic.",
+    "That means you should always pick up after your dog.",
+    "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+    "When out on your walk, pay attention to the environment around you.",
+    "Walking a dog is a great way for the two of you to bond, exercise and relax."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "That means you should always pick up after your dog.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "It's a good safety measure around traffic.",
+    "That means you should always pick up after your dog.",
+    "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+    "When out on your walk, pay attention to the environment around you.",
+    "Walking a dog is a great way for the two of you to bond, exercise and relax."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "When out on your walk, pay attention to the environment around you.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "It's a good safety measure around traffic.",
+    "That means you should always pick up after your dog.",
+    "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+    "When out on your walk, pay attention to the environment around you.",
+    "Walking a dog is a great way for the two of you to bond, exercise and relax."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "If they're not there yet, kindly tell people who try to approach your dog thal they shouldn't.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "anxious",
+    "confident",
+    "excited",
+    "curious"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "anxious",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "take down",
+    "take off",
+    "take up",
+    "take in"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "take up",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "buying",
+    "holding",
+    "borrowing",
+    "donating"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "holding",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "upset",
+    "satisfied",
+    "excited",
+    "embarrassed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "upset",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "excitement",
+    "sadness",
+    "amazement",
+    "guilt"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "sadness",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "new",
+    "useless",
+    "old",
+    "basic"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "basic",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "spent",
+    "took",
+    "cost",
+    "paid"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "spent",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "confusing",
+    "boring",
+    "chall cng ing",
+    "relaxing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "chall cng ing",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ugly",
+    "ordinary",
+    "new",
+    "familiar"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "new",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "broke",
+    "developed",
+    "lost",
+    "forgot"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "developed",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "coldly",
+    "warmly",
+    "nervously",
+    "sc riou sly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "warmly",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pride",
+    "regret",
+    "doubt",
+    "fear"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "pride",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "creativity",
+    "knowledge",
+    "cooperation",
+    "courage"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "cooperation",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "obvious",
+    "simple",
+    "natural",
+    "professional www."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "professional www.",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "fame",
+    "luck",
+    "money",
+    "patience"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "patience",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "its",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "Although",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "is",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "benefits",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "frequently",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "for",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假如你是李华。你校英语报举办征文比赛，主题为“An Experience of Offering Help”。请写一篇短文投， 内容包括： 1．你做过据助他人的事情： 2.你的感受。 注意：1.词数90左右； 2.可以适当增加细节，以使行文连贯； 3.题目已经给出，不计人总词数。 An Experience of Offering Help",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 9,
+  "writing": 1
+ }
+}

@@ -1,0 +1,980 @@
+{
+ "id": "english-mock-07",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺一",
+ "set": 7,
+ "title": "2027 英语·考前冲刺模拟卷（一）",
+ "shortTitle": "冲刺一",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "\"Friends are the family you choose.\" Do you know why? A new study by Yale University and the University of Calif omi a San Dic go can give us some reasons. Sci cnt is ts studi cd thc genes（基因）of almost 2,000 people.Some of thc se people were friends, others wcre simply strangers. Scientists found that friends had more genes in common than s trang crs. Pairs of friends had similar gc nes as pc ople do with a distant relative.This is about the human genome（人类基因组）.Although1%may not sound like much to geneticists（迪传学家），it is an important numb cr. \"Most pc ople don't even know who their distant relatives are, yet we are somehow able to choose pc ople who arc like our relatives as friends.\"Nicholas Christa k is, a social scientist at university told Live Science.This might be because similar genes make people visit similar places, or similar genes mcan people will have similar skills. The most common gene that friends have is the\"olfactory\"gene, It affects a person's sense of smell. Imagine that you and someone else both like the smell of trees. You may of ien visit a park. Therefore, you may likely mect that other person and become friends. As a result of the study, scientists set an interesting tesl called the\"friendship source\".The test can tell whether two people could be friends by studying their genes. Do you want to know who will be your friends with the help of the test?"
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "This summer holiday, some of you might have spent a lot of time playing video games online. However, you won't bc ablc to do this any mor c. On August 30th, the gov cm ment cut on l inc gaming time for kids in order to stop them from losing themselves in playing online games. A new notice says that gamc com panic es can only offer one hour of ser vic c to kids from 8 p. m. to 9 p. m. on Fridays, Saturdays and Sundays, as well as on official holidays.S cr vice cannot be offered at any other ime.The companies must also make sure that us crs register（注册）and login（登录）with thc ir real names. Under carli cr rules, kids could play on l ince games for 1.5 hours on any day and three hours on holidays. But many parents have called for even stricter limits, Xinhua reported. The new rui es quickly caused discussion.Somc pe o plc supp or icd thcm, while others were surprised at how strict the rules are. \"Kids can hardly control themselves, so they need guidance and monitoring,\"one person wrote on Sina Wei bo. Others womy about loopholes.\"What if kids usc thc ir parents'logins?\"another person asked. The notice also calls on parc nts and schools lo work to get h cr to make sure the rules are followed. Children are the future of a country.Protecting their physical and mental health is important. It is necessary for kids to know more about the related laws and rules."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Having a positive mindset doesn'tmean ignoring life's difficulties. Instead, it m can s approaching challenges with a more hopeful and productive attitude. Research shows that this kind of thinking can actually lead to better outcomes. 16It helps build res ili cn ce（弹), which is the ability to recover from setbacks. So, how can you develop a morc positiv c mindset? Onc effective way is to practice gratitude.17 This s impe habit can shift your focus from what's lacking to what you already have. Another method is to pay a tent ion to your self-a lk the things you silently say to yourself. 18_ Try to chang critical thoughts into more cn cour aging ones. For in stan c, in st cad of thinking\"I can't do this,\" you might say,\" This i tough, but I'll try my best. \" It's also helpful to surround yourself with positive people. Art i tudes can be contagious （感染性的).19 Rem cm ber, developing a positive mindset is like building a muscle; it takes consistent practice. Start with smal steps, and don't get discouraged if you have a negative day.20_Over time, you'likely notice yourself feeling stronger and more capable in facing life's ups and downs. A.Try writing down three things you are thankful for each day. B. The goal is progress, not perfection. C. Often, we are our own harshest critics without realizing it. D. For example, students who believe they can improve are more li kcl y to put in cff on and succ ced. E. Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Mr.Rossi, an cl de rly Italian man，lived next door.Behind his house was a small, vibrant（生气勃勃的） community garden where he grew tomatoes, herbs, and flowers.Every Saturday mo ming, he would be there, patiently 21 _ the plants. He often left baskets of fresh vegetables by his fence with a sign that read, \"For neighbors. \" At first, I thought he just had too much to22_.Id sometimes take a tomato or two, feeling a lit le_23_ab our it, as if I were taking something without giving back.The garden seemed more like his personal hobby than a true 24_ of the neighborhood. I started helping him every we ck end. He didn't pay me, but he'd tell me stories about cach plant and teach me how to care for them.I slowly realized he wasn't just growing vegetables; he was growing_26. \"Plants are like people,\" he once said. \"They nced 27_, time, and a lit le luck.\" I began to understand-he tended the garden not because he had to, but because he wanted to 28 something beautiful with others. As weeks passed, I felt a sense of29_watching the seeds we planted grow.I was no longer just a helper; I fel like a (n)30of the garden. Then, one Saturday, Mr.Rossi wasn't there. A note on his door said he was visiting family in Italy for a month. He'd lefi the garden in my care.I felt31but also determined. While he was away, I watered, weeded, and even added a small sign with plant names. Neighbors began to stop by, not just to take vegetables, but to32_. The garden had be com c a qui ct, leafy meeting place. When Mr. Rossi rel ur ned, he smiled at the busy garden and placed a hand on my shoulder. \"You didn't just keep it alive,\" he said. \"You made it33 That autumn, Mr. Rossi moved to a smaller apartment. He gave me his gardening tools and a box of s ced s.\" The garden is yours now,\" he said. I felt a wave of34_, but also responsibility. This spring, the garden is full of life again. New neighbors come to help, and children leam to plant. Now I'm the one leaving baskets by the fence.The garden is no longer just Mr.Rossi'sit's ours, growing not just plants, but 35_ and friendship."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "I collect old postcards as a hobby. It started three years ago, and this small hobby brings_36_(1) great happiness every day.I have a box of postcards that record different places and37(story) from people around the world. Every weekend, I go to the flea market to look for new postcards.Last Saturday, I found a special one with a picture of a small village,38_was sent from a foreign traveler ten y cars ago. The traveler wrote a s hont note on it, End I read it carefully to know his story I was39_(deep) attracted by his words and decided to find more postcards like it. A seller told me that he had zn other one from40same traveler. I bought it excitedly, and it became my favorite in the collection. Co lect in gpo sicard s needs time,4lit is meaningful.142(leam)a lot about different cultures since then. It opens my eyes and makes me even43(wise).Let'skecp44（collect)small joys, and life will become more colorful with a little surprise every day. This hobby teaches me to slow down and enjoy the4s(beautiful) around me, which is the most precious gift it brings me."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "It' s very kind of you to scn d me the gift.",
+   "options": [
+    "It doesn'tmatter",
+    "It's a pleasure",
+    "Thank you anyway",
+    "Take it easy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "It's a pleasure",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Could you please gct back home at five this aft emo on?",
+   "options": [
+    "Never mind",
+    "No problem",
+    "That's all right",
+    "Tem i bly s or my"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "No problem",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "砖本 Just go ahead, please. www.",
+   "options": [
+    "May I ask you a question",
+    "Can you show me the dining room",
+    "May I help you",
+    "Can you lift the box for me"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "May I ask you a question",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "May I do some sports after finishing my homework? It's good for your health.",
+   "options": [
+    "Congratulations!",
+    "Sorry, you can't.",
+    "Of course.",
+    "Yes, I can."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Of course.",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the passage, how many people may not sound like much to geneticists among2, O00people?",
+   "options": [
+    "10.",
+    "20.",
+    "100.",
+    "200."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "20.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the study, scientists found that friends had",
+   "options": [
+    "more genes in common than strangers",
+    "fewer genes in common than strangers",
+    "fewer genes in common than distant relatives",
+    "more genes in common than distant relatives"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "more genes in common than strangers",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What's the meaning of“olfactory\" in the passage?",
+   "options": [
+    "Sense of hearing.",
+    "Sense of touch.",
+    "Sense of smell.",
+    "Sense of sight."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Sense of smell.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What does the passage mainly talk about?",
+   "options": [
+    "People should choose their friends from their family.",
+    "Among2,000people, about1%of them are li kcl y to be your relatives.",
+    "Most people don't get in touch with their distant relatives.",
+    "Genes can affect people when they choose their friends."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Genes can affect people when they choose their friends.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Where can the passage most probably be found?",
+   "options": [
+    "In an advertisement.",
+    "In a fairy tale.",
+    "In a sci cn ce magazine.",
+    "In a guidebook."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "In a sci cn ce magazine.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The gove m ment cut for kids on August30th.",
+   "options": [
+    "homework",
+    "on l inc gaming time",
+    "afi cr-class activities",
+    "the summer holiday"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "on l inc gaming time",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Kid can play games",
+   "options": [
+    "after school",
+    "on Friday mo ming",
+    "at 8 p.m on Saturday",
+    "after 10p.m.on Sunday"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "at 8 p.m on Saturday",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "We can le am from the passage that",
+   "options": [
+    "children will be happy to follow the rules",
+    "most students play games during holidays",
+    "there is more to do to make the new rule work",
+    "game playing for kids will not be a problem anymore"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "there is more to do to make the new rule work",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What's the best title of this passage?",
+   "options": [
+    "Stop Going Online",
+    "Short cn the Summer Holiday",
+    "New Gaming Limits",
+    "New Rules About Online Studies"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "New Gaming Limits",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Try writing down three things you are thankful for each day.",
+    "The goal is progress, not perfection.",
+    "Often, we are our own harshest critics without realizing it.",
+    "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+    "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Try writing down three things you are thankful for each day.",
+    "The goal is progress, not perfection.",
+    "Often, we are our own harshest critics without realizing it.",
+    "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+    "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Try writing down three things you are thankful for each day.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Try writing down three things you are thankful for each day.",
+    "The goal is progress, not perfection.",
+    "Often, we are our own harshest critics without realizing it.",
+    "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+    "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "Often, we are our own harshest critics without realizing it.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Try writing down three things you are thankful for each day.",
+    "The goal is progress, not perfection.",
+    "Often, we are our own harshest critics without realizing it.",
+    "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+    "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Try writing down three things you are thankful for each day.",
+    "The goal is progress, not perfection.",
+    "Often, we are our own harshest critics without realizing it.",
+    "For example, students who believe they can improve are more li kcl y to put in cff on and succ ced.",
+    "Thc re fore, spending time with opi mi stic f ric nds can lift your own spirits."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "The goal is progress, not perfection.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "planting",
+    "tending",
+    "building",
+    "designing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "tending",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "harvest",
+    "share",
+    "eat",
+    "sell"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "eat",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "excited",
+    "guilty",
+    "curious",
+    "proud"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "guilty",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "gift",
+    "business",
+    "competition",
+    "decoration"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "gift",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "watching",
+    "asking",
+    "struggling",
+    "lea ming"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "struggling",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "food",
+    "flowers",
+    "connections",
+    "wealth"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "connections",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "money",
+    "power",
+    "attention",
+    "fame"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "attention",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "create",
+    "keep",
+    "buy",
+    "paint"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "create",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pride",
+    "relief",
+    "doubt",
+    "anger"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "pride",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "owner",
+    "visitor",
+    "teacher",
+    "part"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "part",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ncr vous",
+    "patient",
+    "confident",
+    "relax cd"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "ncr vous",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cook",
+    "rest",
+    "help",
+    "read www"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "help",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "bigger",
+    "tid i cr",
+    "brighter",
+    "emptier"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "brighter",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "hardship",
+    "kindness",
+    "honesty",
+    "bravery"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "kindness",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "me",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "stories",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "deeply",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "but",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "have",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "wiser",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "collecting",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "beauty",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是学校广播站英语节目“Talk and Talk”的负责人李华，请给你校外教David写邮件邀请他做一次访 谈。内容包括： 1.节日介绍； 2.访谈的时间和话题。 注意：T婴XIS! 1.词数90左右； 2．开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear David, zb tea c Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 4,
+  "reading": 14,
+  "cloze": 14,
+  "grammar": 10,
+  "writing": 1
+ }
+}

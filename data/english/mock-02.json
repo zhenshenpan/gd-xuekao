@@ -1,0 +1,1038 @@
+{
+ "id": "english-mock-02",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真二",
+ "set": 2,
+ "title": "2027 英语·全真模拟卷（二）",
+ "shortTitle": "全真二",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Ned wanted to escape from the Nautilus（鹦鹉螺号）while we were in the Mediterranean（地中海）.However，he had no chance. The submarine （潜）raced into the Al antic in two days mostly staying deep under the wal cr.I saw many shipwrecks along the way. Some were very old. Others were more recent.As it surfaced, the submarine turned north. a few miles off the Spanish coast. It will be dark, and the wind is blowing in the right direction. You agreed, Dr. Aron na x, to escape with me. Rem cm ber your promise!\" I said nothing. \"Ar nine, I will go to thc staircase with Conseil. You will wait in the library for our signal. Everything is ready.\" \"The sca is quite rough（泌涌的）.\"I said. \"Yes, but if wedon'tgo tonight, we will soon be too far from land!\" As I waited for Ned's signal, the Nautilus's cng in es stopped.I felt a bump as the submarine came to rest on the oc can floor. The library door opened and Captain Nemo ent c red.Hc took meto the window.I found the crew（船员）of the Nautilus were gathering some gold from the sand and bringing itto the submarine. Now I knew how the Captain became so rich.\"But of what use is all this gold to you?\"I asked,\"It's of no use to me!\"he replied,“but it can help pc ople who are suffering.\" Ned came to my room the next mo ming.\"We were unlucky, the Nautilus stopped just as we were about to escape.\" I told him what I had lea med about Nemo and the gold. I hoped that Ned would change his mind, but he didn't. The Nautilus was going away from the land. Escape was impossible now. Ned was disappointed, but I was not. At eleven that night, I was surprised that Captain Nemo invited me to go for a night walk under the sea."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "As we know, cat ing v cgc tables is good for us.Why do somc pc ople like them but others don't? Anew study has found that other people's likes and dislikes could be a reason. According to the res c arch, people who eat vegetables and show a clear dislike for thcm can influence others. People may make facial expressions when eating.How does it influence a person watching them? A team of sci cnt is ts in the UK did a study. They asked more than 200 young women to watch videos of other adults cat ing broccoli (西兰花).The people in the videos had different c xpress ions while eating.They would smile, seem neutral（neither happy nor sad)，or look disgusted. The study found that when people in the vid cos look disgusted while eating broccoli, people watching them began to like broccoli less.Thc opposite was not true, however.When someone had a smile while eating broccoli, pc ople watching them did not like broccoli more. By watching others, humans learn which behaviors will be good for them. Scientists believe that people might avoid food that looks tem i ble. In this way, people can protect themselves from cat ing something bad or dangerous. The research focused only on adults, but the team believe that the results could also work for children. This means, if children see their parents not enjoying certain foods, including vegetables, they might not want to cat them either. How does the behavior of adults influence children's choices of food? The team said they hope to understand more about it. This could help find ways to cn courage children to eat more healthy foods."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Printing is one invention that has changed the modem world. The latest form of printing technology is 3D printing. 16It uses materials such as different plastics to create objects.The 3D printer builds the object by adding layer after layer of the material ill it finishes building the object. In fact, 3D printing has already been used in many fic lds. A 3D printer can take any drawing and build it. That means the ability to make different objects using 3D printing has no cnd. Designers are making small models of houses. Families with their own 3D printers are building fun objects like toys at homes.17Sweet shops are even using these printers to print chocolate candies! 18Doctors and hospitals now use 3D printing.No two people have exactly the same body parts.3D printing could build medical objects that can meet each person's needs. In fact, it is already possible to build personal devices to help pcople's hearing.19_The technology to use a 3D printer to“print\" living cell is beginning as well. It might take quite some time for it to be fully developed.However, people are quite confident that in the near future,3D printing can be used to build skin, bones, and other body parts. 20 3D printing is changing the way we make things, and it's an exciting technology that will keep surprising us! A.Artists are using3D printers to create works of art as well. B. It can even print teeth or small parts that can go in teeth! C. This will help sick people as well as further medical research. D. It is a method of creating objects from a computer drawing. E. However, 3D printing's most useful purpose may be in the field of health."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "As a nature photographer, I often work in the wild. One of the most21things about it is that I can watch national park, which is famous for its different22.And it is probably best known for its23 runners bears. Though heavy, these animals can run almost 64 kilometers per hour.Besides, they are also excellent swim mcr s. Last 24_ in the park, I went through a forest. The view there was breathtaking. With _25 5wind blowing, trees started to turn grc en and flowers danced from side to side. An ca g le flew over the snow-capped mountains, which were mirrored in the26lake below. When I was focusing on27_ this wonderful scene, I suddenly felt that I was being watched. 28, and with the camera still held to my eye, I turned a lit le bit, and a little bit... and29. A bear! Only meters away from me. With water falling off its thick, brown hair, the bear30me.Time stood still as the bear and I both waited to see who would move first.My legs started shaking.Somehow, I forced my3lto press the button. A second later, the bear tum ed and ran back into the _32_. When I came to myself from the _33_, I looked at my camera.My most frightening but magical experience was now recorded forever in a single picture. From time to time I look at the photo as a34_ to show respect to all animals. In facl, we human bc in gs are the 35of their world.They live here long before we come."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Are you tired of the tight schedule of classes and exams?36will you do to relax yourselves? A pajama (睡衣) party for all Grade 10 students will take place nexi Friday evening, and we have chosen the school auditorium as our gathering place,37_we can enjoy enough space for all interesting activities. This party38(aim) to have a relaxing time and create an unforgettable memory with friends.You are welcome to wear your coziest pajamas-whether they are cute cartoon ones, soft cotton styles39_funny pat te med sets.We have prepared40variety of fun activities.First, we will have a pajama fashion show, where you can walk down the mini runway to show off your unique sleepwear. The top three most41(create) looks will win lovely plush toys.Then, we will play classic party games like Truth or Dare and Pillow Fight-don'twomy, we will provide soft pillows42(censure) safety. We will also scl up a snack-sharing c ormer, where you can bring your favorite s uz ck s to exchange43classmates and enjoy sweet treats together. You can sign up in two ways.One is to fill in the paper form.The other is to send44(we)your name and a pbo to of your pajamas by c mail.The number of45(participant)is limited to15o, so sign up as soon as possible!"
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Idon' t think he will comeback on time. .He's always late.",
+   "options": [
+    "It's his great honor",
+    "Take your time",
+    "He's doing some training",
+    "I totally agree"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "I totally agree",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Can you help me fix the printer? - Sure.",
+   "options": [
+    "I am not available now",
+    "Many thanks",
+    "I's a piece of cake",
+    "Glad to hear thal"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "I's a piece of cake",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "! The glass is filled with hot water. -o K, I will.",
+   "options": [
+    "Watch out",
+    "Hurry up",
+    "What a pity",
+    "Wrong decision"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Watch out",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm going to take part in the school singing competition tomorrow.",
+   "options": [
+    "Lucky you",
+    "Break a leg",
+    "Congratulations",
+    "Don't mention it"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Break a leg",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "What was the score? .Class Five won the game",
+   "options": [
+    "In the hallway",
+    "There were 20 players",
+    "It was88:90",
+    "It's an exciting game"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "It was88:90",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Where did Ned plan to escape from the Nautilus with Dr.Aron na x?",
+   "options": [
+    "In the Mediterranean.",
+    "Off the Spanish coast.",
+    "In the Atlantic.",
+    "On the ocean floor."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Off the Spanish coast.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Who does the underlined word \"we\" refer to?",
+   "options": [
+    "Ncd, Conseil, and Dr.Aron na x.",
+    "Ned, Conseil, and the Nautilus.",
+    "Conseil, Dr.Aron na x, and Nemo.",
+    "Ned, Dr.Aron na x, and Ncmo."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Ncd, Conseil, and Dr.Aron na x.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the passage, the Captain became very rich because",
+   "options": [
+    "he sold the gold to the poor people",
+    "he ran a successful business on the land",
+    "his crew collected gold from the ocean floor",
+    "his family sent him a large amount of gold"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "his crew collected gold from the ocean floor",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did Ned feel disappointed the next mor ming?",
+   "options": [
+    "He forgot to bring the escape tools.",
+    "He lost his chance to meet Captain Nemo.",
+    "Dr. Aron na x refused to escape with him.",
+    "The escape plan failed and land became distant."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "The escape plan failed and land became distant.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "After this passage, the writer may talk about",
+   "options": [
+    "why they wanted to escape that night",
+    "how Dr.Aron na x would change his mind",
+    "where Ca plain Ncmo would camy the gold",
+    "what would happen during the night walk"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "what would happen during the night walk",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What did the scientists ask the young women to do?",
+   "options": [
+    "To eat broccoli themselves.",
+    "To cook broccoli for the study.",
+    "To watch videos of other adults eating broccoli.",
+    "To make facial expressions while eating broccoli."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "To watch videos of other adults eating broccoli.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The underlined word\"disgusted\"probably means",
+   "options": [
+    "frightened",
+    "wo ried",
+    "unhappy",
+    "excited"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "unhappy",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the new study show?",
+   "options": [
+    "Pc ople may prefer the food others like.",
+    "Children dislike eating certain vegetables",
+    "Young women are cas i ly influenced by others.",
+    "People may not choose the food others dislike."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "People may not choose the food others dislike.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to the passage, the team may do further study on",
+   "options": [
+    "the influences of parents'behavior",
+    "the ways to produce healthy foods",
+    "the safety of children's food",
+    "the wish to understand"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "the influences of parents'behavior",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which is the best title for the passage?",
+   "options": [
+    "A Study on Facial Expressions",
+    "The Benefits of Eating Broccoli",
+    "Children's Different Choices of Food",
+    "Eating Expressions Affect Food Preferences"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Eating Expressions Affect Food Preferences",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Artists are using3D printers to create works of art as well.",
+    "It can even print teeth or small parts that can go in teeth!",
+    "This will help sick people as well as further medical research.",
+    "It is a method of creating objects from a computer drawing.",
+    "However, 3D printing's most useful purpose may be in the field of health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "It is a method of creating objects from a computer drawing.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Artists are using3D printers to create works of art as well.",
+    "It can even print teeth or small parts that can go in teeth!",
+    "This will help sick people as well as further medical research.",
+    "It is a method of creating objects from a computer drawing.",
+    "However, 3D printing's most useful purpose may be in the field of health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Artists are using3D printers to create works of art as well.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Artists are using3D printers to create works of art as well.",
+    "It can even print teeth or small parts that can go in teeth!",
+    "This will help sick people as well as further medical research.",
+    "It is a method of creating objects from a computer drawing.",
+    "However, 3D printing's most useful purpose may be in the field of health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "However, 3D printing's most useful purpose may be in the field of health.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Artists are using3D printers to create works of art as well.",
+    "It can even print teeth or small parts that can go in teeth!",
+    "This will help sick people as well as further medical research.",
+    "It is a method of creating objects from a computer drawing.",
+    "However, 3D printing's most useful purpose may be in the field of health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "It can even print teeth or small parts that can go in teeth!",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Artists are using3D printers to create works of art as well.",
+    "It can even print teeth or small parts that can go in teeth!",
+    "This will help sick people as well as further medical research.",
+    "It is a method of creating objects from a computer drawing.",
+    "However, 3D printing's most useful purpose may be in the field of health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "This will help sick people as well as further medical research.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "comfortable",
+    "amazing",
+    "important",
+    "popular"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "amazing",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "wildlife",
+    "mountains",
+    "beaches",
+    "plants"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "wildlife",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ugly",
+    "furry",
+    "cruel",
+    "fast"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "fast",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "spring",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "strong",
+    "gentle",
+    "tem i ble",
+    "hot"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "gentle",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "dcep",
+    "still",
+    "noisy",
+    "smelly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "still",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "copying",
+    "drawing",
+    "reviewing",
+    "photographing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "photographing",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Easily",
+    "Hurriedly",
+    "Slowly",
+    "Excitedly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Slowly",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ran",
+    "froze",
+    "smiled",
+    "cried"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "froze",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "stared at",
+    "shouted at",
+    "rushed towards",
+    "walked towards"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "stared at",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "am",
+    "foot",
+    "finger",
+    "head"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "finger",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "lake",
+    "forest",
+    "park",
+    "house"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "forest",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "shock",
+    "pain",
+    "trouble",
+    "tiredness"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "shock",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "symbol",
+    "puzzle",
+    "prize",
+    "reminder"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "reminder",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "friends",
+    "masters",
+    "visitors",
+    "helpers"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "visitors",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "What",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "where",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "aims",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "or",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "creative",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "us",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "participants",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，你将参加下个月以“健康饮食”为主题的绘画大赛。现请你写一封邮件，向美术老师 Mrs.Yip介绍你的画作，内容包括： 1.向Mrs.Yip传达自己有意参赛； 2.描述画作的具体画面和点明画作传达的主题； 3.寻求修改建议。 注意： 1.词数90左右； 2.开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Mrs. Yip, teac Yo wr s, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 9,
+  "writing": 1
+ }
+}

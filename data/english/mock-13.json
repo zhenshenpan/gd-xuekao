@@ -1,0 +1,290 @@
+{
+ "id": "english-mock-13",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺七",
+ "set": 13,
+ "title": "2027 英语·考前冲刺模拟卷（七）",
+ "shortTitle": "冲刺七",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "When I lived in Spain, some Spanish f ric nds of minc decided to visit England by car. Bc fore they left, they asked me for adv icc about how to find accommodation (住所). I suggested that they should stay at “ bed and breakfast\" houses, be ca usc this kind of accommodation gives a foreign visitor a good chance to speak English with the family.My \"We didn't stay at 'bed and breakfast' houses,\" they said, \"bc cause we found that most families were away on holiday.\" I thought this was stra ngc. Finally I und cr stood what had hap pc ncd. My f ric nds spoke little English, and they thought“\"VACANCIES\" meant\"holidays\", because the Spanish word for\"holidays\" is\"vaca ci ones\". So they did not go to house wher c thc sign outside said \"VACANCIEs\", which in English means there are frec rooms. Thcn my friends went to house where the sign said \"NO VACANCIES\", because they thought this meant the people who owned the house were not away on holiday. But they found thar these houses were all full. As a result, they stayed at hot cls! We laughed about this and about mistakes my friends made in reading other signs. In Spanish, the word \"DIVERSION\" means \" fun\". In English, it means that workmen are repairing the road, and that you must take a different road. When my friends saw the word \"DIVERSION\" on a road sign, they thought they were going to have fun. Instead, the road ended in a large hole. English people have problems too when they learn foreign languages. Once in Paris, when som cone offered me some more coffee, I said\"Thank you\"in French.I meant that I would like so mc more, however, to my surprise the c off ece pot was tn ken away! Later I found out that \"Thank you\" in French means \"No, thank you!\"."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Shall we go to the con c crt this evening? . Let's buy the tickets first",
+   "options": [
+    "Best wishes",
+    "That's right",
+    "Good idca",
+    "It docsn't matter"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Good idca",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm afraid I will fail my driving test again tomo row. ! Im sure you can make it!",
+   "options": [
+    "Ch cer up",
+    "Good luck",
+    "Have fun",
+    "Of course"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Ch cer up",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I gol a chance to travel abroad for frcc. .What an amazing exp eric en ce it will be!",
+   "options": [
+    "Congratulations",
+    "That's too bad",
+    "You're kidding",
+    "It's a pity"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Congratulations",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": ". See you at 7 :40.",
+   "options": [
+    "So long",
+    "Sounds great",
+    "Good luck",
+    "Have a good time"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Sounds great",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'd like a wake-up call at 7:00 a m, please! - OK,",
+   "options": [
+    "help yourself",
+    "you will certainly make it",
+    "just do what you like",
+    "I'll make sure you get one"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "I'll make sure you get one",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "My Spanish friends wanted advice about",
+   "options": [
+    "lc a ming English",
+    "finding places to stay in England",
+    "driving their car on English roads",
+    "going to England by car A thcy would be able to practice their English B. it would be much cheaper than staying in hotels C. it would be convenient for them to have dinner D. there would be no pro bl cm about finding accommodation there A No free rooms. B. Free rooms. C. Not away on holiday. D. Holidays. A fall into a hole B. have a lot of fun and cn joy yourself C. find that the road is blocked by crowds of people D. have to takc a different road 10.I was surprised when the coffee pot was tak cn away be ca usc I A hadn't finished drinking my coffee B. was cx pcc ting another cup of coffee C. meant that I didn't want any more D. was nc ver misunderstood"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "finding places to stay in England",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "largest",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "has",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "who",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "highly",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "If",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "Visitors",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "with",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "happiness",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2
+  }
+ ]
+}

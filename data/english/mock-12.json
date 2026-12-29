@@ -1,0 +1,966 @@
+{
+ "id": "english-mock-12",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺六",
+ "set": 12,
+ "title": "2027 英语·考前冲刺模拟卷（六）",
+ "shortTitle": "冲刺六",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Life is full of the unexpected.This is cven true for a small pet dog.Adog called Romeo has been pulled out from the rubble（瓦砾）of an car th quake, more than nine days after the earthquake.On August24,2016, a te mib lc car th quake happened in Italy.The car th quake made thousands of people lose their bo uses.Romeo's owners wcre sleeping on the second floor of their house when the ear h quake hap pc ned. They managed to get out. But Rom co, who was sleeping on the first floor, was trapped inside.They tr icd their best to search for Rom co, but failed.Afi cr a few hours, they had to leave the village for their own safety. All hope of finding Romeo alive sce med to disappear until Friday evening.That nigh i the couple re turm ed to their home with a group of firemen.Almost as soon as they came into the village, Romeo heard their voices and began barking. The couple couldn't believe their ears. The firemen began digging at once wh c re the barking was coming from and got to the dog. It was lucky that the dog was in pretty good condition. He looked like be had just woken from a short sleep. Appearing completely relaxed, the dog drank his first drop of water in more than23o hours from a bottle held by one of the firemen. As it became clear he didn't get hurt, the fireman put him down.When Romeo's owners saw him, they couldn't help crying.“We thought we had lost him forever!\" said one of Romeo's owners.Then Romeo lefi happily with his owners who had given up hope of finding him alive. The discovery of Romeo also cheered those firemen.\"We believe there must be many more thal are still alive. We'll try our best to save them.\""
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "In India，on c of thc most significant festivals is Diwali（排灯节），which falls bc tween October and November.It's a five-day cel cb ration that includes good food, fireworks, colored sand, special candles and lamps. In honor of Lakshmi, the Hindu goddess of wealth, pc ople makc spc cia l pray crs on the first day to obtain blessings for welfare, success, and well-bc ing. People welcome thc goddess into thc ir homes by decorating cn trances with colorful lant ems and traditional designs. In addition, many p co plc treat themselves to finc jewelry, praying for good fortune. Tho sc who cannot afford so much, scck out ch cap it cms such as clothes or hous c hold goods. The sc cond day of the festival is called Kali Chau das. For some, the day provides opportunity to get rid of bad luck from homes and businesses. Thcy decora tc their homes with clay lamps and crea tc design pati cms called Rangoli on the floor using colored powder or sand. The third day is when the biggest cc leb rations occur, which begin carly in the mo ming with a visit to a temple to scck the blessing of thc goddess. As the sun scts, pc ople light up their homes with small lamps and enjoy delicious traditional foods with their loved ones. The fourth day of the festival is cel cb rated in many different ways. Friends and relatives visit with gifts, sweets and best wishes for the season. ob s cr ved with traditional cer cm on ics and more delicious food. For children in India, Diwali is similar to Christmas. They get an entire week off from school and are treated to gif is, new clothes, amazing food, and, in thc past at least, a large number of fireworks. It is no wonder that the festival ranks high among the country's favorite celebrations."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Are you nervous about a big test at school or your performance at work? Just take a walk, no longer than ten minutes. Not only will it clear your mind but it may also improve your brain's ability to store and recall mc mori es. That is what researchers at the University of California and the University of Tsukuba in Japan found in their latest study. Thc experiment involved （涉及）36 participants （参与者）who were in their early 20s. 16 asked to recall them later. 17 After that they got the results. It was found that people were better at distinguishing（区分）the pictures after 10 minutes of exercise. To take a closer look at what was happening，researchers did brains scans（扫描）on some of the participants to see their brain activity during the experiment. It found that the more a person's performance improved, the more of these physical changes took place in their brains.18 This showed that an increase in memory power may be possible to achieve.19But there were still some problems. _20_ The researchers said that this kind of experiment should be used on older adults in future research. A.Then the researchers later repeated the test with the same participants without exercise. B.First, they were instructed to perform an easy form of exercise for l0 minutes. C. It can be achieved with just 10 minutes of easy activity like walking or yoga. D.Since all the participants were relatively young, the results might be different for other age groups. E.The short-term exercise sec med to increase connectivity in the brain area."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "I was driving in my car the other day. The sun was out, the radio was playing, and I was singing along.The song was a 21 one and even my weak voice sounded good singing it.Then it22, however.The swee l sound of the music sighed and wondered about this25world we live in. 26, I could take no more and tum ed off the radio. Silence sce med preferable to listening to 27_ clsc about the crazy, competitive society we live in. I slowed down as I entered a town and 28_ the people as I drove by. A tall man was 29 an elderly lady out of a car and helping her place her walker so she could go into store in her wheelchair. A smiling woman was 30_ food onto the square while a dozen birds flew down to enjoy the food being laid out before them.A young man was walking along, carrying his31safely in his arms.When the d aug hier pulled the hat off his head, they both 32_. I laughed too as I looked at all of his 33. The radio may have been off in my _34_, but in my heart I was still singing. In truth, this world could have more kindness and less35.Kind nc ess makes us all winners in this life and our life will be full of love and joy."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Chinese characters, which have a history of over 3, o00 years, are one of the oldest writing systems in the world. There is a small museum in my city where we can leam about the36(develop) of Chinese characters. It starts with jia guns en, which were carved on animal bones and shells. These ancient characters37_(use)to record important c vents in the Shang Dynasty. 38 time went by，jia g in ven developed into j in wen, then into scal characters （篆书).Each change made the chara cl ers 39_(simple) than before. Today, the characters we use daily are called kai shu, known for_40_(they) clear and standard forms. Learning Chinese characters is not as hard as many people think.4l(rcad)more and practicing of i cn can help us master them well. My little brother_42_ is only cig ht years old, has a lr cady remembered over 500 characters. He says that characters are like small pictures,43(bring)hima lot of fun. For anyone who wants to learn Chinese, understanding char act crs is44_first step. If you put your hear into it, you will fall in love with this45(wonder)writing system."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Jim, they c lect edme captain of the team. , Sam!",
+   "options": [
+    "You deserve it",
+    "Good luck",
+    "All right",
+    "Right"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "You deserve it",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "It's so nice of you to help me with my Chemistry.",
+   "options": [
+    "It doesn't matter",
+    "With pleasure",
+    "No, thanks",
+    "My pleasure"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "My pleasure",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm so my that I dropped some coffee on your coat just now. .I will was hit tomorrow.",
+   "options": [
+    "No kidding",
+    "Forget it",
+    "You are welcome",
+    "I'm afraid not"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Forget it",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm moving into the new apartment next Thursday and I wonder if you could help .Just let me know when, and I'll be there.",
+   "options": [
+    "No way",
+    "It depends",
+    "Forget it",
+    "You bet"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "You bet",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "How do you find the movie S iar Wars? .I can't love it more.",
+   "options": [
+    "Tem i ble",
+    "Very interesting",
+    "Boring",
+    "Just so so"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Very interesting",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What docs the underlined word\"trapped\" mean?",
+   "options": [
+    "Saved.",
+    "Looked after.",
+    "Caught or stuck.",
+    "Followed."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Caught or stuck.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did Romeo's owners leave the village without him?",
+   "options": [
+    "Bc cause they didn't like Romeo.",
+    "Because they forgot Romeo was at home.",
+    "Bc cause they failed to find Romeo.",
+    "Because they thought Romeo had nun away."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Bc cause they failed to find Romeo.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "S. Why couldn't the couple believe their ears?",
+   "options": [
+    "The couple didn't want to hear from Romeo.",
+    "There was something wrong with the couple's ears.",
+    "The couple heard the dog barking in their dreams.",
+    "The couple probably thought Romeo had already died."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "The couple probably thought Romeo had already died.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Which of the following is TRUE according to the passage?",
+   "options": [
+    "Millions of people lost their lives in the earthquake.",
+    "The firemen felt more hopeful after they saved Rom co.",
+    "The couple didn'tgive up hope to find their dog all the time.",
+    "The firemen saved Romeo on the fifth day after the earthquake."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "The firemen felt more hopeful after they saved Rom co.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "From the beginning of this passage, we know",
+   "options": [
+    "the cc leb ration of Diwali lasts a week",
+    "Diwali starts from Monday and ends on Friday",
+    "Diwali is cel cb rated for five days",
+    "the festival is held on weekend"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Diwali is cel cb rated for five days",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "People celebrate the first day of Diwali for",
+   "options": [
+    "good fortune",
+    "colorful lant ems",
+    "expensive jewelry",
+    "traditional designs"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "good fortune",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is a man li kcl y to do on the last day of the festival?",
+   "options": [
+    "Exchange gifts and best wishes with his loved ones.",
+    "Be busy decorating his hom c during the day",
+    "Light his home with small lamps.",
+    "Get together with his brothers and sisters."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Get together with his brothers and sisters.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following may NOT be a reason for children's love of Diwali?",
+   "options": [
+    "Having a week off.",
+    "Getting Christmas gifts.",
+    "Enjoying amazing food.",
+    "Setting off fireworks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Getting Christmas gifts.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Then the researchers later repeated the test with the same participants without exercise.",
+    "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+    "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+    "Since all the participants were relatively young, the results might be different for other age groups.",
+    "The short-term exercise sec med to increase connectivity in the brain area."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Then the researchers later repeated the test with the same participants without exercise.",
+    "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+    "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+    "Since all the participants were relatively young, the results might be different for other age groups.",
+    "The short-term exercise sec med to increase connectivity in the brain area."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Then the researchers later repeated the test with the same participants without exercise.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Then the researchers later repeated the test with the same participants without exercise.",
+    "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+    "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+    "Since all the participants were relatively young, the results might be different for other age groups.",
+    "The short-term exercise sec med to increase connectivity in the brain area."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "The short-term exercise sec med to increase connectivity in the brain area.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Then the researchers later repeated the test with the same participants without exercise.",
+    "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+    "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+    "Since all the participants were relatively young, the results might be different for other age groups.",
+    "The short-term exercise sec med to increase connectivity in the brain area."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Then the researchers later repeated the test with the same participants without exercise.",
+    "First, they were instructed to perform an easy form of exercise for l0 minutes.",
+    "It can be achieved with just 10 minutes of easy activity like walking or yoga.",
+    "Since all the participants were relatively young, the results might be different for other age groups.",
+    "The short-term exercise sec med to increase connectivity in the brain area."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "Since all the participants were relatively young, the results might be different for other age groups.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "long",
+    "boring",
+    "joyful",
+    "sad"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "joyful",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "appeared",
+    "remained",
+    "happened",
+    "stayed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "happened",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ended",
+    "continued",
+    "jumped",
+    "fell"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "ended",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cut down",
+    "made up",
+    "went down",
+    "went up"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "went up",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "exciting",
+    "interesting",
+    "unusual",
+    "crazy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "crazy",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Finally",
+    "Generally",
+    "Secretly",
+    "Calmly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Finally",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "anything",
+    "everything",
+    "something",
+    "nothing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "anything",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "touched",
+    "watched",
+    "avoided",
+    "recognized"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "watched",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "f rec ing",
+    "protecting",
+    "helping",
+    "keeping"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "helping",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "daughter",
+    "son",
+    "dog",
+    "cat"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "daughter",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "stopped",
+    "stood",
+    "laughed",
+    "shouted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "laughed",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "weakness",
+    "kindness",
+    "loneliness",
+    "safeness"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "kindness",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "fam",
+    "school",
+    "home",
+    "car"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "car",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "silence",
+    "development",
+    "competition",
+    "sickness"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "competition",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "development",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "were",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "As",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "simpler",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "their",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "Reading",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "who",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "bringing",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，你们班同学准备在下周一重阳节那天去爬山，请你代表班级写一封邮件邀请外教Lisa参加。 内容包括： 1.登山的意义； 2.活动的安排。 注意a sun en 词数90左右； btea2.开头和结尾已经给出，不计人词数； 3：可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Lisa, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 13,
+  "cloze": 14,
+  "grammar": 9,
+  "writing": 1
+ }
+}

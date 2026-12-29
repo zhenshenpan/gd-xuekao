@@ -1,0 +1,994 @@
+{
+ "id": "english-mock-06",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真六",
+ "set": 6,
+ "title": "2027 英语·全真模拟卷（六）",
+ "shortTitle": "全真六",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "My husband and I wan i ed to visit Cambodia for quite some time.When I was planning our trip, I knew that a visit to the historic Angkor Wal temples（贝）was definitely on our list, but I wasn't sure about what clsc to visit in Cambodia. Mrs. Wendy Lec from Agate Travel did a rc ally nice job helping us lo plan our trip. We had a few con vcrs at ions with her to describe what we were in t cres lcd in and she came up with a suggest cd route and made all the arran gc ment s. From the moment I first contacted her, 6 months before our trip to the cnd of it, she always rep li cd quickly via c mail. Cambodia is an amazing place with so much to sce.The country is rich in culture and natural beauty.Every plac c we visited had something unique and special that made it stand out. Cambodian pe o plc are really kind, g cnt le and their hospitality（好客）is wonderful.The hot cls wcre really good，the s cr vice outstanding and the guides and drivers knowledgeable, caring and c once med for our safety. Or the wonderful places in Cambodia，Sic m Reap（通粒）temples wc re the most amazing exp eric nc em adc only better by our guide Tork Bor any.He was brilliant in ensuring that we not only saw a range of sites, but we also had a lot of background information, giving us detailed explanations about the places, the historical context, the art and meaning of the symbols and writings that cover the walls and piles of the temples. He also explained to us many legends about the places we visited and the people who lived there in those times. I also must note he was particularly good with the timing of our visits to the busier places, which avoided most of the crowds. What an amazing trip!"
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Although most games have winners and losers, the goal of sports is not to win every game. The real goals include getting exercise, having fun, and learning important social skills, like sportsmanship. their coaches, and they also respect the referees or other officials involved in their games. 16_They shout at their teammates and they talk back to coaches or referees. Kids usually learn sportsmanship good and bad from the adults in their lives.17If parents and coaches show disrespect for other fans, referees, or each other, kids will likely act the same way on the field. 18Some of them are very basic and easy to do, like shaking hands with other players before a game. Other cx ample s may take a little more courage, such as acknowledging a great play made by the opposing team. Lea ming good sportsmanship is important because it he ips you develop an attitude of graciousness （礼貌）and respect that will carry over into all the other areas of your life.19Being a good sport in the classroom will cvc ntu ally lead to being a good sport in the workplace. So be a good sport in whatever you do!20_When others see you acting in a way that makes it clear that winning isn't the most important thing, you can move on to focusing on the important things, like having fun, getting exercise, and improving your skills! A.Good sportsmanship can be shown in many ways. B. However, bad sportsmanship is all about disrespect. C. Players'parents and coaches set examples that kids tend to follow. D. If you're a good sport on the field, you'll also likely be a good sport in the classroom. E. The example you set can be a powerful teaching tool for others."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Every June, we have an annual tradition in our family.Our children are given bowls to collect pieces of nature that 21_ them of the summer. They put those bow is on the front doorstep and we will go for a 22_ together. When we re tum, they will find that the bowls'23 are changed into ice cream.I tell them that the fairies（仙子）must have come. Six-year-old Anna was looking forward to the fairies24all last Junc.Meanwhile, Joshua, nine, no longer 25_ in fairies and such silly things. He said he would understand if, during our walk, Mum or Dad should forget something and return home. Joshua thought he had everything worked out. That evening, the children collected leaves, pebbles and dead insects. We put their26_on the front doorstep and 27, During our walk, Joshua28_me secretly,\"Don'tyou need to go back?\" \"No,\"I rep li cd. He was getting a bit 29 When we returned, Joshua was30 stammered（结结巴巴地说）.“Maybe...is there really...was this magic?\" Al mid-night, he came to my bed and_31_.\"Mummy, I can' sleep. You must tell me. How did you do it?\" When a child is nine y cars old, you need to answer his question32. So I told him the33_ im media tc ly. 1 had asked a neighbour to help us. Joshua smiled in34and thanked me for telling him.Then he35in my arms.Just at that moment, I thought there existed magic too."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Friends play a very important part in everyone's life.Friendship36(usual)develops during childhood.New friends are made when you progress through school.The friends37you make as a student last long.A familiar opinion is “You can tell a lot about a person by_38(know) who his friends are.\" Friendship_39(base) on common interests. If you like sports, most of your_40(friend) are likely to be active. If you enjoy reading and shopping, most of your friends will do41same. Some people call you their friends for the wrong reasons. These people are not real friends. True friends are there whether you are rich or poor. It is easy42(have)many so-called“friends if you are rich. So you should be able to recognize your friends as the real or the“phoney\"ones. (luck) if you have one true f ric nd. This f ric nd is eager to help you44_it is necessary. A true f ric nd is someone you can talk to about any subject or pro bl cm. True f ric nds support you, give you a great dcal 45 cn courage ment, take your side, and buildup your confidence,"
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I think we should read more English novels to improve our reading skills. .It can also help us le arm more about West cm culture.",
+   "options": [
+    "I don't think so",
+    "I disagree",
+    "I can't agree more",
+    "That's a shame"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "I can't agree more",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "What do you think of the new English teacher? .Her classes are always interesting and lively.",
+   "options": [
+    "She's fantastic",
+    "I don't know",
+    "I'm afraid not",
+    "It's up to you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "She's fantastic",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I failed my English speaking test again. : Keep practicing and you will make it next time.",
+   "options": [
+    "Congratulations",
+    "Cheer up",
+    "That's great",
+    "It's very kind of you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Cheer up",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Would you mind tu ming down the music? I'm trying to memorize English words. . rll do it right away.",
+   "options": [
+    "Yes, I do",
+    "You're welcome",
+    "Of course not",
+    "I hope not"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Of course not",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Thankyou for inviting me to the English comer.I really had a goodtime. .We hope to see you next time.",
+   "options": [
+    "Never mind",
+    "Not at all",
+    "That's a good point",
+    "Take it easy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Not at all",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Whal was the author's main c once m when planning the trip to Cambodia?",
+   "options": [
+    "The cost of the trip.",
+    "The accommodation in Cambodia.",
+    "What to visit besides Angkor Wat.",
+    "How to find a good guide."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "What to visit besides Angkor Wat.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we learn about Mrs.Wendy Lee from the text?",
+   "options": [
+    "She was part of the author's family.",
+    "She replied to the author's emails slowly.",
+    "She worked at a local travel agency.",
+    "She ensured the author's trip was well-planned."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "She ensured the author's trip was well-planned.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "How did the guide improve the author's visiting experience in Siem Reap?",
+   "options": [
+    "By shortening tourists' visiting time.",
+    "By sharing historical and cultural knowledge.",
+    "By telling jokes and making up legends.",
+    "By writing and drawing on the wall of the temples."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "By sharing historical and cultural knowledge.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did the author avoid the crowds when visiting the busier sites in Sicm Reap?",
+   "options": [
+    "Because the guide set proper visiting time for them.",
+    "Because the guide changed the original route.",
+    "Because they chose to collect temple symbols.",
+    "Because they ariv ed at the time when tourists were preparing to rest."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Because the guide set proper visiting time for them.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the author's feeling about the entire trip?",
+   "options": [
+    "It was full of adventures.",
+    "It was somehow disappointing.",
+    "It was nearly perfect.",
+    "It was challenging and tiring."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "It was nearly perfect.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "ne tap of my stick, and the buffalo（水牛）moved forward.I guided them along the road, through the heart of the village. We walked past mud homes and villagers working on their crops. This was life in a small village in Sind lh, Pakistan. Months flew by as I watched over the buffalo daily until Unc ic visited.“Brother, you must send Raso ol Bux to school. Herding buffalo is not in his future,\" Un clc said. My father was per sua dcd finally. The following wcek, I star icd primary school. By thc cnd of the year, I was among thc top students in the school and de te mined to study at a university in Karachi, a big city ovcr 15o kilo mc t crs away.\"Look at this guy! He will go to study in Karachi?\" My classmates laughed and madc jokes. The challenges life set before mc didn't w cake n my dc tc rmi nation. I tum ed to writing as a way oul I got published and won comp ect it ions, gaining rc cognition and confidence toke cp moving forward. I began coll cge studies whcn I was hit with another roadblock. My father couldn't afford my further education.I decided to find a part-time job. My handwriting was good, and I had developed a passion for calligraphy, so I tr icd my luck with a lc a ding daily newspaper. One finc day, I took a bus to Hyderabad alone, a city that lay fifty kilometers from my village.Guided by kind strangers, I pre scn ted my calligraphy skills at the ncwspaper's counter and was offered an in tem ship（实习)with pay. This was onc of the happiest days of my life. Within a year, under the guidance of sc nior call i graph crs, my skills improved, along with a good salary. Many instructors helped mc real iz c my dreams, lc a ding to an editorial position, advertising work, and the most wonderful milestone of all, an MBA in marketing and advertising from a Karachi university. Now, whcn I reflect on the laughter and doubtful glances of the village students, their opinions hold no weight. What truly matt crs is that I followed the dreams and struggled for thcm. Just as I guided the buffalo with my stick, I went through challenges and hardships, guiding my life's course. l. What is the purpose of the first paragraph?",
+   "options": [
+    "To present the author's dream.",
+    "To show the author's daily life.",
+    "To describe the author's village.",
+    "To introduce the author's background."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "To introduce the author's background.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Who played a key role in sending the author to school?",
+   "options": [
+    "His father.",
+    "His uncle.",
+    "His classmates.",
+    "His brother."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "His uncle.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why did the author try to get a job at the newspaper?",
+   "options": [
+    "He was good at writing and wanted to publish works.",
+    "He needed money to support his college cdu cation.",
+    "He hoped to le arm calligraphy from senior artists.",
+    "He wanted to move to the city of Hyderabad."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "He needed money to support his college cdu cation.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the underlined word\"milestone\"in Paragraph6probably mean?",
+   "options": [
+    "A minor problem.",
+    "A simple decision.",
+    "A major achievement.",
+    "A daily routine."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "A major achievement.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What can we learn from the lex t?",
+   "options": [
+    "All is well that ends well.",
+    "Where there is a will, there is a way",
+    "Two heads are better than one.",
+    "Onc cannot be in two places at once."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Where there is a will, there is a way",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Good sportsmanship can be shown in many ways.",
+    "However, bad sportsmanship is all about disrespect.",
+    "Players'parents and coaches set examples that kids tend to follow.",
+    "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+    "The example you set can be a powerful teaching tool for others."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "However, bad sportsmanship is all about disrespect.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Good sportsmanship can be shown in many ways.",
+    "However, bad sportsmanship is all about disrespect.",
+    "Players'parents and coaches set examples that kids tend to follow.",
+    "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+    "The example you set can be a powerful teaching tool for others."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "Players'parents and coaches set examples that kids tend to follow.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Good sportsmanship can be shown in many ways.",
+    "However, bad sportsmanship is all about disrespect.",
+    "Players'parents and coaches set examples that kids tend to follow.",
+    "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+    "The example you set can be a powerful teaching tool for others."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Good sportsmanship can be shown in many ways.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Good sportsmanship can be shown in many ways.",
+    "However, bad sportsmanship is all about disrespect.",
+    "Players'parents and coaches set examples that kids tend to follow.",
+    "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+    "The example you set can be a powerful teaching tool for others."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Good sportsmanship can be shown in many ways.",
+    "However, bad sportsmanship is all about disrespect.",
+    "Players'parents and coaches set examples that kids tend to follow.",
+    "If you're a good sport on the field, you'll also likely be a good sport in the classroom.",
+    "The example you set can be a powerful teaching tool for others."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "The example you set can be a powerful teaching tool for others.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "warm",
+    "remind",
+    "free",
+    "assure"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "remind",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "walk",
+    "drink",
+    "vacation",
+    "picnic"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "walk",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "contents",
+    "leaves",
+    "snacks",
+    "creatures"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "contents",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "nervously",
+    "calmly",
+    "eagerly",
+    "gratefully"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "eagerly",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "joined",
+    "believed",
+    "took",
+    "tum ed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "believed",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "books",
+    "cups",
+    "bowls",
+    "bottles"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "bowls",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "left",
+    "hid",
+    "escaped",
+    "mn"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "left",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "told",
+    "stopped",
+    "requested",
+    "asked"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "asked",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "moved",
+    "c once med",
+    "anxious",
+    "confused"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "confused",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ashamed",
+    "amazed",
+    "awkward",
+    "angry"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "amazed",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "complained",
+    "shouted",
+    "whispered",
+    "apologized"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "whispered",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "gently",
+    "directly",
+    "politely",
+    "formally"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "directly",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "agreement",
+    "result",
+    "view",
+    "truth"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "truth",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "relief",
+    "pain",
+    "panic",
+    "shock"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "relief",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "tuned around",
+    "fell apart",
+    "tum ed up",
+    "fell asleep"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "fell asleep",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "usually",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "who",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "knowing",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "is",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "friends",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "lucky",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "whenever",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "of",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华。你校将举办首届国际美食文化节，请你代表学生会给外教Mr.White写邮件，说明活动时间、 场地，邀请他担任美食评选嘉宾，希望得到他的积极回应。 内容包括： 1.时间和地点； 2.活动亮点：各国美食摊位和英文美食故事分享； 3.邀请对方担任美食评选嘉宾。 注意： 1.词数90左右； 2.开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Mr.White, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25
+  }
+ ]
+}

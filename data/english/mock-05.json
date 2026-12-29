@@ -1,0 +1,1038 @@
+{
+ "id": "english-mock-05",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真五",
+ "set": 5,
+ "title": "2027 英语·全真模拟卷（五）",
+ "shortTitle": "全真五",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Al thirteen, I was diagnosed（诊断）with a kind of attention disorder. It made school difficult for me.When everyone clse in the class was focusing on tasks, I could not. In my first literature class, Mrs. Smith asked us to read a story and then write on it, all within 45 minutes. I ra is cd my hand right away and said,\"Mrs. Smith, you see, the doctor said I have attention problems, I might not be able to do it.\" but I didn't finish the reading when the bell rang. I had to take it home. In the quietness of my bedroom, the story suddenly all became clear to me.It was about a blind pcr son, Louis Braille. He lived in a time when the blind couldn'i get much cdu cation.But Louis didn' give up.Instead, he invented a reading system of raised dots (点), which opened up a whole new world of knowledge to the blind. Wasn't I the\"blind” in my class, being made to learn like the\"sighted\" students? My thoughts spilled out and my pen started to dance. I completed the task within 40 minutes. Indeed, I was not different from others; I just needed a quieter place.If Louis could find his way out of his problem, why should I ever give up? I didn't expect anything when I handed in my paper to Mrs. Smith, so it was quite a surprise when it came back to me the next day-with an “A\" on it. At the bottom of the paper were these words,\"See what you can do when you keep trying?\""
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "A new video is widely shared across Tik Tok: the cookie challenge.Two adults and one young child each have a covered plate in front of them.When the covers are taken away, the child has two cookies on their plate, while one parent hns one cookie and the o th cr hns none. The big question is: will the child share his cookies with his parents? Such a challenge about sharing isn't just about giving so mc thing away: it includes considering the ne cds and fe clings of others. Children haye to realize they have more cook ics thnn their parents, control thc ir desire to cat the cookies immediately, and understand that their pure nts also want a treat. Res c arch shows that children develop these skills over time.So, if a child doesn'tshare, itdoesn' t necessarily mean they're scl fish. For children, sharing something valuable like a delicious cookie seems harder than sharing green vegetables. The t nste of a cookie makes it harder for kids to fight their desire to kccp the cookies they want for themselves. However, that doesn'l mean children fail lo und cr stand the importance of being fair. This could be why we sce some videos where the child takes the cookie from onc p are nl and gives it to a no th cr. Children can notice their parents'feelings cas i ly. H caring their p are nl express sadness al pot having any cookies causes the child to feel so mc thing. The parent's disappointment leads the child to notice there is a problem.However, young children may not realize the parent wants a cool ki e without being guided. Preschool crs of it en have trouble thinking about what others are thinking. These children can be taught to place themselves in their parents'shoes to understand that their parents want a cookie as well. Outside of the challenge, parents can encourage their children to build sharing bch avi or. Researchers have found that each ing children how lo share and playing ga mcs like sharing toys and taking turm s can help encourage good behavior overtime and have long-t cr in bene f is."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "There are many humanistic monuments（人文古迹）and natural scenic spots（景点）in textbooks.Children are always interested in them, and they want to go there in person. 16_This kind of tour allows parents and children lo deepen their understanding of the scenes mentioned in the textbooks. 17They follow the stories in the textbooks and choose places to travel. They can understand the cultural background and experience the historical period in the textbooks. For example, in Fuzhou, parents and children can watch lively shows and visit the mu scums to leam more about the famous writer Tang Xian zu in the Ming Dynasty. In addition, they can leam about the local customs. 18 The textbook tour is a connection between \"reading thousands of books\"and \"travelling thousands of miles\" 19Besides, the lex t book tour further increases children's pride in the motherland. It also helps them leam about the excellent traditional culture of China. The rise of the textbook tour is a great chance for the conn cc tion bet wc en culture and tourism. For example, the Wenchuan g over m ment holds some activities on the birthday of Dayu.20This spreads local culture and provides an unforgettable experience for tourists.As the text book tour becomes a new fashion, the gove m ment should offer warm services to achieve a win-win situation for both scenic spots and tourists. A.This further makes their journey colorful. B.That's why the lex t book tour has become popular these days. C. Many f amil ics have taken part in the textbook tour. D. Cultural workers teach “Dayu culture\" to tourists in these activities. E. Through the practice, children can have a deeper understanding of the textbooks."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Life will be peaceful if you always do kind things. I teach my daughters to develop a habit of _21_ others. The little acts of kindness give you opportunities to provide service for others.They can make you remember how22 it feels to be kind and hcl p ful. We live in a rural area. Most of what we23is beautiful nature. One of the24to the beauty is the rubbish that some people throw out of their car windows as they drive along the rural roads. One of the few25_of living there is the lack of26public services, such as rubbish collection, which is common in the city. A helping behavior that I practice regularly with my daughters is _27_ rubbish in our neighborhood. My daughters often have a match to see who can collect the most rubbish.They will of len say to me in a(n)28voice,\"There's some rubbish, Daddy-stop the car!\" And if we have time, we will often get out of our car and pick it up. Although it may seem29, we do it. In fact, we30_it.We pick up rubbish in parks, on sidewalks, almost anywhere. One day I saw a stranger picking up rubbish on the road. I stopped. He31_his head and smiled,\"I saw you doing this with your family. It's a good idca to protect our environment.\" There are many other ways to32_kindness for others. You may share a dinner with a beggar, visit33 PIO people in the nursing home, or help the blind _34_ the street. You can think of something that can be finished 35 but helpful. It is fun, self-satisfying, and what's more, it can set a good example. Helping others is helping yourself."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Badu an j in, a traditional Chinese exercise36_(gain)popularity worldwide in recent years.It consists37 cig ht simple movements that are casy to lear mn and perform.People of all ages38(encourage）to practice it regularly. One of the main39(advantage) of Badu an j in is that it helps improve balance and flexibility.Many studen is 40suffer from stress have found it helpful.By focusing on breathing and slow movements, they can calm41 (they)minds and relax their bodies. Research shows that42(practice)Badu an j in can also strengthen the immune system.This is of great43 (imp on ant)during cold seasons.Moreover, it requires no special equipment and can be done any wh c re. I started practicing Badu an j in six months ago, and I have felt more energetic ever since. My concentration in class bas improved as well.I believe that44ancient exercise deserves more a ttc nti on in our busy modem lives. 45(hopeful), more people will try it and experience its benefits firsthand."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Mum, Im a little wor ric d about my fashion show next week. .You always shine when you try your best.",
+   "options": [
+    "All right",
+    "Well done",
+    "Good idea",
+    "Cheer up"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Cheer up",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I want to give up the piano lesson.It' s too hard. ! You've lea mcd it for only two months.",
+   "options": [
+    "Think twice",
+    "You bet",
+    "Look out",
+    "Good luck"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Think twice",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "You look really nice in these j can s. Would you like to try a larger size? -Well, the style isn't what I had in mind.",
+   "options": [
+    "Don' t mention it",
+    "That's all right",
+    "Thank you anyway",
+    "With pleasure"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Thank you anyway",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Amy, your animal sign is the She cp, so you must be gentle. .In fact, I'm so easy to get angry that I always make similar mistakes.",
+   "options": [
+    "That's not the case",
+    "That's all",
+    "Yes, it is",
+    "That's a good idea"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "That's not the case",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "The radio says there will be a rainstorm next week, so we have to put off the hiking to the mountain. ! We are looking forward to it.",
+   "options": [
+    "Never mind",
+    "What a pity",
+    "My pleasure",
+    "No problem"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "What a pity",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What problem did the author meet when he was in class?",
+   "options": [
+    "He didn't like the teacher.",
+    "He didn't like literature.",
+    "The classroom was too noisy.",
+    "He couldn't focus his attention in class."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "He couldn't focus his attention in class.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What's Mrs.Smith's attitude to the author in the classroom?",
+   "options": [
+    "She encouraged him",
+    "She looked down on him.",
+    "She hurt him.",
+    "She was angry with him."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "She encouraged him",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we leam about Louis Braille from the passage?",
+   "options": [
+    "He managed to cure his blindness.",
+    "He got a good education at school.",
+    "He made an invention which helped the blind.",
+    "He couldn't see and read for the whole life."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "He made an invention which helped the blind.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Which of the following statements is TRUE?",
+   "options": [
+    "The author couldn't read.",
+    "The author overcame his diff i cul ry.",
+    "The author gave up finally.",
+    "The author got a low grade."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "The author overcame his diff i cul ry.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we learn from the passage?",
+   "options": [
+    "How to be a great teacher.",
+    "Keep trying, and you can do it.",
+    "What should you do as a blind.",
+    "Ways to overcome attention disorder."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Keep trying, and you can do it.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why does the author end the first paragraph with a qu cst ion?",
+   "options": [
+    "To stress the importance of faimes s.",
+    "To drive thinking on family relationships.",
+    "To create curiosity about sharing practices.",
+    "To cn coura gc readers to try an experiment."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "To create curiosity about sharing practices.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What can we know about sharing in Paragraph 2?",
+   "options": [
+    "It means children are selfish.",
+    "It is about making a quick decision.",
+    "It tests kids' developing a bil it ics.",
+    "It usually happens among adults."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "It tests kids' developing a bil it ics.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which explains a child's act of giving a parent's cookie to another?",
+   "options": [
+    "The fear of punishment.",
+    "The understanding of faimes s.",
+    "A guess about parents' plans.",
+    "The wish for connection."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "The understanding of faimes s.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What can help encourage children to share?",
+   "options": [
+    "Of fc ring nice gifts and praising them.",
+    "Setting strict game rules and punishing them.",
+    "Explaining the benefits and telling stories.",
+    "Giving proper guidance and playing sharing games."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Giving proper guidance and playing sharing games.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "The author's main purpose in writing the text is to",
+   "options": [
+    "explore children's sharing behavior more deeply",
+    "suggest some creative family activities",
+    "discuss the popularity of cookie challenges",
+    "explain the trouble of sharing snacks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "explore children's sharing behavior more deeply",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "This further makes their journey colorful.",
+    "That's why the lex t book tour has become popular these days.",
+    "Many f amil ics have taken part in the textbook tour.",
+    "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+    "Through the practice, children can have a deeper understanding of the textbooks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "That's why the lex t book tour has become popular these days.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "This further makes their journey colorful.",
+    "That's why the lex t book tour has become popular these days.",
+    "Many f amil ics have taken part in the textbook tour.",
+    "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+    "Through the practice, children can have a deeper understanding of the textbooks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "Many f amil ics have taken part in the textbook tour.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "This further makes their journey colorful.",
+    "That's why the lex t book tour has become popular these days.",
+    "Many f amil ics have taken part in the textbook tour.",
+    "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+    "Through the practice, children can have a deeper understanding of the textbooks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "This further makes their journey colorful.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "This further makes their journey colorful.",
+    "That's why the lex t book tour has become popular these days.",
+    "Many f amil ics have taken part in the textbook tour.",
+    "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+    "Through the practice, children can have a deeper understanding of the textbooks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Through the practice, children can have a deeper understanding of the textbooks.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "This further makes their journey colorful.",
+    "That's why the lex t book tour has become popular these days.",
+    "Many f amil ics have taken part in the textbook tour.",
+    "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+    "Through the practice, children can have a deeper understanding of the textbooks."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "Cultural workers teach “Dayu culture\" to tourists in these activities.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "watching",
+    "welcoming",
+    "helping",
+    "t caching"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "helping",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "sad",
+    "unusual",
+    "rare",
+    "great"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "great",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "see",
+    "dream",
+    "need",
+    "develop"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "see",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "examples",
+    "cx ce pt ions",
+    "believes",
+    "findings"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "cx ce pt ions",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "methods",
+    "disadvantages",
+    "wishes",
+    "cases"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "disadvantages",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "comfortable",
+    "modem",
+    "necessary",
+    "excellent"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "necessary",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "looking for",
+    "picking up",
+    "taking apart",
+    "laughing at"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "picking up",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "surprised",
+    "tired",
+    "excited",
+    "interested"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "excited",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "strange",
+    "relaxing",
+    "delighted",
+    "hoi ble"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "strange",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "enjoy",
+    "experience",
+    "forget",
+    "understand"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "enjoy",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "covered",
+    "lowered",
+    "shook",
+    "raised"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "raised",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "provide",
+    "debate",
+    "describe",
+    "make"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "provide",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "amazing",
+    "fancy",
+    "healthy",
+    "lonely"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "lonely",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "clean",
+    "cross",
+    "deserve",
+    "draw"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "cross",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "suddenly",
+    "impossibly",
+    "cas i ly",
+    "hardly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "cas i ly",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "has",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "of",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "are",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "advantages",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "who",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "their",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "practicing",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "importance",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，你校将于下周五下午3点在学校礼堂举办“校园文化节”，活动包括广东醒狮表演（Lion Dance）、传统美食制作（如包饺子）等。请你用英文给外教Mike写一封邮件，邀请他参加。 内容包括： 1.醒狮表演的象征意义（如带来好运）； 2.美食制作的互动环节（如邀请外教尝试包饺子）。 注意： 1.词数90左右； 2.开头和结尾已给出，不计人词数； 3.可适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Mike, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 9,
+  "writing": 1
+ }
+}

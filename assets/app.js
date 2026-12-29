@@ -264,13 +264,16 @@
     <div class="grid3">
       ${subs.map(s => {
         const ps = manifest.papers.filter(p => p.subject === s.id);
-        const imgN = ps.filter(p => p.image).length;
-        const qn = ps.reduce((a, p) => a + p.qCount, 0);
+        const realPs = ps.filter(p => p.kind === 'real');
+        const mockN = ps.length - realPs.length;
+        const realQ = realPs.reduce((a, p) => a + p.qCount, 0);
+        const mockQ = ps.filter(p => p.kind !== 'real').reduce((a, p) => a + p.qCount, 0);
+        const qn = realQ + mockQ;
         const dn = Object.keys(prog.q).filter(k => prog.q[k].sub === s.id).length;
         return `<div class="card clickable" onclick="location.hash='#/papers/${s.id}'">
-          <div class="row between"><span class="pill" style="background:${s.color}1c;color:${s.color}">${s.name}</span><span class="tiny">真题 ${ps.length - imgN} 套 · 模拟 ${imgN} 套</span></div>
+          <div class="row between"><span class="pill" style="background:${s.color}1c;color:${s.color}">${s.name}</span><span class="tiny">真题 ${realPs.length} 套 · 模拟 ${mockN} 套</span></div>
           <div style="font-size:20px;font-weight:800;margin-top:14px;letter-spacing:-.3px">${s.name} · 学考</div>
-          <div class="tiny mt4" style="margin-top:3px">十年真题 ${qn} 题 + 2027 模拟卷原卷</div>
+          <div class="tiny mt4" style="margin-top:3px">十年真题 ${realQ} 题 + 2027 模拟卷${mockQ ? ` ${mockQ} 题` : '原卷'}</div>
           <div class="bar mt12"><i style="width:${qn ? Math.round(dn / qn * 100) : 0}%;background:${s.color}"></i></div>
           <div class="tiny" style="margin-top:6px">已练 ${dn} / ${qn} 题</div>
         </div>`;
@@ -307,12 +310,15 @@
         <div class="ring" style="--p:${pct}"><i>${pct}%</i></div>
       </div>`;
     };
+    const realN = ps.filter(p => p.kind === 'real').length;
     const imgN = ps.filter(p => p.image).length;
+    const textMockN = ps.filter(p => p.kind !== 'real' && !p.image).length;
+    const mockN = ps.filter(p => p.kind !== 'real').length;
     return `
-    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${ps.length - imgN} 套 · ${ps.reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${imgN} 套 · 原卷图片版） · 已练 ${st.done} 题</div></div></div>
+    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${realN} 套 · ${ps.filter(p => p.kind === 'real').reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${mockN} 套：文字刷题 ${textMockN} 套${imgN ? ` + 原卷图片 ${imgN} 套` : ''}） · 已练 ${st.done} 题</div></div></div>
     <div class="seg">${manifest.subjects.map(x => `<button class="${x.id === curSubject ? 'on' : ''}" onclick="location.hash='#/papers/${x.id}'">${x.name}</button>`).join('')}</div>
     ${real.length ? `<div class="section-title">历年真题 · ${real.length} 套</div>${real.map(card).join('')}` : ''}
-    ${mock.length ? `<div class="section-title">2027 模拟卷（原卷图片版）· ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
+    ${mock.length ? `<div class="section-title">2027 模拟卷 · ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
     ${!ps.length ? `<div class="empty"><div class="big">📚</div>${s ? s.name : ''}题库正在整理中</div>` : ''}`;
   }
 
@@ -650,7 +656,9 @@
       } catch (e) { }
     }
     const yr = (p.meta && p.meta.year) || 2026;
-    out.sort((a, b) => Math.abs(((a.p.meta && a.p.meta.year) || 2020) - yr) - Math.abs(((b.p.meta && b.p.meta.year) || 2020) - yr));
+    const realRank = x => (x.p.meta && x.p.meta.kind === 'real' ? 0 : 1);
+    // 优先推送真题：真题不足再补模拟题，同类内按年份就近
+    out.sort((a, b) => (realRank(a) - realRank(b)) || Math.abs(((a.p.meta && a.p.meta.year) || 2020) - yr) - Math.abs(((b.p.meta && b.p.meta.year) || 2020) - yr));
     const picks = []; const byYear = {};
     for (const it of out) { const y = (it.p.meta && it.p.meta.year) || 0; byYear[y] = (byYear[y] || 0) + 1; if (byYear[y] <= 1) picks.push(it); if (picks.length >= n) break; }
     if (picks.length < n) for (const it of out) { if (picks.length >= n) break; if (!picks.includes(it)) picks.push(it); }
@@ -710,7 +718,7 @@
       const p = await getPaper(m.id);
       p.questions.forEach(q => { if (q.topic === tid) items.push({ p, q }); });
     }
-    items.sort((a, b) => (b.p.meta.year - a.p.meta.year) || (a.q.number - b.q.number));
+    items.sort((a, b) => ((a.p.meta.kind === 'real' ? 0 : 1) - (b.p.meta.kind === 'real' ? 0 : 1)) || (b.p.meta.year - a.p.meta.year) || (a.q.number - b.q.number));
     const tn = topicName(sub, tid); const s = subMap[sub]; const ts = topicStats(sub, tid);
     // 章节知识入口
     let kn = null;

@@ -1,0 +1,869 @@
+{
+ "id": "english-mock-11",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺五",
+ "set": 11,
+ "title": "2027 英语·考前冲刺模拟卷（五）",
+ "shortTitle": "冲刺五",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "I is of ien said,\"You can't live only on air.\"But now the Chinese scientists will tell you: Maybe you can. A i cam of Chin c se sci cnt is ts have developed a new technology.Thcy turm ed CO,, one of the main grc cn hous c gases，into starch（淀粉）. Starch is the main part of flour, rice and com that we cal every day. Usually, it's created by plants with CO,, wat cr and sunlight. According to the team's director Ma Yan he, it takes the plants n carly 60 steps to produce starch. But now, the team, after six years of hard work, has found a simpler way to do this, with only Il s tcp s. \"Our study shows that creating something like starch is possible in a lab, and this technology may be hcl p ful in many areas,\"said Ma. The scientists first tum ed CO, and hydrogen （幺气）into methanol （甲醇）.Then they tum ed these small and simple methanol molecules（分子）into bigger and more complex ones.Finally，the starch was produced. This mc th od makes it possible to produce food in factories, replacing traditional farming.This will not only belp make plenty of food, but also save water and land.It may also help rc cycle CO, to deal with climate chang c, according to China Daily. The study can be helpful in space，too.Astronauts（宇航员）may no longer need to worry about their food as they travel in space.They may simply tum the CO, they breathe out into the food they eat!"
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Our bodies are made up of about 60% water, which plays a great role in many bodily functions.Drinking cn ough water is important, csp cci ally for t cena g crs. Water helps re gul atc body tcm per a ture.When we arc play or cx crc is e, our bodies heat up, and we sweat to cool down.Ifwedon'tdrink cn ough water，wc can be com c dc hydrated（脱水的)，which can result in tiredness and even diz zincs s. Another rca son why wat cr is so important is that water hcl ps b rca k down food in our stomachs and allows nut ric nts to be absorb cd more cas i ly.Without cn ough water，we might have some tummy（肚子）troubles.Drinking cn ough water is also good for our skin. Water can hclp kcep our skin looking fresh and youthful. Most importantly, water is crucial for our brains.Bc ing cven a lit tlc dc hydra tcd can affect how we fecl, how energetic we are and how well we can think. Drinking cn ough wat cr can help us think more cl carly and stay focused all day. So, how much wat cr should we drink? The usual advice is to drink at least cig ht glasses of water a day, but it can be different for each person, de pc n ding on our act iv it ics and the weather.A good way to remember is to drink when we're thirsty and have a glass or two with cach meal. In conclusion, drinking cn ough water isn't just about not bc ing thirsty but also about supporting our overall health and well-bc ing. So, don't forget to drink wat cr and stay healthy!"
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "What do people around the world think of China? According to an in term at ional survey, China's national image is improving.Over11.000 respond cnt s（受访j者）took part in it16The survey' s questions covered topics from onc's general vic w of China to its performance in tcm at ional matters. In the 2019report, China scored 6.3points out of 10 rc gard ing its image, rising from 5.8 points in 2013. Generally, developing countries had better impressions of China than de vc loped countries.17The top three countries whose respondents had the best impression of China were Mc xico, Saudi Arabia and Indonesia. 18The respondents sce China as the second most influential country in in term at ional matt crs. The Belt and Road Initiative（一带一路倡议）was the most popular of all projects made by China, CCTV News reported. China's per f oman ce in fighting the C OVID-19 pandemic （疫情) has bcen noticed by the world. Over the past few months, many countries have closed their borders（边境）and stopped trades of medicine and medical c quip ment. 19_ China has sent 34 medical teams to 32 countries and offered help to 150 countries and four in term at ional organizations. As for the future, China is cx pec ted to make more contributions lo the world.20Let's look forward to it. A.Its national image will continue to improve. B. China has still helped countries that need help. C. The developing countries gave China a score of 7. 2. D.The United States of America is the most in flu cnt i al country. The respondents are from22countries, including the US and France. Jane Goodall was born in London, England. When she was one year old, her father gave her a toy chimpanzee(黑 猩猩) called Jubilee.Some people thought it would21_her, but she loved it and it developed her early love for 22_. From a young age, Jane dreamed of living in A fic a where she could watch and write about animals. Jane's mother supported her23 and told her she must never 24 But when Jane left school, she couldn't25to go to university to follow her dream. So she worked hard to save enough26_, and in 1957, she traveled to Kenya, in Africa. There she27_with a very important scientist called Dr.Louis Leakey, who was so28with Jane that he invited her to work with him.Jane traveled to the Gombe Stream Chimpanzee Reserve in Tanzania to study chimps in the wild. At first it was 29_ to get close enough to study them, but Jane waited30every day, giving them their space. Soon they31her. By watching them closely, Jane made many groundbreaking32.Most importantly, she saw chimps making and using_33.These were something only humans were thought to do. Jane showed that there isn't a sharp divide between human and animals, after all. Later, Jane became a world leading34on chimpanzees. Jane believed that we could all make a35to the future of our planet."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "Once upon a time, there was a boy named Jack.He had many bad36(habit).One day, his teacher, an old man, 37(take) the boy to his garden. There were many different plants in the garden. The teacher pointed io 38small plant and told Jack to pull it out of the earth.The boy39(casy)did so. one.Then, the teacher continued to have the boy pull out several plants4l were even bigger.Jack began to have difficulty42_ pulling them out. At one point, he trice d his best, but could not do with these large plants.\"Ir's43 (possible)forme to finish the work,\" he said out of breath. The old man smiled and said, \"You see, it's very easy to pull out young plants.44_it's difficult to pull out large ones. When you are young, bad habits are also easy to get out of.As you grow up, the bad habits will become stronger and much4s(hard)to\"pull out\". Finally, Jack understood the meaning of this lesson and began to change his lifestyle."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm afraid I can't go to your house. I have an important appointment.",
+   "options": [
+    "Mind yourself",
+    "With pleasure",
+    "No problem",
+    "What a pity"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "What a pity",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Mum, do you mind if I invite some friends to my birthday party? The more, the better.",
+   "options": [
+    "By no means",
+    "Yes, of course",
+    "Never mind",
+    "That's all right"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "By no means",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Is Mr.Pearl available, please? .I'll just see if he is in the office.",
+   "options": [
+    "After you",
+    "Hang on",
+    "With pleasure",
+    "Go ahead"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Hang on",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Shall I order a taxi for Sarah to go to the airport tonight? I'll drive her there.",
+   "options": [
+    "Have a try",
+    "Don't mention it",
+    "Don't bother",
+    "Go ahead"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Don't bother",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Is your baby any be lter now? .She just ate too much and brought up all the things she ate.",
+   "options": [
+    "Nothing serious",
+    "Nothing special",
+    "Nothing clse",
+    "Nothing be lter"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Nothing serious",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What's the main part of flour, rice and com?",
+   "options": [
+    "Water.",
+    "Starch.",
+    "CO,.",
+    "Methanol."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Starch.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Wh nt did the scientists do first to make starch? e",
+   "options": [
+    "They recycled CO, in space.",
+    "They produced rice and com on the farm.",
+    "They turned CO, and hydrogen into methanol.",
+    "They made methanol molecules into bigger ones."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "They turned CO, and hydrogen into methanol.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What does the underlined word\"complex\" mean?",
+   "options": [
+    "Complete.",
+    "Comfortable.",
+    "Complicated.",
+    "Environmental."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Complicated.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The technology may be helpful in the following areas EXCEPT",
+   "options": [
+    "producing food",
+    "putting sunlight to good use",
+    "saving water and land",
+    "dealing with climate change"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "putting sunlight to good use",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the passage, which of the following is TRUE?",
+   "options": [
+    "It is possible to tum CO, into com now.",
+    "Producing starch in the lab needs more steps than before.",
+    "The new technology can replace traditional farming.",
+    "Astronauts may take advantage of the new technology."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Astronauts may take advantage of the new technology.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "How many reasons are listed to show water is important?",
+   "options": [
+    "Th rec.",
+    "Four.",
+    "Five.",
+    "Six."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Four.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What may happen if we don't drink enough water?",
+   "options": [
+    "Our skin may get much better.",
+    "We may feel tired and dizzy.",
+    "We may become full of energy.",
+    "Our thoughts may be more creative."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "We may feel tired and dizzy.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "According to the passage, which student has a good habit of drinking water?",
+   "options": [
+    "Alex drinks water only when he feels super thirsty.",
+    "Danny always prefers to drink cola instead of water.",
+    "Kevin rem cmb ers to drink eight glasses of milk every day.精心打",
+    "Bella drinks water with meals and cami es water all day."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Bella drinks water with meals and cami es water all day.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the main purpose of the passage?",
+   "options": [
+    "To cn courage pc ople to drink more water.",
+    "To talk about the fun of drinking water.",
+    "To explain how wale r is made in our body",
+    "To compare how different people drink water."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "To cn courage pc ople to drink more water.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Where can we most probably find this article?",
+   "options": [
+    "In a health blog.",
+    "In a travel guide.",
+    "In a fashion magazine.",
+    "In a technology news report."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "In a health blog.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "frighten",
+    "bore",
+    "confuse",
+    "annoy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "frighten",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "toys",
+    "animals",
+    "stories",
+    "scientists"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "animals",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "habit",
+    "curiosity",
+    "study",
+    "dream"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "dream",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "run away",
+    "speak out",
+    "give up",
+    "show off"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "give up",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "arrange",
+    "decide",
+    "afford",
+    "prepare"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "afford",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "room",
+    "chance",
+    "time",
+    "money"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "money",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "met",
+    "competed",
+    "worked",
+    "compared"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "met",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "polite",
+    "impressed",
+    "strict",
+    "disappointed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "impressed",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "dangerous",
+    "hard",
+    "hopeful",
+    "important"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "hard",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "suddenly",
+    "carelessly",
+    "patiently",
+    "gratefully"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "patiently",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "helped",
+    "appointed",
+    "missed",
+    "accepted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "accepted",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "discoveries",
+    "mis lakes",
+    "changes",
+    "decisions"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "discoveries",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "foods",
+    "tools",
+    "sounds",
+    "houses"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "tools",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "doctor",
+    "fan",
+    "expert",
+    "keeper"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "expert",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "living",
+    "plan",
+    "choice",
+    "difference"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "difference",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "habits",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "took",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "casily",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "in",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "impossible",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "But",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "harder",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "你的英国笔友Tom对我们庆祝生日的方式很感兴趣。请你给他回一封信。 内容包括： 1.介绍你的生日日期； 3.分享你认为的生日的意义。 注意： LR ABD 1.词数90左右； 2.开头和结尾已经给出，不计人同数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Tom, btea Yo wr s, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25
+  }
+ ]
+}

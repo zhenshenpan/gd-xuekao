@@ -1,0 +1,851 @@
+{
+ "id": "english-mock-08",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺二",
+ "set": 8,
+ "title": "2027 英语·考前冲刺模拟卷（二）",
+ "shortTitle": "冲刺二",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Have you ever wondered what it would be like to live in a world without colors? For some people, this is a reality Color blindness, also known as color vision dc fic i cn cy, affects a significant numb cr of people worldwide.It's not about seeing the world in black and white, but rather an inability to distinguish between c crt a in colors. The most common type of color blindness is red-green color blind n css. People with this condition have trouble differentiating between red and green hues. This can be a real chall c nge in daily life. For example, traffic lights rely on the clear distinction between red, yellow, and green. A person with red-grc en color blindness might have diff icu ly determining when it's safe to cross the road. Color blindness is usually a genetic condition, passed down from parents to children.However, it can also be caused by certain diseases or injuries. Scientists are constantly res c arching ways to be tier understand and potentially t real color blindness. Some new technologies are being developed, like special glasses that can help color-blind individuals sce colors more accurately. Despite the challenges, many people with color blindness lead normal, fulfilling lives.They find ways to adapt, such as using different cues in traffic lights, like the position of the lights instead of just the color. And with the support of family, friends, and society, they can overcome the obstacles that color blindness presents."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Havc you cver gott cn lost in a shopping mall or a larg c air pont? You are not alone. Finding our way in complex indoor spaces is challenge for cv cry on c.Now, sci cnt is ts are looking to an unlikely cx pen for help: thc blind mole rat (暇鼠). This furry animal, which spends almost its cn tire life in comp let c darkness underground, has an amazing ability to navigate（导航）its complex tun ncl syst cms.Res c arch crs have found that blind mole rats build m cnt al maps of their surroundings.Th cy usc a combination of scn ses-like fe cling vibrations（振动）through their feet and counting thc ir A team at a university is studying how the mole rat's brain processes this information.\"They are natural experts in indoor navigation where thc re is no light,\"says Dr.Lce, the lead res c archer.\"We want to und cr stand thc ir secret so we can apply it to tc ch no logy.\" Thc goal is to develop new navigation systems for smartphones or even small robots.The sc systems would not rely on GPS, whichdoesn'twork well indoors, but in st cad on sensors that copy the mole rat's methods.For cx ample, your phone could sense vibrations and measure move mc nts to pinpoint your location inside a building. This res c arch could be a gamc-chang cr.It could help people with visual impair mc nts（F码）navigate indoor spaces independently.It could also guide robots used for search and rescue in col laps cd buildings where GPS signals are blocked. The humble mole rat, once scen as just a simple underground creature, is now teaching us valuable lessons about design and technology, proving that solutions to human problems can sometimes be found in the natural world."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "E.Mindfulness can be wov cn into our daily lives in various simple ways."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "As a college student, I volunteered at a wildlife center in Alabama, caring mostly for baby songbirds, squirrels, and rabbits.Most were healthy, so21feeding was usually enough.With some time and effort, a teenager could usually 22_, Only once was I_23_ an injured animal—a baby rabbit whose eyes were still24 and half its nose was tom away.That25tiny thing, I know now, never had a26_of survival.Maybe I knew it then, too, but it did not stop me from weeping when it27 Many people28why wildlife rescuers cven try to save such29animals.After all, rabbits and s quim els are not endangered.But when faced with a desperately30baby animal, even the hardest human31responds.So vol un leers goto great lengths to save every creature. Even when rescue efforts fail, the act of trying still matters.32 a common animal will not change the world, but it changes the person who refuses to look away. In caring for a small life, vol unt ecr s leam patience, responsibility, and care. Every r escu cd animal i caches human a lesson on how to live more33_on this plan ct. By reaching out to a 34_animal, people discover empathy and hope within themselves. Wildlife rescue can_35_the human heart."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "www.z In his small repair cafe, Mr.Davis offered36unique service: mending one treasured item for frce cach weck. He believed in preserving memories which37(lock)within broken objects. One Wednesday，an elderly woman brought in a music box，38lid（盖子）was damaged.“It played a tour wedding,\"she said.Mr.Davis worked39(careful).When he fixed it and the tune40(begin) to play, her cyes filled with 41 (tear). That moment, he felt he had repaired more than just an object; he had restored a piece of42(happy). Word spr cad, and soon people lined up with43_(they) cherished items. Mr. Davis listened_44_every story behind them. The cafe became a place where stories were valued as much as the repairs. This exp eric n ce proved that even the45(simple)act of service, when done with heart, has the power to weave invisible threads connecting people."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm really stressed out about the upcoming exam. .Just take it one step at a time.",
+   "options": [
+    "That's too bad",
+    "Itdoesn'tmatter",
+    "Don't wormy",
+    "I can' t believe it"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Don't wormy",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Would you like to come to my party this weekend? .But I have to visit my grandparents.",
+   "options": [
+    "Id love to",
+    "Not al all",
+    "You're welcome",
+    "It's up to you"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Id love to",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Your presentation was amazing! .I'm glad you liked it.",
+   "options": [
+    "No problem",
+    "Thanks a lot",
+    "I''s nothing",
+    "That's all right"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Thanks a lot",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "How about going to the movies tonight? What's on?",
+   "options": [
+    "Sounds boring",
+    "Good idea",
+    "I'm not sure",
+    "I don't think so"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Good idea",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Could you pass me the salt, please? .Here you are.",
+   "options": [
+    "Of course",
+    "Never mind",
+    "Help yourself",
+    "That's core ct"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Of course",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is color blindness?",
+   "options": [
+    "Scei ng the world in black and white.",
+    "An inability to sce any colors.",
+    "A condition of not being able to distinguish cera in colors.",
+    "A problem with night vision."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "A condition of not being able to distinguish cera in colors.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why is red-green color blindness a challenge in daily life?",
+   "options": [
+    "Because red and green are the most common colors.",
+    "Because traffic lights use red, yellow, and green.",
+    "Becauseit' s the most common type of color blindness.",
+    "Because people with this condition can't drive."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Because traffic lights use red, yellow, and green.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the main cause of color blindness?",
+   "options": [
+    "Diseases.",
+    "Injuries.",
+    "Genetics.",
+    "Wearing wrong glasses."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Genetics.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What are scientists doing about color blindness?",
+   "options": [
+    "Trying to find ways to cure it completely.",
+    "Developing special glasses to help color-blind people see colors better.",
+    "Educating the public about color blindness.",
+    "Studying the history of color blindness."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Developing special glasses to help color-blind people see colors better.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "o.How do people with color blindness adapt to their condition?",
+   "options": [
+    "By avoiding going out.",
+    "By using alte mati ve cues, like the position of traffic lights.",
+    "By relying on others to tell them the colors.",
+    "By wearing colorful clothes."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "By using alte mati ve cues, like the position of traffic lights.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the blind mole rat known for?",
+   "options": [
+    "Its poor eyesight.",
+    "Its ability o navigate dark, complex spaces.",
+    "Its fumy appearance.",
+    "Its ability to build tall structures."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Its ability o navigate dark, complex spaces.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "How do blind mole rats build mental maps of their surroundings?",
+   "options": [
+    "Through smell and hearing.",
+    "Through vision and memory.",
+    "By sensing vibrations and counting their steps.",
+    "By sensing temperature and humidity."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "By sensing vibrations and counting their steps.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why are scientists interested in blind mole rats?",
+   "options": [
+    "They want to keep blind mole rats as guide pets.",
+    "They want to build better underground tunnels.",
+    "They want to study blind mole rats'eating habits.",
+    "They hope to copy their skills to improve navigation technology."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "They hope to copy their skills to improve navigation technology.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Who could benefit most from the new technology based on mole rats?",
+   "options": [
+    "People who are fond of going shopping.",
+    "Guide robots and visually impaired people.",
+    "Farmers who work hard on their farms.",
+    "Pilots who work hard for airlines."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Guide robots and visually impaired people.",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "extra",
+    "frequent",
+    "regular",
+    "hourly"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "regular",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "compete",
+    "succeed",
+    "hesitate",
+    "escape"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "succeed",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "assigned",
+    "passed",
+    "shown",
+    "offered"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "assigned",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "blind",
+    "closed",
+    "bright",
+    "curious"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "closed",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "cute",
+    "calm",
+    "special",
+    "poor"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "poor",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "necessity",
+    "chance",
+    "talent",
+    "will"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "chance",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "pass cd away",
+    "gave away",
+    "tum ed away",
+    "went away"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "pass cd away",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "realize",
+    "guess",
+    "wonder",
+    "explain"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "wonder",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "interesting",
+    "precious",
+    "pretty",
+    "common"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "common",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "struggling",
+    "running",
+    "crying",
+    "shaking"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "struggling",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "voice",
+    "nature",
+    "heart",
+    "brain"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "heart",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "Laughing",
+    "Quitting",
+    "Checking",
+    "Saving"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Saving",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "gently",
+    "creatively",
+    "simply",
+    "ideally"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "gently",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "graceful",
+    "fearless",
+    "helpless",
+    "joyful砖本"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "helpless",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "win",
+    "mend",
+    "excite",
+    "reveal"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "mend",
+   "explanation": "",
+   "score": 3
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "a",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "are",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "whose",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "carefully",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "began",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "tears",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "happiness",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "their",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "simplest",
+   "explanation": "",
+   "score": 2
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，你参加了学校组织的一次户外拓展活动，请给你朋友Tom写一筒邮件介绍这次经历。 内容包括： 1.活动的地点和目的； 2.活动中印象深刻的项目（如攀岩、团队合作游戏等）及过程； 3.这次活动对你个人能力或团队协作方面的提升。 注意： 1.词数90左右； 2.开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Tom, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25
+  }
+ ]
+}

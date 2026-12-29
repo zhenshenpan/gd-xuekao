@@ -1,0 +1,956 @@
+{
+ "id": "english-mock-03",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真三",
+ "set": 3,
+ "title": "2027 英语·全真模拟卷（三）",
+ "shortTitle": "全真三",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Last weekend, I went camping after a long time of tiring work.The trip let me enjoy the clear lake and beautiful views in the woods. I felt the differ cn ce at once. I relaxed. I came home feeling rested and a lim le more che c rful. Going camping became a way to reduce the worry in my life. I not only got a nice weekend, but I was also experiencing the benefits of nature to my mental health something that res c archers and healthcare providers have long noticed.Res c arch has found that as little as five minutes in nature can be helpful for people to reduce worry and fecl hap pic r. This means that we can get relaxed and feel better from stepping outside right away. If we are unable to put our whole body and mind into nature-for example, by taking a weekend camping trip-we can still find chances in our area. We can take a five-minute b rca k in a small park ncar our house or take a moment to sit under a large tree. We'll find them useful for refreshing our minds.Our be tier feelings in later life can evince the active influence of nature. Besides simply spending more time outdoors, consider how we can enjoy nature even if we have no time to gel close to nature.Listen to recorded bird songs or rainstorms instead of music, bring green plants or put pictures of natural beauty into our home.Although bringing nature indoors is quite different from a real outdoor experience, we can still feel nature and exp c rien ce improved feelings. Being in nature doesn'task anything of us. Slow down, go outside, and notice what's around us.Listen, touch and smell, and we will really notice a benefit in our mental health."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Officially: Iceland is no longer mosquito-free（无效）.On Oct21，Iceland' s Natural Sci c ncc Institute announced that thr cc mosquitoes had becn discovered near Reykjavik, the capital city. This marks \"the first record of mosquitoes in the wild in Icc land,\"Matthias Alfred son, a sci cnt is t at thc institute, told CNN. Mosquito cs are common in s cc ts with over3,700 spc cie s world wi dc, according to the US Centers for Disease Control and Prevention. Iceland, thanks to its cold, harsh climate, was once onc of only two places on Earth without mosquitoes-thc other being Antarctica. However, climate change is changing thal. This spring, Iceland saw record temperatures, 26.6C on May 15, with somc areas r caching 1o C above average, according to the Icc land ic Met coro logical Of icc. Iceland isn'talone: Hawaii lost its mosquito-free status in 1826, when mosquitoes“hitchhiked\"there on European and Amc rican ships.They thrived in Hawaii's warm c lima tc, and in recent years, global warming has helped expand their rang c into the islands'higher-c lev ation forests that wcre once too cold for them. Mosquitoes d cpc ndh cavil yon tcm pcr a ture for survival：they are cold-blooded，poi kilo thermal（变温的），meaning their body temperature matches their c nv ironmen t，explain cd The Con vcrs ation.Mosquito larvae（幼虫）necd tcm per a ture s between7℃and 16℃ to grow，and adults prefer tcm per a ture s over 27℃, hi be mating（冬眠）when temperatures drop below 1o'C. Besides temperature, climate change also aids mosquito spread by disrupting precipitation pati cms（降水模式）一given that mosquitoes develop in stagnant dirty water before maturing into adults，the Stanford Report noted.And floods create breeding pools for them, while droughts lead pc ople to store water, increasing mosquito habitats, according to the World Mosquito Program, a non-profit organization run by Monash University in Australia. While mosquitoes are thriving due to climate change, other animals are being forced to move farther north as a result of the same trend, World A rl as notes.This is particularly true for Arctic species like polarbears and snowy owl."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Whatever your tastes are, it is likely that many of you are using 3D printers to create your favorite meals. Still, anyone interested in the future of food can find technologists printing out snacks, from steaks to cakes, at thc push of a button. 16 Trials at Columbia Uni vcrs it y are revealing that food can be prepared using a 3D printer and cooked using blue light lasers (激光). Columbia's Creative Machines Lab team is hoping to build a digital personal chef to deliver food to suit individual tastes. 17So far their experiments with chicken have created laser-cooked samples that have the same flavor profile as traditional cooking.\"We need a high-level software that cn able s people to design the foods they want.\" group leader Hod Lips on said.“18 19 Thc world's first 3D printing restaurant-Food Ink-has served up treats to diners direct from printer to plate.Meat substitute（替代品）companies combine digital modeling with printing to create meat made purely from plant proteins and fats. High on the list of advantages is the fact that printed food can be healthier, lower the environmental impact of food production, and cut was tc.20With technology advancing rapidly, such innovation is likely to be com c part of our daily life. A.Now laser cooking has arrived. B.Food printing and new preparations are going mainstream. C. These benefits could well change the way we think about and eat food. D.And then we also need a place where people can share digital recipes like we share music. E. To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Last December I faced the same problem many people know too well: What do you buy for a f ric nd who already 21_ c very thing? My best friend Lily buys whatever she likes the moment she _22_ it. I walked through shops for hours,23_candles and scarves that I knew she would never use.Then someone told me about a small cc rami c（陶瓷 的) studio_24_ by An s ley B unger. An s ley makes25_ cups. She builds tiny clay cats and26them on the side of each cup. I sent her a clear 27_of Lily s gray cat, Misty.Two weeks later a brown box28.Inside was a smooth white cup with Misty siting on a lit le cat tree that wound around the handle like a spring.Every hair had been shaped29, and then painted in soft gray and white. A clear coating made the cup safe for tca and30 to wash. 1_31_ the cup in colorful paper and waited for her birthday. When Lily 32_ it, she stared in silence, then 33wider than I had seen. She held the cup up to the light and34touched the tiny clay cars, her eyes shining with joy. Later she poured coffee into it, took a photo for social media, and sct it on her desk. The cup cost more than I planned, but watching Lily's35_made the price feel worthwhile."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "O. Henry was a pen name used by an American writer of short stories. His real name was William Syd n cy Porter. He was bom in North Carolina in 1862. As a young boy he lived an36_(excite) life. He did not go to school for very long,37he managed to teach himself everything he needed to know.When he was about 20 years old, O.Henry went to Texas,38he tr icd different jobs.He first worked on a newspaper, and then had a job in a bank. He also tried his hand at39_(run) small businesses, such as a drugstore and two_40(bookstore), but none of these ventures succeeded.When some money went missing from the bank, O.Henry41(believe)to have stolen it. Because42that, he was sent to prison. During the th rce years in prison, he learned to write short stories. 43 he got out of prison, he went to New York and continued writing. He wrote mostly about New York and the life of44poor there.People liked45(he)stor ics, because simple as the tales were, they would finish with a sudden change at the end, to the readers'surprise."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I am so glad I caught you at home. I need your help! , Robin?",
+   "options": [
+    "What else",
+    "How come",
+    "Why not",
+    "What's up"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "What's up",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "How about dinner tonight? It's on me.",
+   "options": [
+    "You are welcome",
+    "Well, I'm afraid so",
+    "Oh, I'd like to",
+    "That's all right"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Oh, I'd like to",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "We can talk about it over lunch.",
+   "options": [
+    "Never mind",
+    "With pleasure",
+    "That depends",
+    "It's out of the question"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "With pleasure",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Reading is the best way to pass time on the train. .I never go travelling without a book.",
+   "options": [
+    "You are joking",
+    "I don't think so",
+    "That's true",
+    "It sounds like fun"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "That's true",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why does the writer mention the research in Paragraph2?",
+   "options": [
+    "To introduce the trip at the week c nd.",
+    "To compare outdoor and indoor activities.",
+    "To explain the influence of being outdoors.",
+    "To discuss the method of the health research."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "To explain the influence of being outdoors.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Whal does the underlined word \"evince\" in Paragraph 3 probably mean?",
+   "options": [
+    "Show.",
+    "Give.",
+    "Improve.",
+    "Change."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Show.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can help people feel better according to the writer?",
+   "options": [
+    "Putting plants at home.",
+    "Sitting by the doors.",
+    "Taking pictures of houses.",
+    "Listening to rock music."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Putting plants at home.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What is the writer's main purpose in writing this text?",
+   "options": [
+    "To analyze the disadvantages of city life.",
+    "To describe personal womy about nature.",
+    "To share a story about nature with readers.",
+    "To encourage readers to get close to nature."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "To encourage readers to get close to nature.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the focus of Paragraph 1?精心打",
+   "options": [
+    "The reason for Iceland's mosquito-free history.",
+    "The first discovery of mosquitoes in Iceland.",
+    "The climate feature of Iceland's capital.",
+    "A sci cnt is t working in Iceland's institute."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "The first discovery of mosquitoes in Iceland.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the underlined word\"thrived\"in Paragraph4 probably mean?",
+   "options": [
+    "Grew rapidly.",
+    "Survived hardly.",
+    "Disappeared sudd ealy.",
+    "Changed completely."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Grew rapidly.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What do we know about mosquitocs'temperature preferences from Paragraph 5?",
+   "options": [
+    "Adults hi be mate when temperatures are above27C.",
+    "Young mosquitoes need temperatures below7Cto grow.",
+    "Adults thrive in temperatures higher than 27°C.",
+    "Their body temperature remains constant in cold environments."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Adults thrive in temperatures higher than 27°C.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What can be inferred from the last paragraph?",
+   "options": [
+    "More animals will c nter Iceland in the fu tur c.",
+    "Arctic species suffer most from c lima tc change.",
+    "Mosquitoes will continue to expand their range.",
+    "Climate change affects animal movements differently."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Climate change affects animal movements differently.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the main idea of the passage?",
+   "options": [
+    "Climate change increasesmosquitoes'impact on health.",
+    "Climate change provides conditions for mosquito survival.",
+    "Climate change spreads mosquitoes and affects other species.",
+    "Climate change makes Iceland and Hawaii lose mosquito-free status."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Climate change spreads mosquitoes and affects other species.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Now laser cooking has arrived.",
+    "Food printing and new preparations are going mainstream.",
+    "These benefits could well change the way we think about and eat food.",
+    "And then we also need a place where people can share digital recipes like we share music.",
+    "To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Now laser cooking has arrived.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Now laser cooking has arrived.",
+    "Food printing and new preparations are going mainstream.",
+    "These benefits could well change the way we think about and eat food.",
+    "And then we also need a place where people can share digital recipes like we share music.",
+    "To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "To turn this ambitious goal into reality, the team has been devoted to related res c arch.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Now laser cooking has arrived.",
+    "Food printing and new preparations are going mainstream.",
+    "These benefits could well change the way we think about and eat food.",
+    "And then we also need a place where people can share digital recipes like we share music.",
+    "To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "And then we also need a place where people can share digital recipes like we share music.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Now laser cooking has arrived.",
+    "Food printing and new preparations are going mainstream.",
+    "These benefits could well change the way we think about and eat food.",
+    "And then we also need a place where people can share digital recipes like we share music.",
+    "To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "Food printing and new preparations are going mainstream.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Now laser cooking has arrived.",
+    "Food printing and new preparations are going mainstream.",
+    "These benefits could well change the way we think about and eat food.",
+    "And then we also need a place where people can share digital recipes like we share music.",
+    "To turn this ambitious goal into reality, the team has been devoted to related res c arch."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "These benefits could well change the way we think about and eat food.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "needs",
+    "borrows",
+    "knows",
+    "owns"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "owns",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "sees",
+    "hears",
+    "recognizes",
+    "ignores"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "sees",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "hiding",
+    "holding",
+    "designing",
+    "collecting"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "holding",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "ugly",
+    "heavy",
+    "plastic",
+    "special"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "special",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "throws",
+    "finds",
+    "places",
+    "feeds"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "places",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "photo",
+    "name",
+    "address",
+    "bowl"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "photo",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "function cd",
+    "ami ved",
+    "fell",
+    "moved"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "ami ved",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "by hand",
+    "in doubt",
+    "in pain",
+    "by accident www."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "by hand",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "urgent",
+    "dangerous",
+    "easy",
+    "impossible"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "easy",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "recycled",
+    "marked",
+    "drew",
+    "wrapped"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "wrapped",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "smiled",
+    "shouted",
+    "appeared",
+    "jumped"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "smiled",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "rudely",
+    "gently",
+    "angrily",
+    "creatively"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "gently",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "worry",
+    "kindness",
+    "surprise",
+    "em baras s ment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "surprise",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "exciting",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "but",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "where",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "running",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "bookstores",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "was",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "of",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "After",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "his",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假如你叫李华，你的美国网友Pct cr打篮球时意外受伤，请你用英文给他发一封电子邮件。 主要内容包括： 1.简单询问病情； 2.介绍一下你近期学校活动及学习情况； 3.表达祝愿。 注意： 1.词数90左右； 2.开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Peter, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 4,
+  "reading": 14,
+  "cloze": 13,
+  "grammar": 10,
+  "writing": 1
+ }
+}

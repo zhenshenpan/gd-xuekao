@@ -1,0 +1,1052 @@
+{
+ "id": "english-mock-01",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "全真一",
+ "set": 1,
+ "title": "2027 英语·全真模拟卷（一）",
+ "shortTitle": "全真一",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "I used to work in an office where the air-conditioning was always too cold. One winter aft emo on, I noticed thal a new co league, Anna, was shivering （发抖)at her desk. She had forgotten to bnng a J jacket, and her hands were almost blue, I asked if she wanted to borrow my sweater, but she pout ely refused, saying she didn't want to trouble me. A few days later, I had to attend a meeting in a small room upstairs.The room was even colder, and I didn't have anything warm to wear. When I came back to my desk, I found a folded blanket on my chair with a note: For the cold then, we've helped each other out in small ways—sharing snacks, covering for each other when someone is late, and even leaving encouraging notes on sticky pads. One morning，the office manager announced that the company would downsize（裁员）and some people would lose their jobs.Everyone felt nervous.That afternoon, Anna left a small box on my desk.Inside was a small plant and a card that read:\"Whatever happens, keep growing. A week later, I found out I was not on the list. Anna wasn't so lucky. On her last day, I gave her a photo album filled with pictures of our team and a note:“Thank you for the warmth. I'll pay it forward.\" She hugged me and said, \"That's the best gift I could ever receive.\""
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "Many people think that recycling is the best way to protect the environment.But is it always true? A recent study shows that recycling can sometimes cause more harm than good if not done properly. Take plastic recycling as an example.Plastic bottles are often collected, cleaned, and melted down to make new of plastic are difficult to process and end up in landfills anyway. Another problem is\"wish cycling\"when people throw things into ne cycling bins even though they are not sure if they can be rc cycled.This makes the whole process more cx pensive and time-consuming.For example, if a food container is stil dirty，it can con tamina tc（污染）other recyclable items，making the mun recyclable. So whnt can we do? Experts suggest that reducing waste and reusing items are better ways to protect the c nv iron m cnt. For instance, using a reusable water bottle instead of buying plastic ones can save more enc rgy than rc cycling hundreds of bottles. Bringing your own shopping bags and avoiding single-use products are also effective. Rc cycling is still important, but it should be the last stcp, not the first. The best order is: reduce, reuse, recycle. By following this rule, we can truly mak ca difference."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "In a world full of noise and endless social activities, the idea of spending time alone might seem strange, or even a little lonely. But experts say that spending some quality time by yourself is actually healthy. 16 So, whar is\"bc ing alone\"? It doesn't necessarily mean physical isolation.17It is a choice to step back from the voices of others and listen to your own thoughts. This can happen cven in a crowded place. The rc are several important benefits to this pr act icc. First, it allows for deep thinking.Without the in flu cn ce of others opinions, you can better understand what you truly wanl and believe.18It helps you relax and manage daily stress. This quiet time is like recharging a battery, preparing you to cng age with the world more energetically later. However, like all good things, balance is key. Staying alone for too long is not the goal.19_ It's about fn ding a healthy balance between connecting with others and connecting with yourself. 20_You could spend fifteen minutes reading in a quiet comer, or simply take a short walk without your phone. Give it a try, and you might be surprised by the clarity and calm it brings to your busy life. A.Another benefit is that it reduces stress. B. In fact, it can be a source of strength and creativity. C.The true purpose is to build a better relationship with yourself. D.If you'renew to it, start small. E.In st cad, it'sabout being mentally focused on yourself."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "Mrs. Green was a kind old lady who lived on our street. In her front yard stood a small wooden box on a post-a \"Little Frce Library\".Anyone could21a book or take one to read. Every day after school, I would see her sitting inside her house, watching through the window.I thought she was just making sure no one 22 the books. To me, the library seemed more like a test of honesty than a place of 23 One rainy after moon, I ran to the library to24the rain.To my surprise, I found my favorite science book inside, which I had lost weeks ago! A note was stuck on it:“I thought you might be25this.-Mrs.Green.\"I was touched but also a little26.How did she know it was mine? I took it home happily, only to find it wasn't actually mine. The next day, I went to her door to return the book, thinking she'd want it back for the library.\"Oh, that's not a library book, dear,\"she said with a warm smile. \"That's from my own shelf. I see you reading by my window every day, and I27which stories you liked.\" I was stunned.Shewasn't watching us; she was28us.That small box wasn't just for sharing books; it was her way of connecting with the neighborhood, especially kids like me who loved reading but were too29_ to talk to an adult. From then on, I visited the library more often, sometimes leaving notes of my own. I cven stared putting my own finished books inside for others. Mrs. Green and I never had long_30, but we shared a silent understanding. One day, I noticed the library was31.Mrs.Green's house was quiet.A nci ghb or told me she had to move to a nursing home.I felt a deep sense of32 Weeks later, a new, slightly bigger library appeared in my own front yard, put upby my parents. On it was a sign: \"Inspired by Mrs.Green.Keep the33going.\"Now, I'm the one who sits bymy window, wal ching children discover books. Every time I see a child's face light up after finding a perfect book, I feel the same34_Mrs. Green must have felt. That small library taught me that kindness is like a good book once you35 it, it naturally gets passed on"
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "心打造 Do you enjoy reading? Reading can open upa whole new world to you,36can help you learn new things, relax your mind, and improve your language skills. World Book Day37(celebrate)on April 23rd every year.It was setup to encourage people, especially young people, to discover the pleasure of reading.38_that day, many schools and libraries hold special activities, such as book fairs and reading_39(compete). This year, our school will also take part.We plan40(organize) a book-sharing event at the playground. Students can bring41(they)favorite books and share them with others.42you don't have a book to share, you can bo row one from the school library. The event will start at 9 a. m. and last for three hours. There will be different43(station). At the \"Reading Comer\", you can sit44(quiet) and read. At the“Book Exchange\", you can trade books with others. We hope that through this event, more students will develop a habit of reading. Reading is not only a way to gain knowledge, but also a way to connect with 45world. So why not pick up a book and start reading today?"
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm sorry I broke your pen. .It's not a big deal.",
+   "options": [
+    "That's right",
+    "Never mind",
+    "You're welcome",
+    "Here you are"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Never mind",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Would, you mind opening the window? It's a bit hot here.",
+   "options": [
+    "Not at all",
+    "I'm afraid not",
+    "That's OK",
+    "My pleasure"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Not at all",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm going to take the driving test tomorrow.",
+   "options": [
+    "Good luck",
+    "Congratulations",
+    "Sounds great",
+    "Never mind"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Good luck",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Could you please pass me the salt?",
+   "options": [
+    "Yes.I could",
+    "Here you are",
+    "Not at all",
+    "Itdoesn'tmatter"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Here you are",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "What do you think of the movie we watched last night? I want to watch it again.",
+   "options": [
+    "It's boring",
+    "I'm afraid not",
+    "It was great",
+    "I don'tthink so"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "It was great",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why was Anna shivering.",
+   "options": [
+    "She was ill.",
+    "She was nervous about a me eung.",
+    "She didn't have warm clothes.",
+    "She was afraid of her new colleagues."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "She didn't have warm clothes.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What did the author do when she noticed Anna was cold?",
+   "options": [
+    "She tum ed up the air-conditioning.",
+    "She lent Anna her sweater.",
+    "She invited Anna to go outside.",
+    "She offered to share her blanket."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "She lent Anna her sweater.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What can we learn from Anna's note on the blanket?",
+   "options": [
+    "She didn't like the office environment.",
+    "She wanted to show her thanks.",
+    "She needed help with her work.",
+    "She was good at making jokes."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "She wanted to show her thanks.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why did everyone feel nervous?",
+   "options": [
+    "The company would cut jobs.",
+    "The manager was very strict.",
+    "The office would move to a new place.",
+    "The team would have more work todo."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "The company would cut jobs.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What does the underlined phrase“pay it forward\"mean?",
+   "options": [
+    "To re tun the money.",
+    "To give help to others",
+    "To take a photo with someone.",
+    "To look for a new job."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "To give help to others",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "11",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the main idca of Paragraph 2?",
+   "options": [
+    "Plastic bottles are casy to rc cy clc.",
+    "Plastic rc cycling has disadvantages.",
+    "Plastic products are very popular.",
+    "Plastic was tc is harmful to health."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Plastic rc cycling has disadvantages.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is \"wish cycling\"?",
+   "options": [
+    "Rc cycling only plastic bottles.",
+    "Rc cycling things that are not recyclable.",
+    "Recycling it cms to get money.",
+    "Rc cycling products at home."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "Rc cycling things that are not recyclable.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Why is a dirty food contain cr a pro bl cm?",
+   "options": [
+    "It smells bad.",
+    "It al tracts insects.",
+    "It may damage the recycling machine.",
+    "It may make other items un recyclable."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "It may make other items un recyclable.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "Which of the following does the writer think is the best way to protect the en v iron meat?",
+   "options": [
+    "Rc cycling more plastic products.",
+    "Buying cheap products.",
+    "Reducing waste and reusing items.",
+    "Throwing everything into landfills."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Reducing waste and reusing items.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What is the best itle for the passage?",
+   "options": [
+    "The Truth About Rc cycling",
+    "The History of Plastic",
+    "The Benefits of Reusing",
+    "The Future of Enc rgy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "The Truth About Rc cycling",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Another benefit is that it reduces stress.",
+    "In fact, it can be a source of strength and creativity.",
+    "The true purpose is to build a better relationship with yourself.",
+    "If you'renew to it, start small.",
+    "In st cad, it'sabout being mentally focused on yourself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "In fact, it can be a source of strength and creativity.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Another benefit is that it reduces stress.",
+    "In fact, it can be a source of strength and creativity.",
+    "The true purpose is to build a better relationship with yourself.",
+    "If you'renew to it, start small.",
+    "In st cad, it'sabout being mentally focused on yourself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "In st cad, it'sabout being mentally focused on yourself.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Another benefit is that it reduces stress.",
+    "In fact, it can be a source of strength and creativity.",
+    "The true purpose is to build a better relationship with yourself.",
+    "If you'renew to it, start small.",
+    "In st cad, it'sabout being mentally focused on yourself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "Another benefit is that it reduces stress.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Another benefit is that it reduces stress.",
+    "In fact, it can be a source of strength and creativity.",
+    "The true purpose is to build a better relationship with yourself.",
+    "If you'renew to it, start small.",
+    "In st cad, it'sabout being mentally focused on yourself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "The true purpose is to build a better relationship with yourself.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "Another benefit is that it reduces stress.",
+    "In fact, it can be a source of strength and creativity.",
+    "The true purpose is to build a better relationship with yourself.",
+    "If you'renew to it, start small.",
+    "In st cad, it'sabout being mentally focused on yourself."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "If you'renew to it, start small.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "borrow",
+    "donate",
+    "sell",
+    "write"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "donate",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "damaged",
+    "re tum ed",
+    "needed",
+    "finished"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "damaged",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "sharing",
+    "business",
+    "competition",
+    "collecting"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "sharing",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "seek",
+    "escape",
+    "prevent",
+    "separate"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "escape",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "looking after",
+    "looking for",
+    "looking into",
+    "looking al"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "looking for",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "curious",
+    "guilty",
+    "confident",
+    "relaxed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "curious",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "questioned",
+    "recorded",
+    "noticed",
+    "doubted"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "noticed",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "guiding",
+    "following",
+    "teaching",
+    "ob s cr ving"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "ob s cr ving",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "busy",
+    "shy",
+    "lazy",
+    "proud"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "shy",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "debates",
+    "lessons",
+    "conversations",
+    "stories"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "conversations",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "broken",
+    "open",
+    "full",
+    "locked"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "locked",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "loss",
+    "anger",
+    "relief",
+    "courage"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "loss",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "work",
+    "game",
+    "cycle",
+    "record"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "cycle",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "patience",
+    "sadness",
+    "joy",
+    "surprise"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "joy",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "own",
+    "close",
+    "experience",
+    "recommend www"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "experience",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "which",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "is",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "38",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "On",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "competitions",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "to",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "their",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "If",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "stations",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "quietly",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "the",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，你校英文报发起“A Step Out of My Comfort Zone主题征文，分享个人突破经历。请你写一 篇短文投稿，内容包括： 1.叙述一次你不得不走出“舒适区”去完成的任务或挑战（如：公开演讲、竞赛等）； 3.总结这次经历对你个人成长的意义。 注意： 1.词数90左右； 2.顾目自拟； 3.可适当增加细节，以使行文连贯。 ea",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 15,
+  "cloze": 15,
+  "grammar": 10,
+  "writing": 1
+ }
+}

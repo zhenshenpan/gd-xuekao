@@ -1,0 +1,1014 @@
+{
+ "id": "english-mock-09",
+ "subject": "english",
+ "subjectName": "英语",
+ "year": 2027,
+ "kind": "mock",
+ "setName": "冲刺三",
+ "set": 9,
+ "title": "2027 英语·考前冲刺模拟卷（三）",
+ "shortTitle": "冲刺三",
+ "duration": 90,
+ "totalScore": 150,
+ "passages": {
+  "readA": {
+   "id": "readA",
+   "label": "A",
+   "text": "Recently, ve been on a memory trip.The memories were actually my mother-in-law's.She'd always wanted to revisit the town in Tavistock, where she was born and grew up, evcn though she'd once rushed to leave it. But such nostalgic（怀旧的）trips can be disappointing.So much has changed.Isit worth the risk? My wife had tried to arm ange visits to two houses. How would pc ople react when they got a letter from a total stranger asking to bring her elderly mother round, just because she'd lived thc re as a girl? The letters were a shot in the dark.The only reply was a rejection from a lady whose husband had just broken both feet. Well, we'd paid for the trip, so why let the opportunity go to waste? No reply had come from the second house, number17, so we decided just to look at it from the outside.Ex ccp t:\"Are you sure it was number 17? It says number 12 here.\" The houses had been renumbered my wife had written to the wrong house.Then, as we stood outside number12, a message arrived from number 17:“Anytime tomorrow mo ming would be fine. Look forward to s cc ing you.\" We knocked at number 12. Another disappointment: no one home only two cats on armchairs. But we returned the next mo ming.This time, the owner welcomed us in, happily showing us pictures of the renovations （新）he'd done to this 18th-century house. A letter sent to the wrong address rarely leads toa happy ending.In both stories and life, a simple misdirection can cost dearly a dream job lost, ora long-awaited reunion missed.But our story did end happily, and I take my hat off to the people of Tavistock.We weren't perfect strangers, but they were perfect hosts."
+  },
+  "readB": {
+   "id": "readB",
+   "label": "B",
+   "text": "On January 20th, Chinese AI company D ccp Seek rel cas cd its latest AI mod cl, Dc ep S c ek-Rl, which took the AI world by sur p risc.The company also launched its nam csa kc （同名）chat bot, which is a direct comp e it or to Chat GP T. Dc ep Seek-RI is particularly good at tasks that rc quire logical in fc ren cc（逻辑推理）and real-tim cdc c is ion-making. Whether it's solving difficult math pro bl cms or br caking down complex sci cnt if ic questions, Dec p S c ck-RI's unique system allows itto improve its thinking and pro bl cm-solving abilities overtime. Unlike other Al models, D ccp Seek-Rl is frce to use and open-source, making it available for developers to study and build upon. As a D ccp Sc ck cng in cer said,“We want Al to be a friend, not something only rich pc ople can use.\" On its first day online, over 19,000 programm crs worldwide started projects to study it and most thought highly of it. Even a top sci cnt is t from Meta (a famous U. S. technology company) praised it saying,\"This kind of free AI could change the world.\" The rise of Deep Seek has also brought its founder, Liang Wen feng, into the spotlight.Bom in 1985 in small town in Guangdong Province, Liang was greatly influenced by his parents who were both primary school teachers.Even a young age. In university, he developed a strong interest in machine learning, paving the way for his future achievements. In 2023, Liang found cd Deep Seek in Hangzhou. He has put together a talented, driven team where cach member specializes (专攻)in their strengths. So far, they've developed several AI models. Deep Seek is reshaping the AI industry. Il proves that China isn't just catching up with the West in technology-it's setting new rules for the game."
+  },
+  "readD": {
+   "id": "readD",
+   "label": "七选五",
+   "text": "Successful pc ople know this is not true. 16_For example, if a student fails a test, a loser might complain, \"The test was too hard.\"A winner would think,\"I should have studied harder.\"17 Everything in life happens for a reason. By finding out causes, we gain control over effects. Imagine rwo run nes: once trains daily, while the other skips practice.18This idea works in all parts of life, like school tests or making friends. Studies show that hard work believers are much more likely to reach their goals. Bc ing around positive thinkers also matters. Positive friends can increase your chances of success, much like sunlight hcl ps plants grow. 19_ Avoid those who say you can't do things. Their bad thoughts can stunt (阻碍) your growth. 20Whether in studies, health, or relationships, you are in control. Accepting this truth isn't always easy, but it's the first step to greatness. As the saying goes, “You were bom to succeed. \" Now, it's time to choose victory. zb tea A.In the cnd, your choices decide your future. B. In this way, they turn challenges into chances. C. Just like farmers, you can help your\"success seeds\"grow by working hard. D.Research shows that most successful people actively look for the causes behind events. E. Thc ir race results are not just luck they are casy to guess."
+  },
+  "cloze": {
+   "id": "cloze",
+   "label": "完形填空",
+   "text": "After I graduated from the uni vce rsi ty, I got so pressured in finding a job. I did a lot of 21 _ both online and handing in person to a particular company. It occurred, one day I went to22_my CV（履历）to a certain company and I wanted to meet the human resource manager in person because I believed it was a better 23 than leaving my CV at the reception. Unfortunately, in this company the24did not allow me to see the human resource man ag cr and2s asked me to just leave the CV with her and that she would26it I was really27since I knew she wouldn't do thal and my CV will just be thrown in the trash can, I thought so because it usually28a lot in some other companies.So I just lefi with my head29_and never thought about it again since I knew I would never get any30_ from the company. Weeks passed and one day I received a call from a(an)3)number and guess whal...it was the human resource manager of that same company. I was r elly shocked since I did not _32_ it at all. So he said he received my CV and that he would_33_ it. I was so happy and felt bad at the same time for34_the receptionist the other day.This humbled me and it was _35to believe in people and not assume things just because of the norm (常规)."
+  },
+  "grammar": {
+   "id": "grammar",
+   "label": "语法填空",
+   "text": "As a famous productive poet, Lu You from the Song Dynasty wrote more than 20, 000 poems in his lifetime.The reason 36Lu You could write so much poetry was that he was talented, but more_37_(important), he also lived a long life. According to historical records, he lived to be 85 years old, the38(long) living poct in the Song Dynasty. However, Lu You was weak when he was a child. Lu You joined the military as_39_ adviser in his middle ages and 40_ (start) to exercise his body and le amt martial arts. After training for two years, Lu You could shoot down a flying ca g le41(use)a bow and arrow, and he even killed a tiger. During his later years, Lu You started the body building42_(call) ch osho, or shouts, a long and loud cry. Ch osho was quite popular in ancient43(time), which was not roaring or whistling, but a44(skill)health method. When ancient people did ch osho, they opened their body, breathed in deep and then breathed out in rhyme Ch osho can relax your body and put you in a good mood. For Lu You, ch osho helped him get rid45_ diseases and medici nc."
+  }
+ },
+ "questions": [
+  {
+   "number": "1",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I'm somy I made a mistake! .Nobody is perfect.",
+   "options": [
+    "Take your time",
+    "You're right",
+    "Whatever you say",
+    "Take it casy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Take it casy",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "2",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "I gel atleast half an hour of ex crc is e almost everyday. - Oh great!",
+   "options": [
+    "Good luck",
+    "Cheer up",
+    "Same to you",
+    "Keep it up"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Keep it up",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "3",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Honey, I won two tickets to Hawai next month! ! Let's do some planning.",
+   "options": [
+    "Lucky you",
+    "Guess what",
+    "I like New York best",
+    "Believe it or not"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "Lucky you",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "4",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Can you come to a party on Saturday, Peter? -Oh, I'm already going out, I'm afraid.",
+   "options": [
+    "what a pity!",
+    "don't ask!",
+    "how come?",
+    "so what?"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "what a pity!",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "5",
+   "type": "choice",
+   "section": "情景交际",
+   "passageId": null,
+   "stem": "Ir' s raining heavily outside.You can use my umbrella. .'ll return it to you tomorrow.",
+   "options": [
+    "Here you are",
+    "It' s very kind of you",
+    "I have a raincoat",
+    "That's tem i ble"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "It' s very kind of you",
+   "explanation": "",
+   "score": 3,
+   "topic": "situation"
+  },
+  {
+   "number": "6",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "What does“a shot in the dark\" in Paragraph 2mean?",
+   "options": [
+    "An attempt with little hope.",
+    "A risky request.",
+    "A careless decision.",
+    "An invitation with no response."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "An attempt with little hope.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "7",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "Why there was no reply from the second house?",
+   "options": [
+    "The letter was sent to the wrong address.",
+    "The owner was too busy to reply in time.",
+    "The owner refused to accept the invitation request.",
+    "The letter was lost during the postal delivery."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "The letter was sent to the wrong address.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "8",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "According to the text, the house numbered12was",
+   "options": [
+    "always empty except for two cats",
+    "the mother-in-law's actual birthplace",
+    "an 18th-century house that had been renovated",
+    "newly-built house with modem decorations"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "an 18th-century house that had been renovated",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "9",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "The author's feelings about the trip changed from being worried to",
+   "options": [
+    "rather confused",
+    "pleasantly surprised",
+    "totally worthless",
+    "a bit disappointed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "pleasantly surprised",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "10",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readA",
+   "stem": "o.Which of the following could be the best title for the text?",
+   "options": [
+    "A Disappointing Nostalgic Trip to Tavistock",
+    "Warm Welcome from the Hosts",
+    "Letters to Strangers: A Shot in the Dark",
+    "The Magic of a Wrong House Number"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "The Magic of a Wrong House Number",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "12",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What makes Dc ep S c ek-Rl special? It is free and open for developers.②It can improve its abilities over time. ③Ir is developed by a talented team. It requires expensive equipment.",
+   "options": [
+    "0?",
+    "03",
+    "23",
+    "20"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "0?",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "13",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "From Paragraph 4, we can infer that",
+   "options": [
+    "The Meta scientist will soon join the team of Deep Seek",
+    "Programmers will stop studying other AI mod cls",
+    "Deep Sce k-RI has become the most advanced AI model",
+    "Deep Seek-RI has gained recognition in the tech community"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "Deep Seek-RI has gained recognition in the tech community",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "14",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "played akey role in his future achievements in AL",
+   "options": [
+    "Liang's parents'influence as primary school teachers",
+    "Liang's outstanding talent for math as a kid",
+    "Liang's strong interest in machine learning at university",
+    "Liang's cx peri cn ce of founding Dc ep S c ek in2023"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "Liang's strong interest in machine learning at university",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "15",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readB",
+   "stem": "What does the under lin cd sentence mean?",
+   "options": [
+    "China is about to launch a new game.",
+    "China welcomes for c ign AI companies.",
+    "China will be com c a leading power in every field.",
+    "China is becoming a global leader in the tech industry."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "China is becoming a global leader in the tech industry.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "16",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "In the cnd, your choices decide your future.",
+    "In this way, they turn challenges into chances.",
+    "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+    "Research shows that most successful people actively look for the causes behind events.",
+    "Thc ir race results are not just luck they are casy to guess."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "D",
+   "answerText": "Research shows that most successful people actively look for the causes behind events.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "17",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "In the cnd, your choices decide your future.",
+    "In this way, they turn challenges into chances.",
+    "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+    "Research shows that most successful people actively look for the causes behind events.",
+    "Thc ir race results are not just luck they are casy to guess."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "B",
+   "answerText": "In this way, they turn challenges into chances.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "18",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "In the cnd, your choices decide your future.",
+    "In this way, they turn challenges into chances.",
+    "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+    "Research shows that most successful people actively look for the causes behind events.",
+    "Thc ir race results are not just luck they are casy to guess."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "E",
+   "answerText": "Thc ir race results are not just luck they are casy to guess.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "19",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "In the cnd, your choices decide your future.",
+    "In this way, they turn challenges into chances.",
+    "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+    "Research shows that most successful people actively look for the causes behind events.",
+    "Thc ir race results are not just luck they are casy to guess."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "C",
+   "answerText": "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "20",
+   "type": "choice",
+   "section": "阅读理解",
+   "passageId": "readD",
+   "stem": "",
+   "options": [
+    "In the cnd, your choices decide your future.",
+    "In this way, they turn challenges into chances.",
+    "Just like farmers, you can help your\"success seeds\"grow by working hard.",
+    "Research shows that most successful people actively look for the causes behind events.",
+    "Thc ir race results are not just luck they are casy to guess."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": "A",
+   "answerText": "In the cnd, your choices decide your future.",
+   "explanation": "",
+   "score": 3,
+   "topic": "reading"
+  },
+  {
+   "number": "21",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "designs",
+    "applications",
+    "preparations",
+    "examinations"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "applications",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "22",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "hand in",
+    "give up",
+    "carry out",
+    "take back"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "hand in",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "23",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "result",
+    "chance",
+    "position",
+    "suggestion"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "chance",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "24",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "lawyer",
+    "president",
+    "repo rie r",
+    "receptionist"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "receptionist",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "25",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "thus",
+    "still",
+    "instead",
+    "therefore"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "instead",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "26",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "create",
+    "share",
+    "deliver",
+    "exchange"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "deliver",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "27",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "amazed",
+    "frightened",
+    "puzzled",
+    "disappointed"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "disappointed",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "28",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "fails",
+    "works",
+    "changes",
+    "happens"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "answerText": "happens",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "29",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "up",
+    "down",
+    "aside",
+    "forward"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "down",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "30",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "response",
+    "suggestion",
+    "project",
+    "comment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "response",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "31",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "familiar",
+    "important",
+    "unknown",
+    "common"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "unknown",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "32",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "expect",
+    "connect",
+    "value",
+    "confirm"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "expect",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "33",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "agree on",
+    "work on",
+    "refer to",
+    "search for"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "answerText": "work on",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "34",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "doubting",
+    "scolding",
+    "admiring",
+    "punishing"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "answerText": "doubting",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "35",
+   "type": "cloze",
+   "section": "完形填空",
+   "passageId": "cloze",
+   "stem": "",
+   "options": [
+    "decision",
+    "conclusion",
+    "reminder",
+    "situation"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "answerText": "reminder",
+   "explanation": "",
+   "score": 3,
+   "topic": "cloze"
+  },
+  {
+   "number": "36",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "why",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "37",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "importantly",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "39",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "an",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "40",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "started",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "41",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "using",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "42",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "called",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "43",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "times",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "44",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "skillfal",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "45",
+   "type": "fill",
+   "section": "语法填空",
+   "passageId": "grammar",
+   "stem": "",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "of",
+   "explanation": "",
+   "score": 2,
+   "topic": "grammar"
+  },
+  {
+   "number": "46",
+   "type": "essay",
+   "section": "书面表达",
+   "stem": "假定你是李华，准备和朋友Peter分享一次春节前与家人大扫除的经历。 内容包括： 1.大扫除的意义； 2.参与的过程； 3.你的感受。 Dnd un R i 注意： 1.词数90左右； 2.开头和结尾已经给出，不计人词数； 3.可以适当增加细节，并将开头和结尾抄写在答题卡上，以使行文连贯。 Dear Pele r, Yours, Li Hua",
+   "options": [],
+   "optionLabels": [],
+   "answer": "",
+   "answerText": "见参考范文",
+   "explanation": "",
+   "score": 25,
+   "topic": "writing"
+  }
+ ],
+ "topicCounts": {
+  "situation": 5,
+  "reading": 14,
+  "cloze": 15,
+  "grammar": 9,
+  "writing": 1
+ }
+}
