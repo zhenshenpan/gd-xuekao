@@ -62,6 +62,37 @@
     typeset($('#modal-root'));
   }
   function closeModal() { $('#modal-root').innerHTML = ''; }
+
+  /* ---- 页内图片灯箱：点击可放大，支持关闭按钮 / 点遮罩 / ESC 收回 ---- */
+  let lightboxEl = null;
+  function ensureLightbox() {
+    if (lightboxEl) return lightboxEl;
+    lightboxEl = document.createElement('div');
+    lightboxEl.className = 'lightbox';
+    lightboxEl.innerHTML = '<button class="lightbox-close" aria-label="关闭图片">×</button><img alt=""><div class="lightbox-cap"></div>';
+    lightboxEl.addEventListener('click', e => { if (e.target === lightboxEl || e.target.classList.contains('lightbox-close')) closeLightbox(); });
+    document.body.appendChild(lightboxEl);
+    return lightboxEl;
+  }
+  function openLightbox(src, alt, cap) {
+    const el = ensureLightbox();
+    const im = el.querySelector('img');
+    im.src = src; im.alt = alt || '';
+    el.querySelector('.lightbox-cap').textContent = cap || alt || '';
+    el.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    if (!lightboxEl) return;
+    lightboxEl.classList.remove('open');
+    lightboxEl.querySelector('img').removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', e => {
+    const im = e.target.closest && e.target.closest('img.zoomable');
+    if (im) { e.preventDefault(); openLightbox(im.currentSrc || im.src, im.getAttribute('alt') || '', im.getAttribute('data-cap') || ''); }
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
   function confirmModal(title, desc, okText, onOk, danger) {
     openModal(`<h3>${esc(title)}</h3><p class="muted small" style="margin:6px 0 0">${desc || ''}</p>
       <div class="modal-actions"><button class="btn ghost" id="m-cancel">取消</button><button class="btn ${danger ? 'danger' : 'primary'}" id="m-ok">${esc(okText)}</button></div>`);
@@ -300,6 +331,14 @@
         <span class="pill">图片</span>
       </div>`;
       }
+      if (p.pair) {
+        return `<div class="paper-card" onclick="location.hash='#/paper/${p.id}'">
+        <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb)"><b>${p.year}</b><span>${esc(p.setName || '模拟')}</span></div>
+        <div class="grow"><div class="paper-title">${esc(p.title)}</div>
+          <div class="paper-meta">题目 · 答案对照版 · ${p.qCount} 题 · ${p.totalScore} 分 · ${p.duration} 分钟</div></div>
+        <span class="pill green">对照</span>
+      </div>`;
+      }
       const done = Object.keys(prog.q).filter(k => prog.q[k].pid === p.id).length;
       const pct = p.qCount ? Math.round(done / p.qCount * 100) : 0;
       const pr = prog.papers[p.id];
@@ -312,10 +351,11 @@
     };
     const realN = ps.filter(p => p.kind === 'real').length;
     const imgN = ps.filter(p => p.image).length;
-    const textMockN = ps.filter(p => p.kind !== 'real' && !p.image).length;
+    const pairN = ps.filter(p => p.pair).length;
+    const textMockN = ps.filter(p => p.kind !== 'real' && !p.image && !p.pair).length;
     const mockN = ps.filter(p => p.kind !== 'real').length;
     return `
-    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${realN} 套 · ${ps.filter(p => p.kind === 'real').reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${mockN} 套：文字刷题 ${textMockN} 套${imgN ? ` + 原卷图片 ${imgN} 套` : ''}） · 已练 ${st.done} 题</div></div></div>
+    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${realN} 套 · ${ps.filter(p => p.kind === 'real').reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${mockN} 套${pairN ? `：对照版 ${pairN} 套` : ''}${textMockN ? `：文字刷题 ${textMockN} 套` : ''}${imgN ? ` + 原卷图片 ${imgN} 套` : ''}） · 已练 ${st.done} 题</div></div></div>
     <div class="seg">${manifest.subjects.map(x => `<button class="${x.id === curSubject ? 'on' : ''}" onclick="location.hash='#/papers/${x.id}'">${x.name}</button>`).join('')}</div>
     ${real.length ? `<div class="section-title">历年真题 · ${real.length} 套</div>${real.map(card).join('')}` : ''}
     ${mock.length ? `<div class="section-title">2027 模拟卷 · ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
@@ -323,6 +363,7 @@
   }
 
   async function paperDetailView(pid) {
+    if (paperById(pid) && paperById(pid).pair) return pairPaperView(pid);
     if (paperById(pid) && paperById(pid).image) return imagePaperView(pid);
     const p = await getPaper(pid); const meta = p.meta; const s = subMap[meta.subject];
     const pr = prog.papers[pid];
@@ -353,6 +394,36 @@
     <div class="chip-list">${Object.keys(topics).map(t => `<a class="chip" href="#/topic/${meta.subject}/${t}">${esc(topicName(meta.subject, t))}<i>${topics[t]}</i></a>`).join('') || '<span class="tiny">暂无考点标签</span>'}</div>`;
   }
 
+  /* ---- 2027 数学模拟卷: 题目—答案/解析对照版（文字题 + 原卷裁剪图兜底） ---- */
+  async function pairPaperView(pid) {
+    const p = await getPaper(pid); const meta = p.meta; const s = subMap[meta.subject];
+    const done = p.questions.filter(q => prog.q[q.qid]).length;
+    const textN = p.questions.filter(q => q.ocrText).length;
+    const rows = p.questions.map(q => {
+      const qbody = q.ocrText
+        ? `<div class="qstem">${fmt(q.stem)}</div>${q.options && q.options.length ? `<div class="pair-opts">${q.options.map((o, i) => `<div><b>${OPTK[i]}.</b> ${fmt(o)}</div>`).join('')}</div>` : ''}`
+        : `<img class="zoomable" loading="lazy" src="${q.img}" alt="第 ${q.number} 题题目（原卷）" data-cap="第 ${q.number} 题 · 点击图片放大，点右上角 × 或按 ESC 收回">`;
+      const ansBig = q.type === 'choice' && q.answer ? `<div class="pair-answer-big">答案：${esc(q.answer)}</div>` : '';
+      const abody = `${ansBig}<img class="zoomable" loading="lazy" src="${q.explImg}" alt="第 ${q.number} 题答案与解析（原卷）" data-cap="第 ${q.number} 题 · 答案与解析，点击图片放大">`;
+      return `<div class="pair-row" id="pq-${q.number}">
+        <div class="pair-col pair-q"><div class="pair-head"><span class="pill blue">第 ${q.number} 题</span><span class="pill">${typeName(q)}</span>${q.score ? `<span class="pill">${q.score} 分</span>` : ''}${q.ocrText ? '<span class="pill green">文字题</span>' : '<span class="pill">原卷图</span>'}</div>${qbody}</div>
+        <div class="pair-col pair-a"><div class="pair-head"><span class="pill orange">答案 / 解析</span>${q.type === 'choice' ? '<span class="tiny">题目原卷图 · 答案册裁剪图</span>' : '<span class="tiny">答案与解析裁剪图</span>'}</div>${abody}</div>
+      </div>`;
+    }).join('');
+    return `
+    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="history.back()">${icon('back')} 返回</button></div>
+    <div class="card">
+      <div class="row wrap">
+        <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb);width:64px;height:64px"><b>${meta.year}</b><span>${esc(meta.setName || '模拟')}</span></div>
+        <div class="grow"><div style="font-size:22px;font-weight:800;letter-spacing:-.4px">${esc(p.title)}</div>
+          <div class="row wrap mt8"><span class="pill blue">${s.name}</span><span class="pill green">题目 · 答案对照</span><span class="pill">${p.questions.length} 题</span><span class="pill">${p.totalScore || 150} 分</span><span class="pill">${p.duration || 90} 分钟</span></div></div>
+      </div>
+      <div class="tiny mt12">左栏为题目，右栏为参考答案与解析。为保证可读性：清晰的纯文字题（${textN} 题）显示文字版，其余题目与解析均使用原卷 300dpi 裁剪图展示；点击任意图片可放大，点右上角「×」、点遮罩或按 ESC 关闭。</div>
+    </div>
+    <div class="section-title">逐题对照 · ${p.questions.length} 题</div>
+    <div class="pair-list">${rows}</div>`;
+  }
+
   /* ---- 2027 模拟卷: 原卷图片版 ---- */
   function imagePaperView(pid) {
     const m = paperById(pid); const s = subMap[m.subject];
@@ -367,10 +438,10 @@
       <div class="tiny mt12">该套为 2027 版模拟卷，原 PDF 为纯图片扫描件（公式/排版无法可靠转成文字），因此以<strong>原卷图片</strong>收录：先自己限时做完，再点下方「查看答案册」对照答案与解析。答案册为合集，按试卷标题查找本套。</div>
     </div>
     <div class="section-title">试卷原卷 · ${m.pages.length} 页</div>
-    <div class="paper-imgs">${m.pages.map((u, i) => `<figure class="paper-page"><figcaption>第 ${i + 1} 页 / 共 ${m.pages.length} 页</figcaption><img loading="lazy" src="${u}" alt="第 ${i + 1} 页" onclick="window.open(this.src,'_blank')"></figure>`).join('')}</div>
+    <div class="paper-imgs">${m.pages.map((u, i) => `<figure class="paper-page"><figcaption>第 ${i + 1} 页 / 共 ${m.pages.length} 页</figcaption><img loading="lazy" src="${u}" alt="第 ${i + 1} 页" class="zoomable"></figure>`).join('')}</div>
     <div class="section-title">参考答案</div>
     <div class="row wrap" style="gap:10px;margin-bottom:10px"><button class="btn primary" id="img-ans-toggle">查看答案册（${m.answerPages.length} 页）</button><span class="tiny">${esc(m.answerNote || '')}</span></div>
-    <div id="img-ans-box" style="display:none" class="paper-imgs">${m.answerPages.map((u, i) => `<figure class="paper-page"><figcaption>答案册 第 ${i + 1} 页 / 共 ${m.answerPages.length} 页</figcaption><img loading="lazy" src="${u}" alt="答案第 ${i + 1} 页" onclick="window.open(this.src,'_blank')"></figure>`).join('')}</div>`;
+    <div id="img-ans-box" style="display:none" class="paper-imgs">${m.answerPages.map((u, i) => `<figure class="paper-page"><figcaption>答案册 第 ${i + 1} 页 / 共 ${m.answerPages.length} 页</figcaption><img loading="lazy" src="${u}" alt="答案第 ${i + 1} 页" class="zoomable"></figure>`).join('')}</div>`;
   }
   function bindImagePaper() {
     const b = $('#img-ans-toggle'); if (!b) return;
@@ -391,7 +462,7 @@
     let html = `<div class="qcard" data-qno="${q.number}">${passageHTML(p, q, state.collapsible)}`;
     html += `<div class="qhead mt12"><span class="pill blue">第 ${q.number} 题</span><span class="pill">${typeName(q)}</span>${q.score ? `<span class="pill">${q.score} 分</span>` : ''}${q.knowledge ? `<span class="pill purple">${esc(q.knowledge)}</span>` : (q.topic ? `<span class="pill purple">${esc(topicName(p.subject, q.topic))}</span>` : '')}</div>`;
     if (q.type === 'essay') {
-      html += `<div class="qstem">${fmt(q.stem)}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" onclick="window.open(this.src,'_blank')"></div>` : ''}`;
+      html += `<div class="qstem">${fmt(q.stem)}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : ''}`;
       html += `<textarea class="essay-box" placeholder="${state.mode === 'exam' ? '在这里写下你的答案要点（选填，交卷后自评）' : '在这里写下你的思路/答案（选填，自评用）'}" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
       if (!rv && state.mode !== 'exam') html += `<div class="mt12"><button class="btn primary" data-act="reveal">查看参考答案</button></div>`;
       if (rv) {
@@ -404,7 +475,7 @@
       }
       return html + '</div>';
     }
-    html += `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" onclick="window.open(this.src,'_blank')"></div>` : ''}`;
+    html += `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : ''}`;
     if (q.type === 'fill') {
       html += `<div class="fill-box"><input type="text" data-input="${q.number}" placeholder="输入答案" value="${esc(state.given || '')}" ${rv ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">${rv || state.mode === 'exam' ? '' : '<button class="btn primary" data-act="submit-fill">提交</button>'}</div>`;
     } else {
@@ -459,7 +530,7 @@
   }
   async function examView(pid) {
     const meta0 = paperById(pid);
-    if (meta0 && meta0.image) { location.hash = '#/paper/' + pid; return; }
+    if (meta0 && (meta0.image || meta0.pair)) { location.hash = '#/paper/' + pid; return; }
     const p = await getPaper(pid);
     const saved = jload(examKey(pid), null);
     const hasElapsed = saved && typeof saved.elapsed === 'number';
