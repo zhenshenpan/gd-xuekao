@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s10-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1. 已知集合A=(-1,0,1,2),B=(-1,0,4),则AnB=( A. [-1, 0]B. (-1, 1) c. (-1, 0, 1) D. (-1, 0, 4)",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s10-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.命题Vxe(0、1)，>Inr\"的否定是( AVre(0,1),r<lnr B. VxE(0, 1), r>Inr C. 3xe(0, 1), r≤lnr D. 3xE(0,1), r≤ln",
+   "topic": "sets"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s10-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知向量a=(3，z)，6=(2x，6)，则“x=3\"是“a//6\"的（ A.充分不必要条件B.必要不充分条件 C.充要条件D.既不充分也不必要条件",
+   "topic": "vector"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s10-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.不等式5x +1<3的解集为（ r+1 A. 1x/-1<x<1) B. 1./-1<x<31 C. [x|1<x<3]D. [x/ -3<x<-1]",
+   "topic": "inequality"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s10-q05.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s10-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6. 函数/ (x) = Vr -2 +r-3的定义域为( A. [2, 3)U(3, +) B. (2, 3)U(3, +∞) C. [2, +∞) D. [2, 3) 7.已知点P（m，2）是角α终边上一点，且cosα则m的值为（ A. ±2 B. 2 C. J5 D. ±J5",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s10-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.已知点P（m，2）是角α终边上一点，且cosα则m的值为（ A. ±2 B. 2 C. J5 D. ±J5",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s10-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.甲、乙两人独立地攻克一道难题，已知两人能攻克的概率分别是则该题被攻克的概率为（ A. B. D. 13",
+   "topic": "probstat"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s10-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.若将函数 f(x)=sin的图象向左平移个单位，得到函数图象解析式是（ A. =sin() B. = -sin() C. y=cos() D. = -co()",
+   "topic": "trig"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s10-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.已知m，n是两条不同的直线，α，β，是三个不同的平面，下面命题中正确的是（ A若m//n，n//α，则m//αB.若nCa，n//β，则a//β C.若αl，βl，则α//βD.若mlα，mCβ，则αlβ",
+   "topic": "analytic"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s10-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.已知函数f(x)：V (r-2), x≥1 则『（2）=（ A -2 B. -1 c. 1 D. 2",
+   "topic": "function"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s10-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知函数厂（）在（-∞，0）上是增函数，且满足（-x）=（x），若a=(log5），b=（log,4.1），c= 厂（2α\"），则a，b，c的大小关系为（ B. b<a<c 3>9>0 13.i是虚数单位，复数的虚部为",
+   "topic": "complex"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s10-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.i是虚数单位，复数的虚部为",
+   "topic": "complex"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s10-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.函数了（）=sin（Tr-1）的最小正周期是",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s10-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.已知αe[0,],tanα=-,则cosa=",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s10-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.如图，在矩形ABCD中，F为DC的中点，E为AF的中点，若=xB+ D,则=",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s10-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17. 已知r>1,(x)=x+r-1+1、则f(x)的最小值为",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s10-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.如图，在直角梯形ABCD中，ZA=90°，AB=AD=2DC=2，该图形绕直线AD旋 转一周所形成的几何体的体积为",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s10-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.△ABC的内角4，B，C的对边分别为a，b，c，已知6°+c-α=3bc. (1) 求A; (2)若a =2, cosC =求c 20.某高中随机调查n名高一学生，并对这n名学生的作业进行评分（满分：100分），根据得分将他们的成续分 成【40，50），[50，60，[60，70），【70，80），【80，90），[90，100】六组，制成如图所示的频率分布直 方图，其中成绩在【80，90）的学生人数为25人. （1）求a，n的值；领串/组距 0.030 （2）估计这n名学生成续的平均数（同一组数据用该组数据的中点值0.025 代替）和中位数（精确到小数点后两位）. 0.020 0.00",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s10-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.某高中随机调查n名高一学生，并对这n名学生的作业进行评分（满分：100分），根据得分将他们的成续分 成【40，50），[50，60，[60，70），【70，80），【80，90），[90，100】六组，制成如图所示的频率分布直 方图，其中成绩在【80，90）的学生人数为25人. （1）求a，n的值；领串/组距 0.030 （2）估计这n名学生成续的平均数（同一组数据用该组数据的中点值0.025 代替）和中位数（精确到小数点后两位）. 0.020 0.005 405060708090100成统/分",
+   "topic": "probstat"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s10-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.随着我国经济发展、医疗消费需求增长、人们健康观念转变以及人口老龄化进程加快等因素的影响，医疗器 械市场近年来一直保持了持续增长的趋势。上饶市医疗器械公司为了进一步增加市场竞争力，计划改进技术 生产某产品．已知生产该产品的年固定成本为400万元，最大产能为100台，每生产台，另投人成本 2r+60x,0<x≤40 G（x）万元，且G（）：201.x +3600-2100, 40<r≤100'由市场调研知，该产品每台的售价为200万元， 且全年内生产的该产品当年能全部销售完 （1）写出年利润W（）万元关于年产量x台的函数解析式（利润=销售收人一成本）； （2）当该产品的年产量为多少时，公司所",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -362,8 +383,19 @@
    "explImg": "data/img/mock/math/a/s10-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，正四棱锥P-ABCD中，ACnBD=O，PO=AD=6.点E在PD上，PE:ED =2: 1. （1）证明：PD1平面EAC; （2）求二面角A-PD-C的余弦值.",
+   "topic": "trig"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "vector": 1,
+  "inequality": 1,
+  "function": 9,
+  "probstat": 3,
+  "trig": 2,
+  "analytic": 1,
+  "complex": 2,
+  "geometry": 1
+ }
 }

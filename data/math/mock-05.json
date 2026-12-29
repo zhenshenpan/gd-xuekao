@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s05-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知集合A=(x/x>1],B=(x/-1≤r≤3],则AnB=（ A (1, 3) B. 0 c. [-1, 3) D. [-1,1]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s05-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.下列函数中，既是奇函数又是增函数的是（ Ay=r B. J=C. y = log,x D. y=(2)",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s05-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知命题p：VxeR，+2>2x，则它的否定是（www.z A.7P:VxeR,x+2<2r B.7P:3xeR,x+2≤2r C.- p: 3xeR, .+2<2 D.-p: VxeR, x+2≤2x 精心打造",
+   "topic": "sets"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s05-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.设a>b，则下列不等式成立的是（ Aa'>b B. <C.α>b D. 24-b <1",
+   "topic": "inequality"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s05-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.已知m>0，n>0，且mn=81，则m+n的最小值为（ A. 18 B. 36 C. 81 D. 24 [2x +3, x≥1 6.已知函数『（）=则S(-1))=( -r+3, x<0 A -2 B. -1 C. 35 D. 53",
+   "topic": "function"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s05-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.已知函数『（）=则S(-1))=( -r+3, x<0 A -2 B. -1 C. 35 D. 53",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s05-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.已知角α的顶点为坐标原点，始边为x轴非负半轴，终边经过点（-7.24），则cosα=（ A. 24 B. 24 C. D. 25 25 25 25",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s05-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.已知a为平面α外的一条直线，b，c是平面α内的两条直线，则“aα是“ab，alc”的（ A充要条件B.充分不必要条件 C.必要不充分条件D.既不充分也不必要条件",
+   "topic": "geometry"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s05-q09.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s05-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.已知平面向量a=（3，7），6=（2，3m），若a//6，则m的值为（ B. C. 14 D. 14",
+   "topic": "vector"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s05-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.已知一组数据从小到大排列为70，72，75，76，82，83，84，m，90，92、这组数据的第70百分位数是86、 则m=( A.86 B.87 C. 88 D. 89 12.已知a=0.3'，b=3a)，c=loga,3，则a，b，c的大小关系为( B.c<a<b D.c<b<a",
+   "topic": "probstat"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s05-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知a=0.3'，b=3a)，c=loga,3，则a，b，c的大小关系为( B.c<a<b D.c<b<a",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s05-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.函数 f(x)=1+2/x-1的值城为",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s05-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.已知一个扇形的圆心角为恶，半径为3，则该扇形的弧长为",
+   "topic": "analytic"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s05-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.复数5i的共轭复数是",
+   "topic": "complex"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s05-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.幂函数f(x)=（m²-m-1）在区间（0，+）上单调递增，则m=",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s05-q17.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.已知圆台的上，下底面半径分别为2和6，母线长为8.则该圆台的表面积为",
+   "topic": "geometry"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s05-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.在平行四边形ABCD中，AB=a，AD=6，用a，6表示向量DB，则DB=",
+   "topic": "vector"
   },
   {
    "number": "19",
@@ -308,13 +326,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）从编号为1，2，3，4，5的5个 2027 年广东省普通高中学业水平合格性考试 小球中任意取出3个， 样本空间为Ⅱ=123，124，125，134，135, 145，234，235，245，345]， 记事件A为“编号为1，2的小球同时被取 到\"，则A=(123，124,125)，故P（A) 10 （2）记事件B为“所取到的三个小球编号之 和为偶数”， 则B={123，125，134，145，235，345]，故 P(B) : 10",
+   "answerText": "（1）从编号为1，2，3，4，5的5个 小球中任意取出3个， 样本空间为Ⅱ=123，124，125，134，135, 145，234，235，245，345]， 记事件A为“编号为1，2的小球同时被取 到\"，则A=(123，124,125)，故P（A) 10 （2）记事件B为“所取到的三个小球编号之 和为偶数”， 则B={123，125，134，145，235，345]，故 P(B) : 10",
    "explanation": "",
    "img": "data/img/mock/math/q/s05-q19.jpg",
    "explImg": "data/img/mock/math/a/s05-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.从大小相同，编号为1，2，3，4，5的5个小球中，选取3个小球，求下列事件的概率： （1）编号为1，2的小球同时被取到的概率； （2）所取到的三个小球的编号之和为偶数的概率， 20.已知函数f(x)=x+1 （1）判断并用定义证明f(x)在区间【2，5】的单调性； (2）求（x）在区间【2，5】的最大值和最小值.",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s05-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.已知函数f(x)=x+1 （1）判断并用定义证明f(x)在区间【2，5】的单调性； (2）求（x）在区间【2，5】的最大值和最小值.",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s05-q21.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -356,14 +377,24 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）因为E，F分别是AB，AP的中 点，所以EF是三角形ABP的中位线， 所以EF/BP, 因为EFα平面PBC，PBC平面PBC, 所以EF//平面PBC. （2）若三棱锥P-ABC的各棱长均为2， 则该三棱锥为正四面体，四个面是全等的等边 三角形，故它的表面积为4×",
+   "answerText": "（1）因为E，F分别是AB，AP的中 点，所以EF是三角形ABP的中位线， 所以EF/BP, 因为EFα平面PBC，PBC平面PBC, 所以EF//平面PBC. （2）若三棱锥P-ABC的各棱长均为2， 则该三棱锥为正四面体，四个面是全等的等边 三角形，故它的表面积为4× 2027 年广东省普通高中学业水平合格性考试",
    "explanation": "",
    "img": "data/img/mock/math/q/s05-q22.jpg",
    "explImg": "data/img/mock/math/a/s05-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在三棱锥P-ABC中，E，F分别是AB，AP的中点， （1）求证：EF//平面PBC； （2）若三锥P-ABC的各棱长均为2，求它的表面积.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 10,
+  "inequality": 1,
+  "geometry": 3,
+  "vector": 2,
+  "probstat": 2,
+  "analytic": 1,
+  "complex": 1
+ }
 }

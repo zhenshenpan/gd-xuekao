@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s04-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知全集U=[xeN/-1<x≤5],集合A=(0,2,4],则CuA=（ A (1]B. [0,1,2]C. (1, 3, 5]D.[0,1,3,5]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s04-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2. 函数f(x)（2-）°的定义域是（ r+1 A [-l, +B.(-1, 2)U(2, +) C. (-1, +∞) D. [-1, 2)U(2,+∞)",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s04-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知a>0，则a++3的最小值为（ www. A4 B.5 C. 6 D. 7 精心打造 4.不等式()(-)>0的解集是( B. [或>] c.[{<]D. [+>2]",
+   "topic": "inequality"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s04-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.不等式()(-)>0的解集是( B. [或>] c.[{<]D. [+>2]",
+   "topic": "inequality"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s04-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.已知向量a=(2，-2)，6=（-1，入)，且a/6，则实数入的值为( A. -1 B. 1 6.函数f(x)=logz（a.x+1）的图象经过的定点是( ^(0, 1) B. (1, 0) C. (0, 0) D. (1, 1)",
+   "topic": "vector"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s04-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.函数f(x)=logz（a.x+1）的图象经过的定点是( ^(0, 1) B. (1, 0) C. (0, 0) D. (1, 1)",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s04-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.已知扇形的半径为2，面积为4，则扇形圆心角的弧度数为（ A.4或2 B. 4 C.2 或于D. 2",
+   "topic": "trig"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s04-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.已知函数f(x) A.0 B. 1 D.",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s04-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.“α为锐角”是“α为第一象限角”的（ A充要条件B.充分不必要条件 C.必要不充分条件D.既不充分也不必要条件 bteach必究 10.从装有4个红球和3个白球的袋中任取2个球，那么下列事件中，是对立事件的是（ A至少有1个白球；都是红球B.至少有1个白球；至少有1个红球 C.恰好有1个白球；恰好有2个白球D.至少有1个白球；都是白球",
+   "topic": "probstat"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s04-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.从装有4个红球和3个白球的袋中任取2个球，那么下列事件中，是对立事件的是（ A至少有1个白球；都是红球B.至少有1个白球；至少有1个红球 C.恰好有1个白球；恰好有2个白球D.至少有1个白球；都是白球",
+   "topic": "probstat"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s04-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.已知函数f(x)则F ( (-1))=( llg (r +1), x>0 B. Ig 10 c. 1g2 D. 1",
+   "topic": "function"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s04-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.在空间中，a，b，c是三条不同的直线，α，β是两个不同的平面，则下列说法正确的是（ A.若alc，blc，则a//b B.若aCα，bC、则a，b为异面直线 C.若a//α,b//β,α//β,则a//b D.若α//β,aCa,则a//β 的虚部为 14.袋中装有3个除颜色外完全相同的球，其中2个白球，1个黑球，从中任取两个球，则取出的球颜色不相同的 概率是",
+   "topic": "probstat"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s04-q13.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s04-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.袋中装有3个除颜色外完全相同的球，其中2个白球，1个黑球，从中任取两个球，则取出的球颜色不相同的 概率是",
+   "topic": "probstat"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s04-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.+ lg2-5e°+ lg5 =",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s04-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16. 若向量a=(1,-2),6=(3，-1)、则.6=",
+   "topic": "vector"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s04-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.函数 f(x)=sin的最小正周期为",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s04-q18.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知圆台上下底面圆的半径分别为1，2，母线长为2，则其表面积为",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s04-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.已知a，b，c分别为△ABC三个内角A，B，C的对边，cosA= (1）求sinA的值; (2）若asinB=4，求b的值 20.某公司共有60位员工，为提高员工的业务技术水平，公司拟聘请专业培训机构进行培训．培训的总费用由两 部分组成：一部分是给每位参加员工支付400元的培训材料费；另一部分是给培训机构缴纳的培训费．若参 加培训的员工人数不超过30人，则每人收取培训费1000元；若参加培训的员工人数超过30人，则每超过1 人，人均培训费减少20元.设公司参加培训的员工人数为x人，此次培训的总费用为元. （1）求出与之间的函数关系式； （2）请你预算：公司此次培训的总费用最多需要多少元？",
+   "topic": "function"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s04-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.某公司共有60位员工，为提高员工的业务技术水平，公司拟聘请专业培训机构进行培训．培训的总费用由两 部分组成：一部分是给每位参加员工支付400元的培训材料费；另一部分是给培训机构缴纳的培训费．若参 加培训的员工人数不超过30人，则每人收取培训费1000元；若参加培训的员工人数超过30人，则每超过1 人，人均培训费减少20元.设公司参加培训的员工人数为x人，此次培训的总费用为元. （1）求出与之间的函数关系式； （2）请你预算：公司此次培训的总费用最多需要多少元？",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s04-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.甲、乙两名运动员参加射击选拔赛，两人在相同条件下各射击100次，组委会从两人的成续中各随机抽取6 次成绩（满分10分，8分及以上为优秀），如下表所示： 甲射击成绩10 10 10 乙射击成绩10 10 10 （1）分别求出甲、乙两名运动员6次射击成绩的平均数与方差； （2）判断哪位运动员的射击成绩更好？",
+   "topic": "probstat"
   },
   {
    "number": "22",
@@ -362,8 +383,17 @@
    "explImg": "data/img/mock/math/a/s04-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在正三棱柱ABC-A,B,C,中，D，E分别为AB，BB,的中点，AB=2，AA,=22. (1)证明：CDIA,E; （2）证明：平面A,CE1平面CDE B,",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 1,
+  "function": 9,
+  "inequality": 2,
+  "vector": 2,
+  "trig": 1,
+  "probstat": 5,
+  "geometry": 2
+ }
 }

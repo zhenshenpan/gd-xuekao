@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s13-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.在复平面内，复数：=1-i对应的点的坐标是（ A. (1, 1) B. (1, -1) c. (-1, 1) D. (-1, -1)",
+   "topic": "complex"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s13-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2. 已知A=[0,1,2],B=[x/x+x=0],则AUB为( AO B. (0) C. [0, 1, 2]D. [-1, 0, 1, 2]",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s13-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3. 函数 f(x)= sin(2r --的最小正周期是（ B. 平C. π D.2",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s13-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.命题p：VxeR，x-5x+7>0，则它的否定为（ AVreR,r-5x+7≤0 B. 3xeR, x-5x+7>0 C.3xeR,-5r+7≤0 D.3xR,r-5r+7≤0",
+   "topic": "sets"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s13-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.下列函数是偶函数的是（ Ay= lanr B. y = logzx C. y=x D. y=2' +2 -1",
+   "topic": "function"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s13-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6. 已知向量a=(1,-1),6=(2,x),若a.6=5,则x=( A -1 B.3 C. -3 D. 1 Λ.向左平移一个单位长度B.向右平移一个单位长度 C.向左平移D.向右平移受个单位长度 8.芳芳高考前5次数学模拟成绩分别为：126，135，142，132，145，则其平均数为（ A.132 B. 134 C. 136 D. 138",
+   "topic": "vector"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s13-q07.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s13-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.芳芳高考前5次数学模拟成绩分别为：126，135，142，132，145，则其平均数为（ A.132 B. 134 C. 136 D. 138",
+   "topic": "probstat"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s13-q09.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s13-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.从甲、乙2名男生，丙、丁2名女生中随机选两个人参加某个比赛，A表示事件“甲被选中参加比赛，B表 示事件“乙没被选中参加比赛”，C表示事件“被选中的两个人性别相同”，则（ A.A与B互B.A与B独立C.A与C互D.A与C独立",
+   "topic": "probstat"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s13-q11.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s13-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知函数f(x)：若函数g（x）=/（x）-m只有1个零点，则m的取值范围是（ [2' +1, x≥], A. (3, 4) B. [3, 4) C. [3, 4]D. (4, +) 13. 计算((奇)*+(-)°",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s13-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13. 计算((奇)*+(-)°",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s13-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.已知点P（-，-1）是角α终边上的一点，则cosa+tana=",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s13-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.在梯形ABCD中，D=BC，设C=，D=，若用，6的线性组合表示AB，则AB=",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s13-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.不等式3-2r-≤0的解集是",
+   "topic": "inequality"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s13-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17. 已知 sinα=号， 则 cos(晋+a) +sin (n +a) =,",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s13-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.如图，已知一个半径为2的半圆面剪去了一个等腰三角形ABC，将剩余部分绕着 直径AB所在直线旋转一周得到一个几何体，则该几何体的体积为 心打",
+   "topic": "trig"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s13-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.已知函数 f(x)=+ (1)若a=2,求厂（（1)）的值; （2）若a<0，判断f(x)在区间（0，+∞）上的单调性，并用定义证明. 20.某学校开设了街舞、围棋、武术三个社团，三个社团参加的人数如下表所示： 社团街舞武术 人数48 42 30 为调查社团活动开展情况，学校社团管理部采用分层随机抽样的方法从中抽取一个样本，已知从围棋社团抽 取的同学比从街舞社团抽取的同学少1人， （1）求三个社团分别抽取了多少同学； 监督的职务，求至少有1名女同学担任监督职务的概率，",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s13-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.某学校开设了街舞、围棋、武术三个社团，三个社团参加的人数如下表所示： 社团街舞武术 人数48 42 30 为调查社团活动开展情况，学校社团管理部采用分层随机抽样的方法从中抽取一个样本，已知从围棋社团抽 取的同学比从街舞社团抽取的同学少1人， （1）求三个社团分别抽取了多少同学； 监督的职务，求至少有1名女同学担任监督职务的概率，",
+   "topic": "probstat"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s13-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.如图，在平面四边形ABCD中，AC=3，AD=1，CD=斤，ZBAD=90°，LABC=120° (1）求BC的长； （2）求四边形ABCD的面积， 本教 W.zbteach. 翻印必究",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -362,8 +383,17 @@
    "explImg": "data/img/mock/math/a/s13-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，三棱锥P-ABC是由RI△PAB绕着PA旋转60°得到，其中PA=AB，ZPAB =90° (1）求证：PAI平面ABC; （2）求平面PBC与平面ABC所成二面角的正切值，",
+   "topic": "trig"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "complex": 1,
+  "function": 12,
+  "sets": 1,
+  "vector": 1,
+  "probstat": 4,
+  "inequality": 1,
+  "trig": 2
+ }
 }

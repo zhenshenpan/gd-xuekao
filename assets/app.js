@@ -133,7 +133,7 @@
   function touchDay() { const d = today(); prog.days[d] = prog.days[d] || 0; }
   function recordAnswer(q, paper, correct, opts = {}) {
     const qid = q.qid;
-    const rec = prog.q[qid] || (prog.q[qid] = { sub: paper.subject, topic: q.topic || '', pid: paper.id, num: q.number, sn: (q.stem || '').slice(0, 60), pt: paper.shortTitle || paper.title, attempts: 0, right: 0, wrong: 0, wrongCount: 0, box: 0, due: '', mastered: false, last: 0 });
+    const rec = prog.q[qid] || (prog.q[qid] = { sub: paper.subject, topic: q.topic || '', pid: paper.id, num: q.number, sn: (q.stem || (q.ocrText ? '' : '图片题')).slice(0, 60), pt: paper.shortTitle || paper.title, attempts: 0, right: 0, wrong: 0, wrongCount: 0, box: 0, due: '', mastered: false, last: 0 });
     rec.attempts++; rec.last = Date.now();
     if (correct) {
       rec.right++;
@@ -173,7 +173,7 @@
     const r = prog.q[qid]; if (!r) return;
     const onResult = (location.hash || '').startsWith('#/result/');
     $$('.review-item').forEach(el => {
-      const hit = el.dataset.qid === qid || (onResult && el.dataset.q && +el.dataset.q === r.num);
+      const hit = el.dataset.qid === qid || (onResult && el.dataset.q && +el.dataset.q === +r.num);
       if (!hit) return;
       const grow = el.querySelector('.grow'); if (!grow) return;
       let sn = grow.querySelector('.note-snip');
@@ -331,14 +331,6 @@
         <span class="pill">图片</span>
       </div>`;
       }
-      if (p.pair) {
-        return `<div class="paper-card" onclick="location.hash='#/paper/${p.id}'">
-        <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb)"><b>${p.year}</b><span>${esc(p.setName || '模拟')}</span></div>
-        <div class="grow"><div class="paper-title">${esc(p.title)}</div>
-          <div class="paper-meta">题目 · 答案对照版 · ${p.qCount} 题 · ${p.totalScore} 分 · ${p.duration} 分钟</div></div>
-        <span class="pill green">对照</span>
-      </div>`;
-      }
       const done = Object.keys(prog.q).filter(k => prog.q[k].pid === p.id).length;
       const pct = p.qCount ? Math.round(done / p.qCount * 100) : 0;
       const pr = prog.papers[p.id];
@@ -351,11 +343,10 @@
     };
     const realN = ps.filter(p => p.kind === 'real').length;
     const imgN = ps.filter(p => p.image).length;
-    const pairN = ps.filter(p => p.pair).length;
-    const textMockN = ps.filter(p => p.kind !== 'real' && !p.image && !p.pair).length;
+    const mockTextN = ps.filter(p => p.kind !== 'real' && !p.image).length;
     const mockN = ps.filter(p => p.kind !== 'real').length;
     return `
-    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${realN} 套 · ${ps.filter(p => p.kind === 'real').reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${mockN} 套${pairN ? `：对照版 ${pairN} 套` : ''}${textMockN ? `：文字刷题 ${textMockN} 套` : ''}${imgN ? ` + 原卷图片 ${imgN} 套` : ''}） · 已练 ${st.done} 题</div></div></div>
+    <div class="page-head"><div><div class="page-title">题库</div><div class="page-sub">共 ${ps.length} 套（真题 ${realN} 套 · ${ps.filter(p => p.kind === 'real').reduce((a, p) => a + p.qCount, 0)} 题；模拟卷 ${mockN} 套：可作答 ${mockTextN} 套${imgN ? ` + 原卷图片 ${imgN} 套` : ''}） · 已练 ${st.done} 题</div></div></div>
     <div class="seg">${manifest.subjects.map(x => `<button class="${x.id === curSubject ? 'on' : ''}" onclick="location.hash='#/papers/${x.id}'">${x.name}</button>`).join('')}</div>
     ${real.length ? `<div class="section-title">历年真题 · ${real.length} 套</div>${real.map(card).join('')}` : ''}
     ${mock.length ? `<div class="section-title">2027 模拟卷 · ${mock.length} 套</div>${mock.map(card).join('')}` : ''}
@@ -363,7 +354,6 @@
   }
 
   async function paperDetailView(pid) {
-    if (paperById(pid) && paperById(pid).pair) return pairPaperView(pid);
     if (paperById(pid) && paperById(pid).image) return imagePaperView(pid);
     const p = await getPaper(pid); const meta = p.meta; const s = subMap[meta.subject];
     const pr = prog.papers[pid];
@@ -374,7 +364,7 @@
     const topics = {};
     p.questions.forEach(q => { if (q.topic) topics[q.topic] = (topics[q.topic] || 0) + 1; });
     return `
-    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="history.back()">${icon('back')} 返回</button></div>
+    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="location.hash='#/papers/${meta.subject}'">${icon('back')} 返回</button></div>
     <div class="card">
       <div class="row wrap">
         <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb);width:64px;height:64px"><b>${meta.year}</b><span>${meta.kind === 'real' ? '真题' : (meta.setName || '模拟')}</span></div>
@@ -386,7 +376,7 @@
         ${done ? `<span class="pill green">已练 ${done} / ${p.questions.length} 题</span>` : ''}
         ${pr ? `<span class="pill orange">上次客观题 ${pr.objScore} / ${pr.objTotal} 分</span><a class="btn sm ghost" href="#/result/${pid}">查看成绩</a>` : ''}
       </div>
-      <div class="tiny mt12">考试模式：限时 ${p.duration || meta.duration} 分钟，自动保存作答，交卷后出分并逐题解析；做错的题自动进错题本。</div>
+      <div class="tiny mt12">考试模式：限时 ${p.duration || meta.duration} 分钟，自动保存作答；<strong>全部题目做完才能交卷查看解析</strong>，交卷后出分并逐题解析；做错的题自动进错题本。${meta.pair ? ' 本卷为图片题：选择题直接点 A/B/C/D 作答，填空/解答题交卷后对照答案图自评。' : ''}</div>
     </div>
     <div class="section-title">试卷结构</div>
     <div class="grid3">${Object.keys(typeCount).map(t => `<div class="stat"><div class="num" style="font-size:20px">${typeCount[t]} 题</div><div class="lab">${typeName({ type: t })}</div></div>`).join('')}</div>
@@ -428,7 +418,7 @@
   function imagePaperView(pid) {
     const m = paperById(pid); const s = subMap[m.subject];
     return `
-    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="history.back()">${icon('back')} 返回</button></div>
+    <div class="row" style="margin-bottom:14px"><button class="btn ghost sm" onclick="location.hash='#/papers/${m.subject}'">${icon('back')} 返回</button></div>
     <div class="card">
       <div class="row wrap">
         <div class="year-badge" style="background:linear-gradient(145deg,${s.color},${s.color}bb);width:64px;height:64px"><b>${m.year}</b><span>${esc(m.setName || '模拟')}</span></div>
@@ -456,46 +446,57 @@
     const psTitle = ps.label === 'cloze' ? '完形填空短文' : ps.label === 'grammar' ? '语法填空短文' : /^[A-Z]$/.test(ps.label || '') ? 'Passage ' + esc(ps.label) : esc(ps.label || '阅读材料');
     return `<div class="passage ${collapsible && !short ? 'clamp' : ''}" data-pid="${q.passageId}"><h4>${psTitle}</h4>${fmt(ps.text)}</div>${collapsible && !short ? `<a class="passage-toggle" data-more="1">展开全文 ▾</a>` : ''}`;
   }
+  function isSelfQ(q) { return !!q && (q.type === 'essay' || (q.type === 'fill' && !!q.explImg)); }
+  function qStemHTML(q, state) {
+    if (q.ocrText && q.stem) return `<div class="qstem">${fmt(q.stem)}</div>`;
+    if (q.img) return `<div class="qfig qimg"><img class="zoomable" loading="lazy" src="${q.img}" alt="第 ${q.number} 题题目（原卷）" data-cap="第 ${q.number} 题 · 点击图片放大，点右上角 × 或按 ESC 收回"></div>`;
+    return `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>`;
+  }
   function questionCardHTML(p, q, state) {
-    // state: {chosen, revealed, given}
+    // state: {chosen, revealed, given, correct, selfDone, mode}
     const rv = state.revealed;
+    const selfQ = isSelfQ(q);
     let html = `<div class="qcard" data-qno="${q.number}">${passageHTML(p, q, state.collapsible)}`;
     html += `<div class="qhead mt12"><span class="pill blue">第 ${q.number} 题</span><span class="pill">${typeName(q)}</span>${q.score ? `<span class="pill">${q.score} 分</span>` : ''}${q.knowledge ? `<span class="pill purple">${esc(q.knowledge)}</span>` : (q.topic ? `<span class="pill purple">${esc(topicName(p.subject, q.topic))}</span>` : '')}</div>`;
     if (q.type === 'essay') {
-      html += `<div class="qstem">${fmt(q.stem)}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : ''}`;
-      html += `<textarea class="essay-box" placeholder="${state.mode === 'exam' ? '在这里写下你的答案要点（选填，交卷后自评）' : '在这里写下你的思路/答案（选填，自评用）'}" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
+      html += qStemHTML(q, state) + (q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : '');
+      html += `<textarea class="essay-box" placeholder="${state.mode === 'exam' ? '请写下你的解答过程或答案要点（全部完成后交卷）' : '在这里写下你的思路/答案（选填，自评用）'}" data-input="${q.number}">${esc(state.given || '')}</textarea>`;
       if (!rv && state.mode !== 'exam') html += `<div class="mt12"><button class="btn primary" data-act="reveal">查看参考答案</button></div>`;
-      if (rv) {
-        html += `<div class="result-panel neutral"><div class="verdict">参考答案</div><div class="expl" style="margin-top:8px">${fmt(q.explanation || q.answerText || '见原卷')}</div></div>`;
+    } else {
+      html += qStemHTML(q, state) + (q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : '');
+      if (q.type === 'fill') {
+        html += `<div class="fill-box"><input type="text" data-input="${q.number}" placeholder="输入答案" value="${esc(state.given || '')}" ${rv ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">${rv || state.mode === 'exam' ? '' : '<button class="btn primary" data-act="submit-fill">提交</button>'}</div>`;
+      } else {
+        const hasTextOpts = q.options && q.options.length;
+        const optList = hasTextOpts ? q.options.map((o, i) => [OPTK[i], o]) : OPTK.split('').map(k => [k, '']);
+        html += `<div class="opts ${hasTextOpts ? '' : 'letter-opts'}">${optList.map(([k, o]) => {
+          let cls = '';
+          if (rv) {
+            if (k === q.answer) cls = 'right';
+            else if (k === state.chosen) cls = 'wrong';
+            else cls = 'dim';
+          } else if (k === state.chosen) cls = 'sel';
+          return `<button class="opt ${cls}" data-pick="${k}" ${rv ? 'disabled' : ''}><span class="k">${k}</span>${o ? `<span>${fmt(o)}</span>` : ''}</button>`;
+        }).join('')}</div>`;
+      }
+    }
+    if (rv) {
+      if (selfQ) {
+        html += `<div class="result-panel neutral"><div class="verdict">参考答案</div>${q.explImg ? `<div class="qfig explimg"><img class="zoomable" loading="lazy" src="${q.explImg}" alt="第 ${q.number} 题参考答案与解析（原卷）" data-cap="第 ${q.number} 题 · 参考答案与解析，点击图片放大"></div>` : `<div class="expl" style="margin-top:8px">${fmt(q.explanation || q.answerText || '见原卷')}</div>`}</div>`;
         if ((state.mode === 'drill' || state.mode === 'result-eval') && !state.selfDone) {
           html += `<div class="mt12 row wrap"><span class="small muted">对照参考答案，自评一下：</span><button class="btn green" data-act="self-ok">我做对了</button><button class="btn danger" data-act="self-bad">我做错了</button></div>`;
         } else if (state.selfDone) {
           html += `<div class="mt12"><span class="pill ${state.correct ? 'green' : 'red'}">你的自评：${state.correct ? '✓ 做对了' : '✗ 做错了'}（错题本已更新）</span></div>`;
         }
+      } else {
+        const ok = state.correct;
+        const ansTxt = q.answer || q.answerText || '见解析';
+        html += `<div class="result-panel ${ok ? 'right' : 'wrong'}">
+          <div class="verdict">${ok ? '✓ 回答正确' : '✗ 回答错误'}</div>
+          <div class="ans-line">正确答案：<b>${esc(ansTxt)}${q.answer && q.answerText ? '. ' + esc(q.answerText.replace(/^[A-D][\.\s]*/, '')) : ''}</b>${!ok && state.chosen ? ` · 你的答案：${esc(state.chosen)}` : ''}${!ok && state.given && q.type === 'fill' ? ` · 你的答案：${esc(state.given)}` : ''}</div>
+          ${q.explanation ? `<div class="mt12"><div class="expl-title">解析${q.knowledge ? ' · ' + esc(q.knowledge) : ''}</div><div class="expl">${fmt(q.explanation)}</div>${q.explImg ? `<div class="qfig explimg"><img class="zoomable" loading="lazy" src="${q.explImg}" alt="第 ${q.number} 题解析（原卷）" data-cap="第 ${q.number} 题 · 解析，点击图片放大"></div>` : ''}</div>` : (q.explImg ? `<div class="mt12"><div class="expl-title">解析</div><div class="qfig explimg"><img class="zoomable" loading="lazy" src="${q.explImg}" alt="第 ${q.number} 题解析（原卷）" data-cap="第 ${q.number} 题 · 解析，点击图片放大"></div></div>` : '')}
+        </div>`;
       }
-      return html + '</div>';
-    }
-    html += `<div class="qstem">${q.stem ? fmt(q.stem) : (q.type === 'fill' ? '请根据短文内容，在空白处填入适当的单词。' : '')}</div>${q.fig ? `<div class="qfig"><img src="${q.fig}" alt="第 ${q.number} 题配图（原卷）" loading="lazy" class="zoomable"></div>` : ''}`;
-    if (q.type === 'fill') {
-      html += `<div class="fill-box"><input type="text" data-input="${q.number}" placeholder="输入答案" value="${esc(state.given || '')}" ${rv ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">${rv || state.mode === 'exam' ? '' : '<button class="btn primary" data-act="submit-fill">提交</button>'}</div>`;
-    } else {
-      html += `<div class="opts">${(q.options || []).map((o, i) => {
-        const k = OPTK[i]; let cls = '';
-        if (rv) {
-          if (k === q.answer) cls = 'right';
-          else if (k === state.chosen) cls = 'wrong';
-          else cls = 'dim';
-        } else if (k === state.chosen) cls = 'sel';
-        return `<button class="opt ${cls}" data-pick="${k}" ${rv ? 'disabled' : ''}><span class="k">${k}</span><span>${fmt(o)}</span></button>`;
-      }).join('')}</div>`;
-    }
-    if (rv) {
-      const ok = state.correct;
-      html += `<div class="result-panel ${ok ? 'right' : 'wrong'}">
-        <div class="verdict">${ok ? '✓ 回答正确' : '✗ 回答错误'}</div>
-        <div class="ans-line">正确答案：<b>${esc(q.answer || q.answerText)}${q.answer && q.answerText ? '. ' + esc(q.answerText.replace(/^[A-D][\.\s]*/, '')) : ''}</b>${!ok && state.chosen ? ` · 你的答案：${esc(state.chosen)}` : ''}${!ok && state.given ? ` · 你的答案：${esc(state.given)}` : ''}</div>
-        ${q.explanation ? `<div class="mt12"><div class="expl-title">解析${q.knowledge ? ' · ' + esc(q.knowledge) : ''}</div><div class="expl">${fmt(q.explanation)}</div></div>` : ''}
-      </div>`;
     }
     return html + '</div>';
   }
@@ -530,7 +531,7 @@
   }
   async function examView(pid) {
     const meta0 = paperById(pid);
-    if (meta0 && (meta0.image || meta0.pair)) { location.hash = '#/paper/' + pid; return; }
+    if (meta0 && meta0.image) { location.hash = '#/paper/' + pid; return; }
     const p = await getPaper(pid);
     const saved = jload(examKey(pid), null);
     const hasElapsed = saved && typeof saved.elapsed === 'number';
@@ -562,7 +563,7 @@
     }
     function openSheet() {
       const ans = exam.answers;
-      openModal(`<h3>答题卡</h3><div class="tiny" style="margin-top:2px">已答 ${p.questions.filter(q => ans[q.number] && String(ans[q.number]).trim()).length} / ${p.questions.length} 题</div>
+      openModal(`<h3>答题卡</h3><div class="tiny" style="margin-top:2px">已答 ${p.questions.filter(q => ans[q.number] && String(ans[q.number]).trim()).length} / ${p.questions.length} 题 · 全部做完才能交卷查看解析</div>
         <div class="sheet-grid">${p.questions.map((q, i) => `<button class="${ans[q.number] && String(ans[q.number]).trim() ? 'done' : ''} ${i === exam.idx ? 'cur' : ''}" data-jump="${i}">${q.number}</button>`).join('')}</div>
         <div class="modal-actions"><button class="btn primary" id="sh-close">继续作答</button></div>`);
       $$('.sheet-grid button').forEach(b => b.onclick = () => { exam.idx = +b.dataset.jump; saveExam(); closeModal(); renderQ(); window.scrollTo(0, 0); });
@@ -570,7 +571,12 @@
     }
     function trySubmit() {
       const un = p.questions.filter(q => !(exam.answers[q.number] && String(exam.answers[q.number]).trim())).length;
-      confirmModal('确认交卷？', un ? `还有 ${un} 道题未作答，交卷后未答题按 0 分计。` : '全部题目已作答，交卷后立即出分并显示解析。', '交卷', () => doSubmit(false));
+      if (un > 0) {
+        toast(`还有 ${un} 道题未作答，全部做完才能交卷查看解析`);
+        openSheet();
+        return;
+      }
+      confirmModal('确认交卷？', '全部题目已作答，交卷后立即出分并显示答案与解析。', '交卷', () => doSubmit(false));
     }
     async function doSubmit(auto) {
       if (exam.tick) { clearInterval(exam.tick); exam.tick = null; }
@@ -579,7 +585,7 @@
       p.questions.forEach(q => {
         const given = exam.answers[q.number];
         const has = given != null && String(given).trim() !== '';
-        if (q.type === 'essay') { if (has) essayQ++; return; }
+        if (isSelfQ(q)) { if (has) essayQ++; return; }
         objTotal += q.score || 0;
         if (!has) { blank++; return; }
         const ok = (q.type === 'fill') ? checkFill(given, q) : (given === q.answer);
@@ -588,16 +594,16 @@
       const prev = prog.papers[pid];
       const best = Math.max(prev ? prev.best : 0, objTotal ? Math.round(objScore / objTotal * 100) : 0);
       prog.papers[pid] = { answers: exam.answers, submittedAt: Date.now(), usedSec, objScore, objTotal, right, wrong, blank, essayQ, best };
-      prog.sessions.push({ ts: Date.now(), type: 'exam', sub: p.subject, title: p.shortTitle || p.title, right, total: p.questions.filter(q => q.type !== 'essay').length, score: objScore, totalScore: objTotal, sec: usedSec, pid });
+      prog.sessions.push({ ts: Date.now(), type: 'exam', sub: p.subject, title: p.shortTitle || p.title, right, total: p.questions.filter(q => !isSelfQ(q)).length, score: objScore, totalScore: objTotal, sec: usedSec, pid });
       if (prog.sessions.length > 100) prog.sessions = prog.sessions.slice(-100);
       setLast('exam', '#/result/' + pid, p.shortTitle || p.title);
       saveProg();
       localStorage.removeItem(examKey(pid));
       exam = null;
       if (auto) toast('考试时间到，已自动交卷');
-      location.hash = '#/result/' + pid;
+      location.replace('#/result/' + pid);
     }
-    $('#ex-exit').onclick = () => { confirmModal('退出考试？', '作答进度和已用时间都会保存，下次进入继续计时。', '退出', () => { pauseExam(); location.hash = '#/paper/' + pid; }); };
+    $('#ex-exit').onclick = () => { confirmModal('退出考试？', '作答进度和已用时间都会保存，下次进入继续计时。', '退出', () => { pauseExam(); location.replace('#/paper/' + pid); }); };
     $('#ex-sheet').onclick = openSheet;
     $('#ex-submit').onclick = trySubmit;
     renderQ(); tickTimer(); exam.tick = setInterval(tickTimer, 1000);
@@ -623,11 +629,12 @@
       const given = pr.answers[q.number]; const has = given != null && String(given).trim() !== '';
       const ev = (pr.essayEval || {})[q.number];
       let cls = 'skip', mark = q.number;
-      if (q.type === 'essay') { cls = ev === 'ok' ? 'ok' : ev === 'bad' ? 'bad' : (has ? 'wait' : 'skip'); }
+      const selfQ = isSelfQ(q);
+      if (selfQ) { cls = ev === 'ok' ? 'ok' : ev === 'bad' ? 'bad' : (has ? 'wait' : 'skip'); }
       else if (!has) { cls = 'skip'; }
       else if ((q.type === 'fill') ? checkFill(given, q) : given === q.answer) cls = 'ok'; else cls = 'bad';
-      const evTxt = q.type === 'essay' ? `<span class="pill ${ev === 'ok' ? 'green' : ev === 'bad' ? 'red' : 'orange'}" style="margin-left:6px">${ev === 'ok' ? '自评 ✓' : ev === 'bad' ? '自评 ✗' : '待自评'}</span>` : '';
-      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}${evTxt}</div><div class="tiny">${esc((q.stem || '').slice(0, 46))}</div>${noteSnipHTML(q.qid)}</div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
+      const evTxt = selfQ ? `<span class="pill ${ev === 'ok' ? 'green' : ev === 'bad' ? 'red' : 'orange'}" style="margin-left:6px">${ev === 'ok' ? '自评 ✓' : ev === 'bad' ? '自评 ✗' : '待自评'}</span>` : '';
+      return `<div class="review-item" data-q="${q.number}"><span class="dot ${cls}">${mark}</span><div class="grow"><div style="font-weight:600;font-size:14.5px">第 ${q.number} 题 · ${typeName(q)}${evTxt}</div><div class="tiny">${esc((q.stem || (q.ocrText ? '' : '图片题')).slice(0, 46))}</div>${noteSnipHTML(q.qid)}</div><span class="tiny">查看解析 ${icon('chev', '')}</span></div>`;
     }).join('')}
     <div class="row mt16 wrap"><a class="btn primary" href="#/exam/${pid}">再做一次</a><a class="btn" href="#/paper/${pid}">返回试卷</a><a class="btn ghost" href="#/review">去复习错题</a></div>`;
   }
@@ -635,15 +642,16 @@
     getPaper(pid).then(p => {
       const pr = prog.papers[pid]; if (!pr) return;
       $$('.review-item', $('#view')).forEach(el => el.onclick = () => {
-        const q = p.questions.find(x => x.number === +el.dataset.q); const given = pr.answers[q.number];
+        const q = p.questions.find(x => String(x.number) === el.dataset.q); const given = pr.answers[q.number];
         const ev = (pr.essayEval || {})[q.number];
-        const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: q.type === 'essay' ? true : true, correct: q.type === 'fill' ? checkFill(given, q) : (q.type === 'essay' ? ev === 'ok' : given === q.answer), mode: q.type === 'essay' ? 'result-eval' : 'review', selfDone: !!ev, collapsible: false };
+        const selfQ = isSelfQ(q);
+        const state = { chosen: q.type === 'fill' ? '' : (given || ''), given: given || '', revealed: true, correct: selfQ ? ev === 'ok' : (q.type === 'fill' ? checkFill(given, q) : given === q.answer), mode: selfQ ? 'result-eval' : 'review', selfDone: !!ev, collapsible: false };
         const wrongRec = prog.q[q.qid] && prog.q[q.qid].wrongCount > 0;
         openModal(`<div style="margin:-6px 0 0">${questionCardHTML(p, q, state).replace('class="qcard"', 'class=""')}</div>${noteBoxHTML(q.qid)}<div class="modal-actions">${wrongRec ? `<button class="btn" id="rm-similar">🔁 举一反三</button>` : ''}<button class="btn primary" id="rm-close">关闭</button></div>`);
         bindNoteBox($('#modal-root'));
         $('#rm-close').onclick = closeModal;
         const simBtn = $('#rm-similar'); if (simBtn) simBtn.onclick = () => startSimilar(p, q, '#/result/' + pid);
-        if (q.type === 'essay') {
+        if (selfQ) {
           const apply = ok => {
             pr.essayEval = pr.essayEval || {}; pr.essayEval[q.number] = ok ? 'ok' : 'bad';
             recordAnswer(q, p, ok, { exam: true });
@@ -682,7 +690,7 @@
       $('#dr-next').textContent = drill.state.revealed ? (drill.idx === total - 1 ? '完成练习' : '下一题') : '跳过';
       bindQuestionCard(body, p, q, drill.state, {
         onPick: k => { drill.state.chosen = k; drill.state.revealed = true; drill.state.correct = (k === q.answer); afterAnswer(drill.state.correct); },
-        onSubmitFill: v => { drill.state.given = v; drill.state.revealed = true; drill.state.correct = checkFill(v, q); afterAnswer(drill.state.correct); },
+        onSubmitFill: v => { drill.state.given = v; drill.state.revealed = true; if (isSelfQ(q)) { paint(); } else { drill.state.correct = checkFill(v, q); afterAnswer(drill.state.correct); } },
         onInput: v => { drill.state.given = v; },
         onReveal: () => { drill.state.revealed = true; paint(); },
         onSelfOk: () => { drill.state.correct = true; drill.state.selfDone = true; afterAnswer(true); },
@@ -804,7 +812,7 @@
       <div class="row wrap mt16"><button class="btn primary lg" id="tp-start">开始专项练习（${items.length} 题）</button>${kn ? `<a class="btn ghost" href="#/guide/${sub}/${tid}">看考点精讲</a>` : ''}</div>
     </div>
     <div class="section-title">题目来源</div>
-    ${items.slice(0, 60).map(it => `<div class="review-item" onclick="window.__tpPreview && window.__tpPreview('${it.p.id}',${it.q.number})"><span class="dot ok" style="background:${s.color}">${it.q.number}</span><div class="grow"><div style="font-weight:600;font-size:14px">${esc(it.p.shortTitle || it.p.title)} · 第 ${it.q.number} 题 <span class="tiny">(${typeName(it.q)})</span></div><div class="tiny">${esc((it.q.stem || '').slice(0, 50))}</div></div></div>`).join('')}
+    ${items.slice(0, 60).map(it => `<div class="review-item" onclick="window.__tpPreview && window.__tpPreview('${it.p.id}',${it.q.number})"><span class="dot ok" style="background:${s.color}">${it.q.number}</span><div class="grow"><div style="font-weight:600;font-size:14px">${esc(it.p.shortTitle || it.p.title)} · 第 ${it.q.number} 题 <span class="tiny">(${typeName(it.q)})</span></div><div class="tiny">${esc((it.q.stem || (it.q.ocrText ? '' : '图片题 · 点击开始练习后作答，做完一题显示一题解析')).slice(0, 50))}</div></div></div>`).join('')}
     ${items.length > 60 ? `<div class="tiny mt8">仅展示前 60 题，练习包含全部 ${items.length} 题。</div>` : ''}`;
   }
   function bindTopicDetail(sub, tid) {

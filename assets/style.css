@@ -326,3 +326,13 @@ svg{width:1.1em;height:1.1em;flex:none;vertical-align:-.16em}
 .pair-col img.zoomable{display:block;width:100%;height:auto;margin-top:8px;border-radius:10px;border:1px solid var(--line,#e5e5ea);background:#fff;cursor:zoom-in}
 [data-theme=dark] .pair-col img.zoomable{filter:brightness(.94)}
 @media (max-width:760px){.pair-row{grid-template-columns:1fr;gap:10px}.pair-col{padding:12px}}
+
+
+/* ---- 图片选择题：A/B/C/D 按钮 ---- */
+.opts.letter-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.opt.letter-opts-item{justify-content:center}
+.opts.letter-opts .opt{justify-content:center;align-items:center;min-height:58px;padding:12px 10px}
+.opts.letter-opts .opt .k{width:32px;height:32px;font-size:15px}
+.qfig.qimg img{max-height:520px;object-fit:contain;width:auto;max-width:100%}
+.qfig.explimg img{max-height:680px;object-fit:contain;width:auto;max-width:100%}
+@media (max-width:600px){.qfig.qimg img,.qfig.explimg img{max-height:none;width:100%}}

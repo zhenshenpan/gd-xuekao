@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s02-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知集合A=(xeN/-1≤x≤5),B=x//x-1/≤2),则AnB=( A. [α/ -1≤x≤3]B. [0,1,2, 3]C. (1, 2, 3) D. [3]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s02-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.函数 f(x)=一+ln（3+x）的定义域为（ A(-∞,-3) B. (- 80 ,-3) C. (-3, +) D. (-3, 0)U(0, +∞)",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s02-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.命题“3xER，x²-3x+3≥0”的否定是（ AVxER,x-3x+3<0 B.VxeR,x-3x+3≥0 a3xER,x-3x+3>0 D.3xeR,x-3x+3<0",
+   "topic": "sets"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s02-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.现有一组数据12，13，12，15，18，19，20，则这组数据的第40百分位数为（ A 12 B. 13 C. 15 D. 18",
+   "topic": "probstat"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s02-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.若a<b<0，则下列不等式成立的是( C. a/>[6]D.()<() 6.已知x<3，则f(x)x-3+x的最大值是（ A. -1 B. 1 C.4 D.7",
+   "topic": "inequality"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s02-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.已知x<3，则f(x)x-3+x的最大值是（ A. -1 B. 1 C.4 D.7",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s02-q07.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s02-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.函数f(x)=log（2+1）-5（a>0，且a1）的图象恒过点P，则点P的坐标为（ A. (1,-4) B. (1, -5) C. (0, -4) D.(0, -5)",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s02-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.已知向量a=(1，2)，6=(3，-4)，则6在a上的投影为( A. 5 B. -5 C. 1 D. -1",
+   "topic": "vector"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s02-q10.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s02-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.已知扇形AOB的圆心角为，半径为6，则扇形AOB面积是（ B.6 C.2π D. 12.设1，m，n是空间中三条不同的直线，α，β、是三个不同的平面，则下列命题为真命题的是（ A.若/ln，mln，则1//m B.若αlyβl，则a//β C.若αl，βl，αnβ=l,则il D.若anβ=l，any=m，βny=n，则l,m，n彼此平行",
+   "topic": "geometry"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s02-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.设1，m，n是空间中三条不同的直线，α，β、是三个不同的平面，则下列命题为真命题的是（ A.若/ln，mln，则1//m B.若αlyβl，则a//β C.若αl，βl，αnβ=l,则il D.若anβ=l，any=m，βny=n，则l,m，n彼此平行",
+   "topic": "geometry"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s02-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13. (4)+el-(V-1)°=",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s02-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14. 函数了(t)=2sin(ax-)（>0）的最小正周期为三，则=",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s02-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.若幂函数厂（）=（m-3）x\"在（0，+∞）上单调递减，则m=",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s02-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.已知（x+2)）+（4x-）i=7+i，其中x、）eR，则+）=",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s02-q17.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.两个篮球运动员罚球时命中的概率分别是0.4和0.5，两人各罚一次球，则他们至少有一人命中的概率",
+   "topic": "probstat"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s02-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知圆台的上下底面半径分别是1，4，且侧面积为10㎡，则该圆台的母线长为 （2）若△ΛBC的面积为，求一的值， 20.已知函数 f(x)=log（x-1），a>0且a±1. （1）求函数f(x)的定义域和零点； (2）若（3）>0，且了（2m-1）>了（4-m），求实数m的取值范围",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s02-q19.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s02-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.已知函数 f(x)=log（x-1），a>0且a±1. （1）求函数f(x)的定义域和零点； (2）若（3）>0，且了（2m-1）>了（4-m），求实数m的取值范围",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s02-q21.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -362,8 +383,16 @@
    "explImg": "data/img/mock/math/a/s02-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图所示，在梯形ABCD中，AD/BC，AB1BC，AB=BC=1，PA1平面ABCD，CD1PC. （1）设M为PC的中点，证明：CDIAM； （2）若PA=AD=2，求点A到平面PCD的距离.",
+   "topic": "function"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 13,
+  "probstat": 2,
+  "inequality": 1,
+  "vector": 1,
+  "geometry": 3
+ }
 }

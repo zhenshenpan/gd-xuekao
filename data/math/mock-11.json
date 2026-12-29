@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s11-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知集合A=(0,1,2,3)，B=(x/x²-2x-3<0],则AnB=（ A. [1, 2]B. [2, 3]C. (0, 1) D. [0, 1,2]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s11-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.函数厂（）=Vr+4+r-1的定义域为（ A.[-4, +∞) B. (1, +∞) C. [-4, 1)U(1, +) D.(-4,1)U(1, +∞)",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s11-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知实数a>0，b>0，2a+b=8，则ab的最大值是（ A22 B.6 C. 8 D. 16",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s11-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4. \"m<一\"是“二>4\"的（ A.充分不必要条件B.必要不充分条件 C.充要条件D.既不充分也不必要条件",
+   "topic": "sets"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s11-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5. 已知向量a=(1,2)，6=（-4,x),1b,则x=（ A. -∞ B. -2 C. 2 D. 8 6.下列函数中，是偶函数的是（ Ay=B. y= sinx C. y=x D. y=4'n",
+   "topic": "vector"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s11-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.下列函数中，是偶函数的是（ Ay=B. y= sinx C. y=x D. y=4'n",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s11-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.若（+1）i=-），则实数x，的值为（ Ar=-l, =l B.x=-l, y= -1 C.r=l, y= -1 D.x= -1, y=0",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s11-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.已知角6的终边过点P（-1，3），则cos0=（ B. c. 3 V0 D. -3 VT0 10 10 10 10",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s11-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.班上有5名数学爱好者，其中3人是男生，若从这5人中随机选出2人，则恰好2人都是男生的概串是（ 10 D.",
+   "topic": "probstat"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s11-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10. 已知a =0. 9a9, b =lg0. 9, c=1. 9a9, 则( A.a>b>c B.a>c>b C.c>b>a D.c>a>b",
+   "topic": "function"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s11-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.若圆心角是120°的扇形面积为27㎡，则该扇形围成的圆锥表面积为（ A. 35 B. 36 T C. 39 T D. 43",
+   "topic": "geometry"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s11-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知函数f(x)=，若函数=/（x）的图象与函数=k的图象有3个交点，则实数k的取 值范围是（ A. [-5,+∞) B. (-2, +∞) C. (-5, -2) D. (-2, -1) 13. 计算：1og±9 +16+=",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s11-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13. 计算：1og±9 +16+=",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s11-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.不等式3+1三1的解集为 2r-1",
+   "topic": "inequality"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s11-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15. 已知向量=(6, 1),C=(-2,-3),则 /1 =",
+   "topic": "vector"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s11-q16.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.若某校高一年级8个班参加合唱比赛的得分分别为89，91，90，92，87，93，96，94，则这组数据的25%分 位数是",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s11-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.一支田径队有男运动员56人，女运动员42人，按性别进行分层，用分层随机抽样的方法从全体运动员中抽 出一个容量为28的样本.如果样本按比例分配，那么男运动员应抽取人.",
+   "topic": "probstat"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s11-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.若sin(号+)=α(，)，则cos(-α)",
+   "topic": "function"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/answer/a24.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.在△ABC中，内角A，B，C的对边分别为a，b，c，且c=2b，a=2ccosC. (1）求兴的值； （2）若b=2时，求△ABC的面积. 20.天气预报报道：元且假期甲地的降雪概率是0.2，乙地的降雪概率是0.3，假定在这段时问内两地是否降雪相 互之问没有影南· （1）求在这段时间内甲、乙两地都降雪的概串： （2）求在这段时间内至少一个地方降雪的概率，",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s11-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.天气预报报道：元且假期甲地的降雪概率是0.2，乙地的降雪概率是0.3，假定在这段时问内两地是否降雪相 互之问没有影南· （1）求在这段时间内甲、乙两地都降雪的概串： （2）求在这段时间内至少一个地方降雪的概率，",
+   "topic": "probstat"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/answer/a24.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.为了保护环境，发展低碳经济，某单位在国家科研部门的支持下进行技术攻关，新上了把二氧化碳处理转化 为一种可利用的化工产品的项目经测算，该项目月处理成本）（元）与月处理量（吨）之间的函数关系可 \"-∞0 +5040x,xe[120,144] 近似地表示为=，且每处理一吨二氧化碳得到可利用的化工产品价值 -200x+80000,xe[144，500] 为200元，若该项目不获利，国家将给予补偿 （1）当xe[200，300】时，判断该项目能否获利.如果获利，求出最大利润；如果不获利，则国家每月至少 需要补贴多少元才能使该项目不亏损； （2）该项目每月处理量为多少吨时，每吨的平均处理成本最低.",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -362,8 +383,16 @@
    "explImg": "data/img/mock/math/a/s11-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在四棱锥P-ABCD中，AB//CD，且ABIAP，CDIDP. （1）证明：平面PCD1平面PAD； （2）若PA=PD=AB，PA1PD，求PB与平面ABCD所成角的大小，",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 11,
+  "vector": 2,
+  "probstat": 4,
+  "geometry": 2,
+  "inequality": 1
+ }
 }

@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s07-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1. 已知集合A=-3,-2,-1,0,1),B=(xx≤5),则AnB=（ A(-2,-1, 0) B. (-2,-1) C.(-2, -1,1) D.(-2,-1,0, 1)",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s07-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.函数f(x)=lg（r+2）的定义域为（ A (0,+∞) B. (-∞,-2) C. [-2,+∞) D. (-2, +∞)",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s07-q03.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s07-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.若uan(α+)=，则 lanα=（ B. D.",
+   "topic": "function"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s07-q05.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s07-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.命题“3x>0，3r²+2x+1=0”的否定是( AVx>0,3r+2x+1+0 B.Vx≤0,3r\"+2r+1=0 C.3x≤0,3x+2r +1=0 D.3x>0,3x+2r+1±0 7.复数：=（I+2i）（1+i）的虚部是（ A. -1 B.1 C. -3 D.3",
+   "topic": "complex"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s07-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.复数：=（I+2i）（1+i）的虚部是（ A. -1 B.1 C. -3 D.3",
+   "topic": "complex"
   },
   {
    "number": "8",
@@ -131,14 +138,15 @@
    "stem": "",
    "options": [],
    "optionLabels": [],
-   "answer": "",
+   "answer": "B",
    "answerText": "",
    "explanation": "",
    "img": "data/img/mock/math/q/s07-q08.jpg",
-   "explImg": "data/img/mock/math/answer/a14.jpg",
+   "explImg": "data/img/mock/math/a/s07-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.从一批棉花中随机抽测了8根棉花的纤维长度（单位：mm），其数据为88，89，76，101，121，89，90，90， 则该组数据的第60百分位数为（ A.89 B. 90 C. 89. 5 D. 101",
+   "topic": "probstat"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s07-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.如图，在△ABC中，AB=℃，AC-6，若点D满足BD=2DC，则AD= B. 26 D.",
+   "topic": "function"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s07-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.已知a>6，则下列不等式中成立的是（ A. 2' >2'B. ab >b2 C. a'>b*",
+   "topic": "inequality"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s07-q11.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s07-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知函数厂（）[(2a-1)x+3a, x≤1在R上为减函数，则实数a的取值范围是（ [logx, x>] A (0 ) B. (0. ) c[, +) D.[] 13.计算：log,8+9寸=",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s07-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.计算：log,8+9寸=",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s07-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.函数f(x)=log（2r-3）+2025（a>0且a±1）的图象过定点",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s07-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.若 tanr =2,则4cosr-sinr sinr +3cosr",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s07-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.已知向量a，6满足/a/=2，16/=1，且（a+6)16，则a，6的夹角是",
+   "topic": "vector"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s07-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17. 函数」(x) = sin(2r +的最小正周期为",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s07-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知圆台的上、下底面半径分别为2和5，圆台的高为3，则此圆台的体积为 写学",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s07-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.在△ABC中，角A，B，C，所对的边分别为a，b，c，已知a=2Z，c=V3，C=45° （1）求sinA的值； (2）求b的值.",
+   "topic": "function"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s07-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.为了保护环境，某单位采用新工艺，把二氧化碳转化为一种可利用的化工产品。已知该单位每月处理量最多 不超过300吨，每处理一吨二氧化碳可收人300元；月处理成本）（元）与月处理量（吨）之间的函数关系 可近似的表示为：=-200x+40000. （1）设该单位每月获利为S（元），试将S表示为月处理量x（吨）的函数； （2）若要该单位每月获利最大，则当为多少时，获利最大，且获利为多少。 21.某小区物业公司为进一步提升服务质量，随机抽取了200名住户进行业主满意度向卷调查，把收集到的评分 数据按【40，50），【50，60，，【90，100】依次分为第一至第六组频串 （所有评分x满足40≤.r≤",
+   "topic": "probstat"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s07-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.某小区物业公司为进一步提升服务质量，随机抽取了200名住户进行业主满意度向卷调查，把收集到的评分 数据按【40，50），【50，60，，【90，100】依次分为第一至第六组频串 （所有评分x满足40≤.r≤100）.统计各组频数并计算相应频率，绘制出组距 如图所示的频率分布直方图0.025 (1）求图中的a值；0.020 （2）求业主评分平均数的估计值（同一组中的数据用该组区间的中点值0.010 作代表)；0.005 （3）从评分低于70分的业主中用分层随机抽样的方法抽取14人进行电405060708090100分数 话回访，则第一组，第二组和第三组被抽到的业主人数分别是多少？",
+   "topic": "probstat"
   },
   {
    "number": "22",
@@ -362,8 +383,17 @@
    "explImg": "data/img/mock/math/a/s07-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在正三棱柱ABC-A,B,C,中，AC=4，点M是AC的中点. (1）求证：AB,//平面MBC,； （2）若三棱锥C,-MBC的体积为2/3，求这个三棱柱的侧棱长.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 1,
+  "function": 12,
+  "complex": 2,
+  "probstat": 3,
+  "inequality": 1,
+  "vector": 1,
+  "geometry": 2
+ }
 }

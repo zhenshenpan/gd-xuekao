@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s09-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1. 已知集合A=(xr=2n-1,neN'),B=(1,2, 3,4,5), 则AnB=（ A(1,2,3,4,5,7,9) B. [7, 9] C. (1,3, 5]D. [2, 4]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s09-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.复数=,=-5+3i，z,=-2+i，其中i为虚数单位，则复数：，+2在复平面内对应的点位于（ A.第一象限B.第二象限C.第三象限D.第四象限",
+   "topic": "complex"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s09-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.命题Vx>0，x/+≥0”的否定是（ A. Vr>0, Ix/+ <0 B. Vx≤0, Ix/ +r'≥0 C. 3x>0, Ix/ +r<0 D. 3x≤0, Ix/ +x'≥0",
+   "topic": "sets"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s09-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.下列函数中，既是奇函数又在区间（-∞，+8）上单调递增的是（ AT(x)=r-+B.J (x) =2*C.J (x) =e'-e\"1 D./ (x) =lgx",
+   "topic": "function"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s09-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.若命题：1x-1/≤2，命题g：0≤x≤2，则p是g的（ A.充分不必要条件B.必要不充分条件 C.充要条件D.既不充分也不必要条件 的图象（ Λ向右平移个单位B.向左平移一个单位 C.向右平移个单位D.向左平移号个单位 7.投掷一枚均勾的殷子，记事件A：“朝上的点数大于3”，事件B：“朝上的点数为2或6”，则下列选项正确的 是() A.A与B互斥B.A与B对立C.P (AUB)=D.Λ与B相互独立",
+   "topic": "trig"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s09-q06.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s09-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.投掷一枚均勾的殷子，记事件A：“朝上的点数大于3”，事件B：“朝上的点数为2或6”，则下列选项正确的 是() A.A与B互斥B.A与B对立C.P (AUB)=D.Λ与B相互独立",
+   "topic": "probstat"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s09-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.函数y=sin的最小正周期为（ B. C. D.",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s09-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.已知空间3条不同的直线m，n，1和平面α，则下列说法正确的是（ A.若m1l，nIl,则m//n B.若m//n,mCa，则n//a C.若m/α，nlα，则mln D.若mn,n//a，则mla",
+   "topic": "geometry"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s09-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.已知圆台的上、下底面圆的半径分别为1和3，母线为22，则圆台的表面积为（ A. 26 B. (10 +8 /2) T C. (10 +16,2) T D. 18T",
+   "topic": "geometry"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s09-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.某地区有高中教师300人，初中教师800人，小学教师1100人，为调查某次教师培训的成效，采用分层抽样 的方法从这些教师中抽取一个容量为44的样本进行访问，则小学教师应抽取（ A.6人B. 16 人C. 22 人D. 28 人 (2-a) r+3a,x<1 12.已知函数了（）的值城为R，则实数α的取值范围是（ [r +x-1, x≥] A. [-1, 2) B. [-, 2) C. (-1,2) D.(-. 2)",
+   "topic": "probstat"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s09-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知函数了（）的值城为R，则实数α的取值范围是（ [r +x-1, x≥] A. [-1, 2) B. [-, 2) C. (-1,2) D.(-. 2)",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s09-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.函数=log（-9）的定义城为",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s09-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.已知e，是两个不共线的向量，=2c,+3c，=kc,-6c，若a与6是共线向量，则实数k=",
+   "topic": "vector"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s09-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.已知lana=2，则sinacosa=",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s09-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.若正实数，满足4+=1，则的最大值是",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s09-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.一个长方体的各顶点均在同一球的球面上，且一个顶点上的三条棱的长分别为1，2，3，则此球表面积",
+   "topic": "geometry"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s09-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知事件A与事件B相互独立，且P（A）=0.2，P（B）=0.7，则P（AB）=",
+   "topic": "probstat"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s09-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.已知△ABC的内角A，B，C所对的边分别是a，b，c，a=7，b=8，c=5. （1）求角A的值： （2）求sinB的值. 20.经市场调查，某商场过去18天内，顾客人数（)（千人）与时间！（天）的函数关系近似满足八（）=1. （0<I≤18，teN），人均消费g（）（元）与时间（天）的函数关系近似满足： I+l,1≤I≤9,IeN' 9 <I≤18, 1eN: （1）求该商场的日收人（）（千元）与时间/（天）（1≤I≤18，1eN）的函数关系式： （2）求该商场日收人的最小值（千元）",
+   "topic": "function"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s09-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.经市场调查，某商场过去18天内，顾客人数（)（千人）与时间！（天）的函数关系近似满足八（）=1. （0<I≤18，teN），人均消费g（）（元）与时间（天）的函数关系近似满足： I+l,1≤I≤9,IeN' 9 <I≤18, 1eN: （1）求该商场的日收人（）（千元）与时间/（天）（1≤I≤18，1eN）的函数关系式： （2）求该商场日收人的最小值（千元）",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -340,13 +360,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）依题意可得（0.05+0.075+a+ 0. 15 +0. 1)×2 =1,解得 a =0. 125. 2027 年广东省普通高中学业水平合格性考试 （2）由题意可得高度在[15，17）的频率为： 2×0.050=0.1，高度在[17，19）的频率为： 2 ×0. 075 = 0. 15 , 0. 1 所以分层抽取的5株中，高度在 0. 15 -3 [15，17）和[17，19）的株数分别为2和3, 因此记高度在【15，17）植株为m，n，记高 度在[17，19）植株为A，B，C, 参考答案 则所有选取的结果为（m，n）、（m，A）、 (m,B)、(m,C)、(n,A)、(n,B)、(n,C)、 (A，B)、（A，C)、（B，C)共IO种情况, 令抽取的2株高度均在[17，19）内为事件 M，事件M的所有情况为（A，B）、（A，C)、 (B，C）共3种情况， 由古典概型的计算公式得：P（M）= 10",
+   "answerText": "（1）依题意可得（0.05+0.075+a+ 0. 15 +0. 1)×2 =1,解得 a =0. 125. （2）由题意可得高度在[15，17）的频率为： 2×0.050=0.1，高度在[17，19）的频率为： 2 ×0. 075 = 0. 15 , 0. 1 所以分层抽取的5株中，高度在 0. 15 -3 [15，17）和[17，19）的株数分别为2和3, 因此记高度在【15，17）植株为m，n，记高 度在[17，19）植株为A，B，C, 参考答案 则所有选取的结果为（m，n）、（m，A）、 (m,B)、(m,C)、(n,A)、(n,B)、(n,C)、 (A，B)、（A，C)、（B，C)共IO种情况, 令抽取的2株高度均在[17，19）内为事件 M，事件M的所有情况为（A，B）、（A，C)、 (B，C）共3种情况， 由古典概型的计算公式得：P（M）= 10",
    "explanation": "",
    "img": "data/img/mock/math/q/s09-q21.jpg",
    "explImg": "data/img/mock/math/a/s09-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.成都石室中学生物基地里种植了一种观赏花卉，这种观赏花卉的高度（单领串/组距 位：cm）介于15，25】之间，现对生物基地里部分该种观赏花卉的高度0.150 进行测量，所得数据统计如下图所示. 0.100 (1）求a的值；0.075 0.050 （2）若从高度在【15，17）和【17，19）中分层抽样抽取5株，再在这5 本教株中随机抽取2株，求抽取的2株高度均在[17，19）内的概率。15 1719212325高度/m vw.zbteat 翻印必究",
+   "topic": "probstat"
   },
   {
    "number": "22",
@@ -356,14 +377,23 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）如图，连接A,C交AC,于点0, 连接 PO, 易知O为A,C的中点，又点P为BC的中点， 故PO/ A,B，而POC平面APC,，A,Bα平面 APC,，所以A,B//平面APC,; （2）因为A,B//平面APC,，故A,到平面APC, 的距离即为B到平面 APC,的距离，设为d, 因为APIBC,BB,AP,BCnB,B=B，BC, B,BC平面BCC,B,，故AP1平面BCC,B,, PC,C平面BCC,B,，故APIPC,，由题意知 AP = , BP = CP = 1,所 以 PC, = /PC? + CC, =J5, S aABP AP·BP 2 V15 S μAPC) = 2 AP.PC, 由 VB-APC, = Vc1 -ABP= AAPCL . CC 2/5 ·S ABP，代人解得 d=",
+   "answerText": "（1）如图，连接A,C交AC,于点0, 连接 PO, 易知O为A,C的中点，又点P为BC的中点， 故PO/ A,B，而POC平面APC,，A,Bα平面 APC,，所以A,B//平面APC,; （2）因为A,B//平面APC,，故A,到平面APC, 的距离即为B到平面 APC,的距离，设为d, 因为APIBC,BB,AP,BCnB,B=B，BC, B,BC平面BCC,B,，故AP1平面BCC,B,, PC,C平面BCC,B,，故APIPC,，由题意知 AP = , BP = CP = 1,所 以 PC, = /PC? + CC, =J5, S aABP AP·BP 2 V15 S μAPC) = 2 AP.PC, 由 VB-APC, = Vc1 -ABP= AAPCL . CC 2/5 ·S ABP，代人解得 d= 2027 年广东省普通高中学业水平合格性考试",
    "explanation": "",
    "img": "data/img/mock/math/q/s09-q22.jpg",
    "explImg": "data/img/mock/math/a/s09-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，已知正三棱柱ABC-A,B,C,中，AB=AA,=2，点P为BC的中点. （1）证明：A,B//平面APC,； （2）求点4,到平面APC,的距离.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "complex": 1,
+  "function": 9,
+  "trig": 1,
+  "probstat": 4,
+  "geometry": 4,
+  "vector": 1
+ }
 }

@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s16-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知集合A=【-1，0，1，3]，B=（xeN/x≤4]，则集合AnB的真子集个数为（ A2 B.3 C. 4 D.5",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s16-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.命题“3E（-∞，0），x+2r>1\"的否定为（ A. Vxe[0, +∞), r +2r≤]B. 3xE(-∞,0), r+2r≥I C. Vxe[0, +), x'+2r’>]D. VxE(-∞, 0), x+2r≤I",
+   "topic": "sets"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s16-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知函数（)=2'-()，则（）（砖本 A.是奇函数，且在R上是增函数B.是偶函数，且在R上是增函数www.Z C.是奇函数，且在R上是减函数D.是偶函数，且在R上是减函数 精心打造 4.丽数/（x）=/2r-3+-3的定义域为( A.[号，+) B. (-∞,3)U(3, +∞) c.[号, 3)u(3, +) D. (号, 3)u(3, + )",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s16-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.丽数/（x）=/2r-3+-3的定义域为( A.[号，+) B. (-∞,3)U(3, +∞) c.[号, 3)u(3, +) D. (号, 3)u(3, + )",
+   "topic": "function"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s16-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.某同学统计了自2000年以来，中国代表队在历届奥运会获得金牌数如下（不含中国香港、中国台湾）：26， 28，32，38，38，40，48，则这组数据的70%分位数为（ A 26 B. 32 C.35 D.38 6. 设a=lno. 2, b=2°), c=1, 则( B. a<c<b D.c<a<b",
+   "topic": "probstat"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s16-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6. 设a=lno. 2, b=2°), c=1, 则( B. a<c<b D.c<a<b",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s16-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.函数f(x)=x-11的零点所在的区间为( A (0, 1) B. (1, 2) C. (2, 3) D. (3, 4)",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s16-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8. 把函数y=sin(2x+号)图象上的所有点往右平移一个单位长度，得到图象对应的函数解析式为（ A. y = sin2. B. y = cos2x C. = sin(2r+) D. =sin(2r +)",
+   "topic": "trig"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s16-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.已知角α的终边经过点P（-2，1），则（ A. sina =25 B. lanα = -2 C.sinα+cosa=D. sin2α =",
+   "topic": "function"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s16-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.若向量a=(2, m), 6=(-1, 8),且a1b,则m=( A -4 B.4",
+   "topic": "vector"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s16-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.某校要从高一某班5名班干部（其中2名男生，3名女生）中抽调2人，主持国旗下讲话活动，则被抽调的 班干部都是女生的概率为（ 10 B. 10 C. 10 D. 10",
+   "topic": "probstat"
   },
   {
    "number": "12",
@@ -195,14 +206,15 @@
    "stem": "",
    "options": [],
    "optionLabels": [],
-   "answer": "",
+   "answer": "D",
    "answerText": "",
    "explanation": "",
    "img": "data/img/mock/math/q/s16-q12.jpg",
-   "explImg": "data/img/mock/math/answer/a36.jpg",
+   "explImg": "data/img/mock/math/a/s16-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知m，n是两条不同的直线，α，β是两个不同的平面，下列说法正确的是（ A若m//n，且nCα，则m//αB.若mln，且nCa，则mla C.若m//α，且m//β，则α//βD.若ma，且mlβ，则α//β 13.若复数：=2-5i，则=的虚部为",
+   "topic": "complex"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s16-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.若复数：=2-5i，则=的虚部为",
+   "topic": "complex"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s16-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.已知0为锐角，且cos0=则tan（+)=",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s16-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.如图，平行四边形ABCD中，=a，D=6，M是DC的中点，以a，为基底 表示向量AM=",
+   "topic": "vector"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s16-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.设M，N是圆0上两点，若MN=4，则丽o.M=",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s16-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.已知x，）为正实数，且满足4x+=40，则）的最大值是",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s16-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知函数f(x)=-+mr-2在（-α，2）上是严格增函数，则实数m的取值范围是",
+   "topic": "function"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s16-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.在△ΛBC中，角A，B，C的对应边分别为a，b，c，α=7，c=3且sinC sinB （1）求边b的长： （2）求角4大小及△ABC的面积. (r +40), 0≤x≤3 18 _ 144 Sr 农作物的市场售价为5元/kg，且供不应求，记该农作物单株获得的利润为厂（）（单位：元）， （1）求厂（z）的函数关系式； （2）当投人的单株肥料成本为多少元时，该农作物单株获得的利润最大？最大利润是多少元？ 21.甲、乙两所学校之间进行排球比赛，采用五局三胜制（先赢3局的学校获胜，比赛结束）．约定比赛规则 下：先进行两局男生排球比赛，后进行三局女生排球比赛．按照以往比赛经验，在男生排球比赛中，",
+   "topic": "geometry"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s16-q20.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s16-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.甲、乙两所学校之间进行排球比赛，采用五局三胜制（先赢3局的学校获胜，比赛结束）．约定比赛规则 下：先进行两局男生排球比赛，后进行三局女生排球比赛．按照以往比赛经验，在男生排球比赛中，每局甲 校获胜的概率为乙校获胜的概率为，在女生排球比赛中，每局甲校获胜的概率为乙校获胜的概率 设各局比赛相互之间没有影响且无平局， ()求恰好比赛3局，比赛结束的概率； vw.zblee(2) 求甲校以3：1获胜的概率，",
+   "topic": "probstat"
   },
   {
    "number": "22",
@@ -362,8 +383,17 @@
    "explImg": "data/img/mock/math/answer/a38.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图所示，在四棱锥P-ABCD中，底面四边形ABCD是边长为/Z的正方形，PB=PD=3V，PC=4. （1）求证：平面PBCI平面ABCD； （2）若点E为PA中点，求三校锥P-BDE的体积.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 10,
+  "probstat": 3,
+  "trig": 1,
+  "vector": 2,
+  "complex": 2,
+  "geometry": 2
+ }
 }

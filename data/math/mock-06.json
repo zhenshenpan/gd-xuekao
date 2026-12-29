@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s06-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1. 已知集合A=(0,1,2,3、5]),B=(-1,1,5),则AnB=( A. (0,5) B. [3, 5]C. (1, 5]D. [0, 1, 2]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -35,14 +36,15 @@
    "stem": "",
    "options": [],
    "optionLabels": [],
-   "answer": "",
+   "answer": "B",
    "answerText": "",
    "explanation": "",
    "img": "data/img/mock/math/q/s06-q02.jpg",
-   "explImg": "data/img/mock/math/answer/a12.jpg",
+   "explImg": "data/img/mock/math/a/s06-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.函数y=V2-+lg（x-1）的定义域是（ A (0,2) B. (1, 2) C. (l,+) D. [1, 2]",
+   "topic": "function"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s06-q03.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s06-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.命题“3xeR，-r+1=0\"的否定是( AVxeR,r-x+I+0 B.3xeR,r-r+l+0 C.VreR,x-r+l=0 D. 3xeR, x-r+=0",
+   "topic": "sets"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s06-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.若奇函数（）满足当>0时，f(x)=x²-3，则『（-5）=（ A -∞ B. -22 C.8 D. 22 6.不等式-7x-18<0的解集为( A. (-9, 2) B. (-2, 9) C. (-6, 3) D. (-3, 6)",
+   "topic": "inequality"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s06-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.不等式-7x-18<0的解集为( A. (-9, 2) B. (-2, 9) C. (-6, 3) D. (-3, 6)",
+   "topic": "inequality"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s06-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.为了得到函数y=2sin(的图象，只要把y=2sin2图象上的所有的点（ A向左平移一个单位长度B.向右平移晋个单位长度 C.向左平移晋个单位长度D.向右平移一个单位长度",
+   "topic": "trig"
   },
   {
    "number": "8",
@@ -131,14 +138,15 @@
    "stem": "",
    "options": [],
    "optionLabels": [],
-   "answer": "B",
+   "answer": "A",
    "answerText": "",
    "explanation": "",
    "img": "data/img/mock/math/q/s06-q08.jpg",
    "explImg": "data/img/mock/math/a/s06-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.已知函数f(x)则厂((-1))=( 0>r A.2 B. 1 C. 0 D. -1",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s06-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.已知半径为1的扇形的圆心角为一晋，则扇形面积是（ B. 平C. D.",
+   "topic": "analytic"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s06-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.向量a=（-1，3）与6=（x，6）互相垂直，则x=（ A. -18 B. 18 C. -9 D.9",
+   "topic": "vector"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s06-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.样本数据2，3，5，8，9，10，12，14，15，18的25%分位数为（ A.4 B. 5 c. 13 D. 14 12.已知a，为直线，α为平面，则“3aCα，lla”是“llα”的（） A.充分不必要条件B.必要不充分条件 C.充要条件D.既不充分也不必要条件",
+   "topic": "probstat"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s06-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.已知a，为直线，α为平面，则“3aCα，lla”是“llα”的（） A.充分不必要条件B.必要不充分条件 C.充要条件D.既不充分也不必要条件",
+   "topic": "analytic"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s06-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.已知meR，m+3i=9+（6-m)i，则m=",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s06-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.已知幂函数f(x)=r的图象过点（4，2），则a=",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s06-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.一名工人维护A、B、C三台独立的游戏机，一天内这三台游戏机需要维护的概率分别为0.9、0.8和0.85， 则一天内至少有一台游戏机不需要维护的概率为",
+   "topic": "probstat"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s06-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.已知a，beR，若ab=1，则a+b6°的最小值是",
+   "topic": "function"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s06-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.已知一组数据：2，13，10，5，7，x，13的平均数为8，则该组数据的中位数为",
+   "topic": "probstat"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s06-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知tanα+=4，则lanα=",
+   "topic": "function"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s06-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.某市为了改善交通状况，实行“小红帽”志愿者服务，协助交警参与交通疏导，现对某单位参与志愿服务次 数进行统计，随机抽取40名职工作为样本，得到这40名职工参加“小红帽”志愿者服务的次数．根据所得 数据，按[0，5，[5，10，[10，15），[15，20），20，25），[25，30]分成六组，得到如图所示的频率 分布直方图. (1）求图中a的值：频率/组距 （2）若该单位有职工200人，试估计该单位参加志愿服务次数不低于15 0.08 次的总人数； （3）试估计该单位职工参与志愿服务次数的中位数. 0.05 0.03 0.01 10 15 202530次效/饮 20.目前某县有100万人",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s06-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.目前某县有100万人，x年后为万人.如果年平均增长率是1.2%，请回答下列问题： （1）写出关于的函数解析式； （2）计算10年后该县的人口总数（精确到0.1万人）； (参考数据：1.0121.1267，lgl1.2=0.079,lg1.012~0.005)",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s06-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.在△ΛBC中，角A，B，C所对的边分别为a，b，c，且2bcosA=ccosA+acosC. （I）求角A的大小； (2）若a=斤，b+c=4，求bc的值",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -356,14 +377,24 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）证明：：PA=PD，且E为AD的 中点，PEIAD. ：平面PAD1平面ABCD，平面PADn平面 ABCD=AD，PEC平面PAD, .PEI平面ABCD. ：BCC平面ABCD，.PEIBC. （2）证明：如图，取PC中点G，连接FG，GD 、F、G分别为PB和PC的中点，：FG//BC, 且 FG=一 -BC. ：四边形ABCD为平行四边形，且E为AD的 中点， .. ED //BC, DE = -BC、 .ED//FG，且ED=FG，四边形EFCD为平 行四边形， .. EF // GD.",
+   "answerText": "（1）证明：：PA=PD，且E为AD的 中点，PEIAD. ：平面PAD1平面ABCD，平面PADn平面 ABCD=AD，PEC平面PAD, .PEI平面ABCD. ：BCC平面ABCD，.PEIBC. （2）证明：如图，取PC中点G，连接FG，GD",
    "explanation": "",
    "img": "data/img/mock/math/q/s06-q22.jpg",
    "explImg": "data/img/mock/math/a/s06-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在四棱锥P-ABCD中，底面ABCD为平行四边形，平面PAD1平面ABCD，PA=PD，E，F分别为 AD，PB的中点. (1）求证：PE1BC; (2）求证：EF//平面PCD.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 9,
+  "inequality": 2,
+  "trig": 1,
+  "analytic": 2,
+  "vector": 1,
+  "probstat": 4,
+  "geometry": 1
+ }
 }

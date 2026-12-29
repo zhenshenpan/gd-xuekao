@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s01-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.设集合A：-<x<2],，B={α|x≤1),则AUB=( A [x/-1≤x<2][|-<≤1]C. x/x<2]D. [x/1≤x<2]",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s01-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.命题“3x>0，<x”的否定为（ A.Vx≤0, B. Vx>0, C. Vx≤0, D 3x≤0,",
+   "topic": "sets"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s01-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.已知向量a=（1，-2)，6=（4，1)，则a.b=（ A2 B.4 C.6 D.9",
+   "topic": "vector"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s01-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.在复平面内，复数z对应的点的坐标是（-2，-1），则z的共轭复数z=（ A -2-i B. -2 +i C. -1-2i D. -1 +2i",
+   "topic": "complex"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s01-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.若f(x)=+（a-2）x+3是偶函数，则a=（ A2 B. 1 c. 1 D.3 [x--1, x≥0 6.已知函数（α）[2,x<0，则厂（（4））的值是（ B. J2 D.2",
+   "topic": "function"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s01-q06.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "6.已知函数（α）[2,x<0，则厂（（4））的值是（ B. J2 D.2",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s01-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.已知角α的终边经过点P（-1，2），则cos2α的值为（ B. D.",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s01-q08.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s01-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.下列函数中，既是偶函数又在（0，+）单调递增的函数是（ A.y=lnx B. y=3-1±l C.y= -x+1 D.y= |x/ +1",
+   "topic": "function"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s01-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10. 将曲线y=2sin([3x向左平移一个单位长度后，所得曲线为y=（ A.2sin3x C.2sin(3x +号) D. 2sin(3x +",
+   "topic": "trig"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s01-q11.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "11.一个盒子里装有除颜色外完全相同的四个小球，其中黑球有两个，编号为1、2；红球有两个，编号为3， 从盒中不放回的依次取出两个球，A表示事件“第一次取出的是黑球”，B表示事件“取出的两球同色” 表示事件“取出的两球不同色”，则下列说法正确的是（ A.A与B互斥B.A与C互斥C.P (AUB) = 12.若m，n是两条不同的直线，α，β，是三个不同的平面，则下列命题中的真命题是（ A.若mβ，m//α，则αlβB.若αny=m，βny=n，m//n，则α//β C.若mCβ，αlβ，则mlαD.若ααβ则β",
+   "topic": "probstat"
   },
   {
    "number": "12",
@@ -202,7 +213,8 @@
    "explImg": "data/img/mock/math/a/s01-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.若m，n是两条不同的直线，α，β，是三个不同的平面，则下列命题中的真命题是（ A.若mβ，m//α，则αlβB.若αny=m，βny=n，m//n，则α//β C.若mCβ，αlβ，则mlαD.若ααβ则β",
+   "topic": "analytic"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s01-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.函数y=|α+3|的零点为",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s01-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.函数 f(x)=ln（3x-1）的定义域是",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -250,7 +264,8 @@
    "explImg": "data/img/mock/math/a/s01-q15.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.设a>0，b>0，且a+b=2、则y=的最小值为",
+   "topic": "function"
   },
   {
    "number": "16",
@@ -266,7 +281,8 @@
    "explImg": "data/img/mock/math/a/s01-q16.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.某校举行数学学科冬令营活动，该校高一、高二、高三年级参加的人数分别为150，120，120.为了了解本次 冬令营开展的实际效果，从参加冬令营的学生中按年级采用分层抽样的方法抽取了一个容量为n的样本，若 高二年级抽取的人数为8，则样本容量n的值为",
+   "topic": "probstat"
   },
   {
    "number": "17",
@@ -282,7 +298,8 @@
    "explImg": "data/img/mock/math/a/s01-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.在△ABC中，已知AC=8，AB=4，cos∠ABC=则BC=",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s01-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.已知圆锥的母线长为5cm，侧面积为20cm，则此圆锥的体积为cm",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -314,7 +332,8 @@
    "explImg": "data/img/mock/math/a/s01-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.已知幂函数 f(x)=（m+n-1）x-2（m，neN）是奇函数. （1）求（x）的解析式 (2）根据定义证明函数g（x=x+3F（x）在[2，+）上单调递增. 20.某志愿者团队有40名男性志愿者和20名女性志愿者，现按性别用分层随机抽样的方法选取6名志愿者. （1）求被选中的男性志愿者和女性志愿者的人数； （2）若从被选中的志愿者中任选2人，求恰有1名男性志愿者被选中的概率，",
+   "topic": "probstat"
   },
   {
    "number": "20",
@@ -330,7 +349,8 @@
    "explImg": "data/img/mock/math/a/s01-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.某志愿者团队有40名男性志愿者和20名女性志愿者，现按性别用分层随机抽样的方法选取6名志愿者. （1）求被选中的男性志愿者和女性志愿者的人数； （2）若从被选中的志愿者中任选2人，求恰有1名男性志愿者被选中的概率，",
+   "topic": "probstat"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s01-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.已知△ABC中，b=22，c=2，∠B=45° (1)求∠C; （2）求△ABC的面积",
+   "topic": "function"
   },
   {
    "number": "22",
@@ -362,8 +383,18 @@
    "explImg": "data/img/mock/math/a/s01-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.在如图所示的五面体ABCDFE中，面ABCD是边长为2的正方形，AE1平面ABCD，DF/AE，且DF=AE =1，N为BE的中点，M为CD中点 （1）求证：FN/平面ABCD； (2）求三棱锥A-MNF的体积VA-MNF",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "vector": 1,
+  "complex": 1,
+  "function": 10,
+  "trig": 1,
+  "probstat": 4,
+  "analytic": 1,
+  "geometry": 2
+ }
 }

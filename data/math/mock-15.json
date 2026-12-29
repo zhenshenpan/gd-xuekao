@@ -26,7 +26,8 @@
    "explImg": "data/img/mock/math/a/s15-q01.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "1.已知集合A=(-3，-2，-1,0,1,2)、B=(x/x+1>0),则AnB=( A. (0, 1, 2]B. (-1, 0,1, 2) c.(-2, -1, 0, 1, 2) D. (-3,-2,-1,0,1,2)",
+   "topic": "sets"
   },
   {
    "number": "2",
@@ -42,7 +43,8 @@
    "explImg": "data/img/mock/math/a/s15-q02.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "2.命题3xeR，-2r-1<0\"的否定是（ AVxER,X-2r-I≥0 B.VxeR, -2r-l<0 C.3xER,X-2r-1≥0 D. 3xeR, r-2r-1>0",
+   "topic": "sets"
   },
   {
    "number": "3",
@@ -58,7 +60,8 @@
    "explImg": "data/img/mock/math/a/s15-q03.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "3.若函数）=（x）（xeR）是偶函数，且了（3）<厂（4），则必有（ AJ(-3)>(3) B.J (-4)>J (4) C.S (-4)<J (-3) D.J (-4) >/(-3)",
+   "topic": "function"
   },
   {
    "number": "4",
@@ -74,7 +77,8 @@
    "explImg": "data/img/mock/math/a/s15-q04.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "4.下列等式成立的是（ A V(-5)°= -5 B. D. V5=5",
+   "topic": "function"
   },
   {
    "number": "5",
@@ -90,7 +94,8 @@
    "explImg": "data/img/mock/math/a/s15-q05.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "5.（九章算术）中有这样的一个问题：“今有宛田，下周三十步，径十六步.问为田几何？”意思是说：现有一块 扇形田，弧长30步，扇形所在圆的直径为16步，则这块扇形田的面积（单位：平方步）是（） A. 60 B. 120 C.240 D. 480 ，则sin的值为（ A. D. 3-5 7.cos83cos23°+sin83°sin23°=（ B. D.",
+   "topic": "analytic"
   },
   {
    "number": "6",
@@ -106,7 +111,8 @@
    "explImg": "data/img/mock/math/a/s15-q06.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "7",
@@ -122,7 +128,8 @@
    "explImg": "data/img/mock/math/a/s15-q07.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "7.cos83cos23°+sin83°sin23°=（ B. D.",
+   "topic": "function"
   },
   {
    "number": "8",
@@ -138,7 +145,8 @@
    "explImg": "data/img/mock/math/a/s15-q08.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "8.已知平面向量a=（1，x），6=(3，-1)，若a/6，则x=（ A. -3 B. 3",
+   "topic": "vector"
   },
   {
    "number": "9",
@@ -154,7 +162,8 @@
    "explImg": "data/img/mock/math/a/s15-q09.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "9.不等式+2x>0的解集为（ A(x/x<0或x>2) B. [x /x< -2或x>0]) C. [x 10 <x<2]D. (r / -2<x<0)",
+   "topic": "inequality"
   },
   {
    "number": "10",
@@ -170,7 +179,8 @@
    "explImg": "data/img/mock/math/a/s15-q10.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "10.已知>1，则4x+的最小值为（ A.4 B.6 C. 8 D. 10",
+   "topic": "function"
   },
   {
    "number": "11",
@@ -186,7 +196,8 @@
    "explImg": "data/img/mock/math/a/s15-q11.jpg",
    "ocrText": false,
    "fullPageFallback": true,
-   "topic": ""
+   "topicHint": "",
+   "topic": "function"
   },
   {
    "number": "12",
@@ -199,10 +210,11 @@
    "answerText": "",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q12.jpg",
-   "explImg": "data/img/mock/math/answer/a34.jpg",
+   "explImg": "data/img/mock/math/a/s15-q12.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "12.在棱长为1的正方体ABCD-A,B,C,D,中，点P，Q分别为棱AA,，C,D,上的动点（可与端点重合），若 PQ//平面AB,C，则线段PQ的长度为( B. V2 C. D. 13.已知函数『（）是定义在R上的奇丽数，且当x≥0时，f(x)=+r，则『（-3）=",
+   "topic": "function"
   },
   {
    "number": "13",
@@ -218,7 +230,8 @@
    "explImg": "data/img/mock/math/a/s15-q13.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "13.已知函数『（）是定义在R上的奇丽数，且当x≥0时，f(x)=+r，则『（-3）=",
+   "topic": "function"
   },
   {
    "number": "14",
@@ -234,7 +247,8 @@
    "explImg": "data/img/mock/math/a/s15-q14.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "14.计算：i(2+3i)=",
+   "topic": "function"
   },
   {
    "number": "15",
@@ -247,10 +261,11 @@
    "answerText": "10",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q15.jpg",
-   "explImg": "data/img/mock/math/answer/a34.jpg",
+   "explImg": "data/img/mock/math/a/s15-q15.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "15.学校书法类、公益类、音乐类兴趣小组的报名人数分别为150，105，120.根据兴趣小组的报名人数，采用按 比例分层随机抽样的方法，从这些报名的学生中抽取25人作为兴趣小组策划人员，则应从书法类兴趣小组抽",
+   "topic": "probstat"
   },
   {
    "number": "16",
@@ -260,13 +275,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "4≥2 +4=8, 2-1 x-1 当且仅当4（α-1） 时，等号成 立，故4x+ 的最小值为8，故选C. x-1",
+   "answerText": "-/0. 4",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q16.jpg",
    "explImg": "data/img/mock/math/a/s15-q16.jpg",
    "ocrText": true,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "16.从0，1，3，6，8中随机选2个不同的数，则这两个数之和为偶数的概率为",
+   "topic": "probstat"
   },
   {
    "number": "17",
@@ -276,13 +292,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "行或异面，故必要性不成立； 即“m//n”是“m/α”的充分不必要条件， 故选D.",
+   "answerText": "【解析了（x）=tan（4-2x）的最小正周期为 T=",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q17.jpg",
    "explImg": "data/img/mock/math/a/s15-q17.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "17.函数了（）=lan（4-2）的最小正周期为",
+   "topic": "function"
   },
   {
    "number": "18",
@@ -298,7 +315,8 @@
    "explImg": "data/img/mock/math/a/s15-q18.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "18.如图，在正三被柱ABC-A'B'C'中，AB=2，AA'=3，则三棱锥B'-A'BC的 体积为",
+   "topic": "geometry"
   },
   {
    "number": "19",
@@ -308,13 +326,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）设用电量为度，对应电费为 所以A,C,//平面 AB,C, 因为点P，Q分别为棱AA，C,D,上的动点 （可与端点重合），PQ/平面AB,C， 所以PQ 即为 A,Ci，因此|PQ|=，故 选 B. 二、填空题",
+   "answerText": "（1）设用电量为度，对应电费为 y元, 由题意得：当x≤100时，y=0.4x; 当×>100时，y=100×0.4+(×-100)×0.8 =0. 8x - 40 , r0. 4x, x≤100 即= [0. 8x - 40, x >100' 当x=120时，y=0.8×120-40=56, 所以该月电费为56元； (2）因为x≤100时，=0.4≤0.4×100=40 <60，所以该户用电量超过了100度， 令0.8x-40=60，解得：x=125, 故其用电量为125度.",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q19.jpg",
    "explImg": "data/img/mock/math/a/s15-q19.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "19.某市为励居民节约用电，采用阶梯电价的收费方式，当月用电量不超过100度的部分，按0.4元/度收费； 超过100度的部分，按0.8元/度收费。 （1）若某户居民用电量为120度，则该月电费为多少元？ （2）若某户居民某月电费为60元，则其用电量为多少度？ 20.在△ABC中，角A，B，C所对的边分别为a，b，c，已知a=7，c=8. （1）若sinC=号，求角的大小； （2）若b=5，求AC边上的高.",
+   "topic": "function"
   },
   {
    "number": "20",
@@ -324,13 +343,14 @@
    "options": [],
    "optionLabels": [],
    "answer": "",
-   "answerText": "（1）由正弦定理",
+   "answerText": "（1）由正弦定理 sinA = sinA sinC 101 7 × osinC 因α<c，故A<C，即A是锐角，故A= 2ab 49 +25 - 641 由此可知 70 角C是锐角，则 sinC=V1-cos°C=号/3, 作BH AC于点H，在RI△BCH中，BH= asinC=7× 3=43, 即AC边上的高是4/3.",
    "explanation": "",
    "img": "data/img/mock/math/q/s15-q20.jpg",
-   "explImg": "data/img/mock/math/answer/a34.jpg",
+   "explImg": "data/img/mock/math/a/s15-q20.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "20.在△ABC中，角A，B，C所对的边分别为a，b，c，已知a=7，c=8. （1）若sinC=号，求角的大小； （2）若b=5，求AC边上的高.",
+   "topic": "function"
   },
   {
    "number": "21",
@@ -346,7 +366,8 @@
    "explImg": "data/img/mock/math/a/s15-q21.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "21.在2024年世界泳联跳水世界杯蒙特利尔站和柏林站女子10米台跳水决赛中，全红婵奉献了高水准的精彩多 现，在决赛中的五个动作惊艳了全世界．在这两场决赛中，7名裁判给选手的五个跳水动作打分，两站裁判 对全红婵的打分记录如下： Λ组（蒙特利尔站）：80 80 82 78 93 B组（柏林站）：8180 86 99 86 （1）请写出这10个分数的众数、极差以及A，B两组各自的平均成绩； （2）请你根据所学的统计知识，分析两站比赛中，哪一站全红婵发挥更稳定？并说明理由。",
+   "topic": "probstat"
   },
   {
    "number": "22",
@@ -362,8 +383,17 @@
    "explImg": "data/img/mock/math/a/s15-q22.jpg",
    "ocrText": false,
    "fullPageFallback": false,
-   "topic": ""
+   "topicHint": "22.如图，在底面是矩形的四棱锥P-ABCD中，PA1底面ABCD，E，F分别是PC，PD 的中点. （1）若PA=AB=1，BC=2，求四棱锥P-ABCD的体积； （2）求证：EFI平面PAD.",
+   "topic": "geometry"
   }
  ],
- "topicCounts": {}
+ "topicCounts": {
+  "sets": 2,
+  "function": 12,
+  "analytic": 1,
+  "vector": 1,
+  "inequality": 1,
+  "probstat": 3,
+  "geometry": 2
+ }
 }
